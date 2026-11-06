@@ -1,0 +1,11 @@
+Computed automatically from bundled SYNTHETIC demo data (80/20 random holdout, random_state=42).
+rows: 2600
+train_rows: 2080
+test_rows: 520
+mae: 21.71
+rmse: 27.67
+r2: 0.962
+accuracy: 94.04
+precision: 94.23
+recall: 94.04
+f1: 94.07

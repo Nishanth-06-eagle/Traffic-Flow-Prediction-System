@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block title %}Analytics{% endblock %}{% block page_title %}Traffic analytics{% endblock %}
+{% block content %}<div class="page-intro"><p>Explore temporal patterns, congestion composition and how weather and road categories relate to observed traffic flow.</p><span class="tag">DATA EXPLORATION</span></div>
+<div class="chart-grid"><div class="panel chart-panel large"><div class="panel-head"><div><div class="eyebrow">DAILY RHYTHM</div><h3>Average traffic flow by hour</h3></div><span class="tag">VEH / HR</span></div><div id="hourChart" class="chart"></div></div>
+<div class="panel chart-panel"><div class="panel-head"><div><div class="eyebrow">ROAD CONDITIONS</div><h3>Congestion distribution</h3></div></div><div id="congestionChart" class="chart"></div></div>
+<div class="panel chart-panel"><div class="panel-head"><div><div class="eyebrow">WEATHER IMPACT</div><h3>Average flow by weather</h3></div></div><div id="weatherChart" class="chart"></div></div>
+<div class="panel chart-panel"><div class="panel-head"><div><div class="eyebrow">ROAD CATEGORY</div><h3>Average speed by road type</h3></div></div><div id="roadChart" class="chart"></div></div></div>
+<script id="chart-data" type="application/json">{{charts|tojson}}</script>{% endblock %}{% block scripts %}<script src="{{url_for('static',filename='js/charts.js')}}"></script>{% endblock %}

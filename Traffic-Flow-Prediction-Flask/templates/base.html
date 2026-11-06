@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block title %}TRAFFIC INTEL{% endblock %} | Traffic Flow Prediction</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static',filename='css/style.css') }}">
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script></head>
+<body><div class="shell">
+<aside class="sidebar"><a class="brand" href="/"><span class="brand-mark">T<span>•</span></span><span>TRAFFIC<span class="brand-light">INTEL</span><small>URBAN MOBILITY LAB</small></span></a>
+<div class="side-label">WORKSPACE</div>
+<nav>
+<a class="{{'active' if active=='dashboard' else ''}}" href="/"><i>◈</i> Overview</a>
+<a class="{{'active' if active=='predict' else ''}}" href="/predict"><i>⌁</i> Live prediction</a>
+<a class="{{'active' if active=='analytics' else ''}}" href="/analytics"><i>▥</i> Traffic analytics</a>
+<a class="{{'active' if active=='models' else ''}}" href="/models"><i>⟡</i> Model lab</a>
+<a class="{{'active' if active=='dataset' else ''}}" href="/dataset"><i>▤</i> Dataset studio</a>
+</nav><div class="sidebar-bottom"><div class="status-dot"></div><div><b>ENGINE ONLINE</b><small>ML PIPELINE ACTIVE</small></div></div>
+</aside><main class="main"><header class="topbar"><div><span class="eyebrow">INTELLIGENT TRANSPORTATION SYSTEM</span><h1>{% block page_title %}Mobility overview{% endblock %}</h1></div><div class="top-right"><span class="live-pill"><span></span> SYSTEM LIVE</span><span class="date-stamp">LOCAL DEMO ENVIRONMENT</span></div></header>
+{% with messages=get_flashed_messages(with_categories=true) %}{% if messages %}<div class="flashes">{% for category,message in messages %}<div class="flash {{category}}">{{message}}</div>{% endfor %}</div>{% endif %}{% endwith %}
+{% block content %}{% endblock %}
+<footer>TRAFFIC INTEL <span>•</span> MACHINE LEARNING TRAFFIC FLOW PREDICTION <span class="footer-right">ACADEMIC PROJECT DEMONSTRATION</span></footer></main></div>
+{% block scripts %}{% endblock %}</body></html>
