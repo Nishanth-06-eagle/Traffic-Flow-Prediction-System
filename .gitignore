@@ -1,5 +1,8 @@
 venv/
+.venv/
 __pycache__/
-*.pyc
+*.py[cod]
 .env
-.pytest_cache/
+instance/
+models/*.joblib
+.DS_Store

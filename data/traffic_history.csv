@@ -1,0 +1,2601 @@
+timestamp,vehicle_count,avg_speed_kmph,weather,road_type,time_of_day,traffic_flow_vehicles_per_hour,congestion_level
+2025-01-01 00:00:00,428,43.0,Rain,Arterial,Night,402.1,Low
+2025-01-01 00:15:00,518,52.4,Clear,Arterial,Night,438.7,Medium
+2025-01-01 00:30:00,341,46.0,Rain,Arterial,Night,383.0,Low
+2025-01-01 00:45:00,307,51.8,Cloudy,Collector,Night,334.9,Low
+2025-01-01 01:00:00,517,69.1,Clear,Highway,Night,520.7,Low
+2025-01-01 01:15:00,601,45.4,Fog,Highway,Night,545.5,Medium
+2025-01-01 01:30:00,395,38.2,Rain,Arterial,Night,374.5,Medium
+2025-01-01 01:45:00,672,44.3,Rain,Highway,Night,643.9,Medium
+2025-01-01 02:00:00,570,44.7,Clear,Arterial,Night,537.8,Medium
+2025-01-01 02:15:00,308,64.4,Clear,Arterial,Night,399.8,Low
+2025-01-01 02:30:00,336,49.5,Clear,Residential,Night,372.9,Medium
+2025-01-01 02:45:00,255,47.7,Rain,Collector,Night,286.9,Low
+2025-01-01 03:00:00,653,41.9,Cloudy,Arterial,Night,583.8,Medium
+2025-01-01 03:15:00,455,39.3,Rain,Collector,Night,447.0,Medium
+2025-01-01 03:30:00,645,58.8,Clear,Highway,Night,640.4,Medium
+2025-01-01 03:45:00,266,59.2,Clear,Arterial,Night,349.8,Low
+2025-01-01 04:00:00,590,64.1,Cloudy,Highway,Night,582.1,Medium
+2025-01-01 04:15:00,479,53.1,Clear,Collector,Night,484.0,Medium
+2025-01-01 04:30:00,391,45.5,Rain,Collector,Night,410.0,Medium
+2025-01-01 04:45:00,544,32.3,Cloudy,Residential,Night,479.7,High
+2025-01-01 05:00:00,686,26.3,Rain,Residential,Night,560.4,High
+2025-01-01 05:15:00,311,45.6,Clear,Residential,Night,314.4,Medium
+2025-01-01 05:30:00,472,54.6,Fog,Highway,Night,471.6,Low
+2025-01-01 05:45:00,319,33.2,Rain,Residential,Night,331.1,Medium
+2025-01-01 06:00:00,825,23.5,Rain,Arterial,Morning Peak,775.7,High
+2025-01-01 06:15:00,760,27.2,Clear,Arterial,Morning Peak,669.7,Low
+2025-01-01 06:30:00,624,43.5,Clear,Arterial,Morning Peak,614.4,Medium
+2025-01-01 06:45:00,644,44.6,Clear,Arterial,Morning Peak,637.9,Medium
+2025-01-01 07:00:00,716,51.1,Clear,Highway,Morning Peak,734.8,Medium
+2025-01-01 07:15:00,912,50.8,Cloudy,Highway,Morning Peak,855.3,Medium
+2025-01-01 07:30:00,766,42.3,Cloudy,Highway,Morning Peak,726.8,Medium
+2025-01-01 07:45:00,610,25.8,Fog,Arterial,Morning Peak,548.5,Medium
+2025-01-01 08:00:00,710,21.9,Clear,Residential,Morning Peak,583.2,High
+2025-01-01 08:15:00,618,42.4,Clear,Arterial,Morning Peak,618.0,Medium
+2025-01-01 08:30:00,613,50.6,Clear,Arterial,Morning Peak,618.6,Medium
+2025-01-01 08:45:00,641,51.7,Clear,Arterial,Morning Peak,652.2,Medium
+2025-01-01 09:00:00,731,37.0,Clear,Arterial,Morning Peak,726.2,High
+2025-01-01 09:15:00,999,37.8,Clear,Highway,Morning Peak,885.7,High
+2025-01-01 09:30:00,707,28.8,Clear,Collector,Morning Peak,643.9,High
+2025-01-01 09:45:00,902,48.9,Cloudy,Highway,Morning Peak,886.4,Medium
+2025-01-01 10:00:00,617,43.9,Clear,Collector,Morning Peak,625.9,High
+2025-01-01 10:15:00,559,28.2,Rain,Collector,Morning Peak,563.5,High
+2025-01-01 10:30:00,715,31.2,Cloudy,Arterial,Morning Peak,684.7,High
+2025-01-01 10:45:00,660,30.0,Clear,Collector,Morning Peak,629.0,High
+2025-01-01 11:00:00,426,59.1,Rain,Highway,Midday,442.1,Low
+2025-01-01 11:15:00,382,35.8,Rain,Residential,Midday,389.5,High
+2025-01-01 11:30:00,410,41.6,Clear,Collector,Midday,430.9,Medium
+2025-01-01 11:45:00,361,52.4,Clear,Collector,Midday,412.4,Medium
+2025-01-01 12:00:00,590,56.5,Cloudy,Arterial,Midday,544.7,Medium
+2025-01-01 12:15:00,475,48.1,Clear,Collector,Midday,498.0,Medium
+2025-01-01 12:30:00,578,44.4,Clear,Residential,Midday,531.0,High
+2025-01-01 12:45:00,450,60.5,Clear,Arterial,Midday,453.9,Medium
+2025-01-01 13:00:00,429,33.7,Rain,Collector,Midday,398.0,Medium
+2025-01-01 13:15:00,312,51.5,Cloudy,Collector,Midday,366.3,Medium
+2025-01-01 13:30:00,421,54.8,Cloudy,Arterial,Midday,451.0,Low
+2025-01-01 13:45:00,422,26.7,Rain,Residential,Midday,376.4,High
+2025-01-01 14:00:00,263,60.2,Clear,Arterial,Midday,345.6,Low
+2025-01-01 14:15:00,358,65.6,Cloudy,Arterial,Midday,413.8,Low
+2025-01-01 14:30:00,553,60.1,Clear,Highway,Midday,537.8,Low
+2025-01-01 14:45:00,638,66.8,Clear,Highway,Midday,614.2,Medium
+2025-01-01 15:00:00,473,44.1,Cloudy,Collector,Midday,467.0,Medium
+2025-01-01 15:15:00,353,61.2,Clear,Arterial,Midday,395.8,Low
+2025-01-01 15:30:00,474,56.1,Cloudy,Arterial,Midday,448.9,Medium
+2025-01-01 15:45:00,569,49.3,Rain,Highway,Midday,562.8,Low
+2025-01-01 16:00:00,310,57.9,Cloudy,Arterial,Evening Peak,401.1,Low
+2025-01-01 16:15:00,584,26.4,Cloudy,Collector,Evening Peak,601.5,High
+2025-01-01 16:30:00,764,23.4,Cloudy,Residential,Evening Peak,583.2,Medium
+2025-01-01 16:45:00,617,44.9,Clear,Highway,Evening Peak,621.7,Medium
+2025-01-01 17:00:00,653,42.7,Clear,Arterial,Evening Peak,632.9,Medium
+2025-01-01 17:15:00,822,41.0,Clear,Arterial,Evening Peak,754.7,High
+2025-01-01 17:30:00,553,51.1,Clear,Arterial,Evening Peak,576.9,Medium
+2025-01-01 17:45:00,640,37.8,Clear,Arterial,Evening Peak,672.3,Medium
+2025-01-01 18:00:00,490,32.7,Rain,Arterial,Evening Peak,506.0,Medium
+2025-01-01 18:15:00,827,33.1,Clear,Arterial,Evening Peak,747.3,High
+2025-01-01 18:30:00,630,45.7,Clear,Arterial,Evening Peak,593.9,High
+2025-01-01 18:45:00,645,34.0,Clear,Arterial,Evening Peak,584.8,Medium
+2025-01-01 19:00:00,796,37.8,Clear,Arterial,Evening Peak,738.6,High
+2025-01-01 19:15:00,716,32.7,Cloudy,Collector,Evening Peak,663.7,High
+2025-01-01 19:30:00,539,37.1,Cloudy,Collector,Evening Peak,544.2,High
+2025-01-01 19:45:00,566,38.0,Rain,Arterial,Evening Peak,517.9,Medium
+2025-01-01 20:00:00,697,33.1,Cloudy,Collector,Evening Peak,662.7,High
+2025-01-01 20:15:00,568,37.6,Clear,Collector,Evening Peak,597.9,High
+2025-01-01 20:30:00,567,37.7,Rain,Highway,Evening Peak,611.6,Medium
+2025-01-01 20:45:00,634,45.3,Clear,Arterial,Evening Peak,594.7,Medium
+2025-01-01 21:00:00,420,65.7,Clear,Highway,Night,439.8,Low
+2025-01-01 21:15:00,606,40.9,Clear,Collector,Night,534.0,High
+2025-01-01 21:30:00,610,62.0,Cloudy,Highway,Night,603.3,Medium
+2025-01-01 21:45:00,316,62.9,Clear,Collector,Night,343.0,Medium
+2025-01-01 22:00:00,510,66.6,Clear,Highway,Night,571.4,Low
+2025-01-01 22:15:00,203,67.3,Cloudy,Arterial,Night,294.0,Low
+2025-01-01 22:30:00,294,41.5,Clear,Residential,Night,309.4,Medium
+2025-01-01 22:45:00,537,51.9,Cloudy,Arterial,Night,560.9,Medium
+2025-01-01 23:00:00,677,32.5,Clear,Residential,Night,583.2,High
+2025-01-01 23:15:00,504,46.1,Clear,Residential,Night,494.9,High
+2025-01-01 23:30:00,409,41.3,Clear,Residential,Night,383.6,High
+2025-01-01 23:45:00,540,61.3,Cloudy,Highway,Night,510.9,Low
+2025-01-02 00:00:00,310,61.4,Clear,Collector,Night,350.0,Low
+2025-01-02 00:15:00,827,53.1,Clear,Highway,Night,803.7,Medium
+2025-01-02 00:30:00,398,53.9,Clear,Arterial,Night,433.4,Low
+2025-01-02 00:45:00,663,29.1,Fog,Residential,Night,581.9,High
+2025-01-02 01:00:00,580,27.4,Rain,Collector,Night,483.8,High
+2025-01-02 01:15:00,220,63.5,Cloudy,Arterial,Night,320.5,Low
+2025-01-02 01:30:00,343,63.4,Clear,Arterial,Night,361.8,Low
+2025-01-02 01:45:00,343,39.0,Fog,Collector,Night,307.9,Medium
+2025-01-02 02:00:00,411,38.9,Rain,Collector,Night,385.0,Medium
+2025-01-02 02:15:00,413,54.9,Cloudy,Arterial,Night,478.8,Low
+2025-01-02 02:30:00,765,28.0,Clear,Residential,Night,583.2,High
+2025-01-02 02:45:00,466,63.0,Clear,Highway,Night,478.7,Low
+2025-01-02 03:00:00,616,73.1,Clear,Highway,Night,610.5,Medium
+2025-01-02 03:15:00,491,42.4,Rain,Arterial,Night,428.4,Medium
+2025-01-02 03:30:00,420,46.5,Clear,Residential,Night,422.5,High
+2025-01-02 03:45:00,603,61.2,Clear,Highway,Night,596.6,Medium
+2025-01-02 04:00:00,470,66.6,Clear,Highway,Night,518.7,Low
+2025-01-02 04:15:00,602,57.6,Cloudy,Highway,Night,606.6,Medium
+2025-01-02 04:30:00,479,41.3,Clear,Collector,Night,451.5,Medium
+2025-01-02 04:45:00,628,49.0,Rain,Highway,Night,601.2,Medium
+2025-01-02 05:00:00,486,41.7,Rain,Arterial,Night,445.7,Medium
+2025-01-02 05:15:00,582,39.6,Cloudy,Residential,Night,546.0,High
+2025-01-02 05:30:00,698,52.9,Clear,Highway,Night,638.1,Medium
+2025-01-02 05:45:00,428,52.3,Cloudy,Arterial,Night,449.5,Low
+2025-01-02 06:00:00,505,42.5,Cloudy,Arterial,Morning Peak,543.0,Medium
+2025-01-02 06:15:00,571,44.4,Cloudy,Collector,Morning Peak,590.8,High
+2025-01-02 06:30:00,615,41.0,Clear,Arterial,Morning Peak,635.8,Medium
+2025-01-02 06:45:00,669,45.9,Clear,Arterial,Morning Peak,630.9,Medium
+2025-01-02 07:00:00,755,56.4,Clear,Highway,Morning Peak,731.1,Medium
+2025-01-02 07:15:00,532,38.1,Cloudy,Collector,Morning Peak,539.7,High
+2025-01-02 07:30:00,503,36.2,Clear,Collector,Morning Peak,485.1,Medium
+2025-01-02 07:45:00,620,50.3,Clear,Highway,Morning Peak,629.4,Medium
+2025-01-02 08:00:00,613,49.8,Clear,Arterial,Morning Peak,623.7,Medium
+2025-01-02 08:15:00,471,27.1,Cloudy,Residential,Morning Peak,508.0,High
+2025-01-02 08:30:00,695,56.0,Clear,Highway,Morning Peak,712.5,Medium
+2025-01-02 08:45:00,765,39.7,Rain,Highway,Morning Peak,755.8,Medium
+2025-01-02 09:00:00,486,49.6,Cloudy,Arterial,Morning Peak,540.5,Medium
+2025-01-02 09:15:00,684,44.9,Clear,Arterial,Morning Peak,665.5,Medium
+2025-01-02 09:30:00,895,38.0,Cloudy,Highway,Morning Peak,832.3,Medium
+2025-01-02 09:45:00,577,42.1,Clear,Arterial,Morning Peak,606.8,Medium
+2025-01-02 10:00:00,760,37.9,Fog,Highway,Morning Peak,752.2,Medium
+2025-01-02 10:15:00,702,35.6,Cloudy,Arterial,Morning Peak,670.6,Medium
+2025-01-02 10:30:00,558,15.0,Rain,Collector,Morning Peak,480.7,High
+2025-01-02 10:45:00,550,51.3,Clear,Arterial,Morning Peak,545.4,Medium
+2025-01-02 11:00:00,728,49.5,Cloudy,Highway,Midday,659.0,Medium
+2025-01-02 11:15:00,522,46.6,Cloudy,Collector,Midday,444.3,High
+2025-01-02 11:30:00,659,55.5,Rain,Highway,Midday,668.1,Medium
+2025-01-02 11:45:00,526,44.2,Cloudy,Collector,Midday,513.0,High
+2025-01-02 12:00:00,193,72.9,Clear,Arterial,Midday,281.1,Low
+2025-01-02 12:15:00,576,45.8,Clear,Collector,Midday,514.2,High
+2025-01-02 12:30:00,635,69.5,Clear,Highway,Midday,659.0,Medium
+2025-01-02 12:45:00,706,50.3,Cloudy,Highway,Midday,624.6,Medium
+2025-01-02 13:00:00,465,56.6,Clear,Arterial,Midday,451.5,Medium
+2025-01-02 13:15:00,596,66.5,Clear,Highway,Midday,579.5,Medium
+2025-01-02 13:30:00,558,51.8,Rain,Highway,Midday,541.6,Low
+2025-01-02 13:45:00,462,43.5,Rain,Collector,Midday,462.3,Medium
+2025-01-02 14:00:00,384,50.8,Clear,Collector,Midday,429.7,Medium
+2025-01-02 14:15:00,690,66.6,Cloudy,Highway,Midday,696.5,Medium
+2025-01-02 14:30:00,238,61.7,Clear,Residential,Midday,309.1,Medium
+2025-01-02 14:45:00,358,52.5,Cloudy,Collector,Midday,408.7,Medium
+2025-01-02 15:00:00,655,44.5,Clear,Collector,Midday,583.8,High
+2025-01-02 15:15:00,348,57.5,Cloudy,Collector,Midday,342.7,Medium
+2025-01-02 15:30:00,393,43.7,Cloudy,Collector,Midday,377.8,Medium
+2025-01-02 15:45:00,319,44.1,Rain,Arterial,Midday,317.7,Medium
+2025-01-02 16:00:00,679,49.0,Clear,Arterial,Evening Peak,667.5,Medium
+2025-01-02 16:15:00,555,22.2,Rain,Residential,Evening Peak,509.3,High
+2025-01-02 16:30:00,789,49.0,Clear,Highway,Evening Peak,757.4,Medium
+2025-01-02 16:45:00,908,45.2,Clear,Highway,Evening Peak,868.5,Medium
+2025-01-02 17:00:00,730,37.7,Cloudy,Highway,Evening Peak,741.0,Medium
+2025-01-02 17:15:00,731,24.6,Clear,Residential,Evening Peak,583.2,High
+2025-01-02 17:30:00,735,24.6,Rain,Arterial,Evening Peak,646.6,High
+2025-01-02 17:45:00,761,24.9,Rain,Collector,Evening Peak,679.4,High
+2025-01-02 18:00:00,656,41.6,Clear,Collector,Evening Peak,668.3,High
+2025-01-02 18:15:00,1013,5.0,Fog,Residential,Evening Peak,583.2,High
+2025-01-02 18:30:00,931,46.2,Clear,Highway,Evening Peak,856.2,Medium
+2025-01-02 18:45:00,677,25.3,Cloudy,Collector,Evening Peak,650.9,High
+2025-01-02 19:00:00,539,36.5,Clear,Residential,Evening Peak,571.4,High
+2025-01-02 19:15:00,799,40.9,Rain,Highway,Evening Peak,759.6,Medium
+2025-01-02 19:30:00,804,36.7,Clear,Collector,Evening Peak,735.9,High
+2025-01-02 19:45:00,837,46.7,Clear,Arterial,Evening Peak,807.7,High
+2025-01-02 20:00:00,810,28.8,Clear,Arterial,Evening Peak,738.8,High
+2025-01-02 20:15:00,730,21.6,Fog,Arterial,Evening Peak,661.8,High
+2025-01-02 20:30:00,666,39.5,Rain,Highway,Evening Peak,641.2,Medium
+2025-01-02 20:45:00,866,44.8,Cloudy,Highway,Evening Peak,842.3,Medium
+2025-01-02 21:00:00,447,57.4,Rain,Highway,Night,469.5,Low
+2025-01-02 21:15:00,419,57.4,Rain,Highway,Night,466.5,Low
+2025-01-02 21:30:00,448,59.5,Cloudy,Arterial,Night,500.5,Medium
+2025-01-02 21:45:00,480,50.5,Clear,Arterial,Night,486.4,Medium
+2025-01-02 22:00:00,694,41.9,Rain,Highway,Night,613.0,Medium
+2025-01-02 22:15:00,477,41.0,Cloudy,Collector,Night,479.0,Medium
+2025-01-02 22:30:00,481,47.2,Clear,Collector,Night,480.8,Medium
+2025-01-02 22:45:00,307,57.1,Clear,Arterial,Night,416.1,Low
+2025-01-02 23:00:00,408,40.8,Cloudy,Residential,Night,407.3,High
+2025-01-02 23:15:00,247,64.9,Clear,Arterial,Night,339.2,Low
+2025-01-02 23:30:00,190,45.2,Rain,Collector,Night,245.6,Low
+2025-01-02 23:45:00,675,64.2,Clear,Highway,Night,652.5,Medium
+2025-01-03 00:00:00,333,54.8,Clear,Collector,Night,363.1,Medium
+2025-01-03 00:15:00,520,32.6,Rain,Residential,Night,477.9,High
+2025-01-03 00:30:00,547,45.2,Clear,Collector,Night,529.6,Medium
+2025-01-03 00:45:00,349,61.3,Clear,Arterial,Night,422.5,Low
+2025-01-03 01:00:00,488,49.9,Cloudy,Arterial,Night,487.9,Medium
+2025-01-03 01:15:00,344,49.6,Rain,Arterial,Night,356.4,Low
+2025-01-03 01:30:00,208,63.9,Clear,Collector,Night,282.2,Low
+2025-01-03 01:45:00,434,48.9,Clear,Collector,Night,404.6,Medium
+2025-01-03 02:00:00,366,36.3,Rain,Residential,Night,397.9,High
+2025-01-03 02:15:00,369,39.6,Fog,Arterial,Night,354.0,Medium
+2025-01-03 02:30:00,817,54.8,Cloudy,Highway,Night,770.1,Medium
+2025-01-03 02:45:00,245,62.9,Clear,Arterial,Night,323.5,Low
+2025-01-03 03:00:00,634,65.8,Clear,Highway,Night,633.4,Medium
+2025-01-03 03:15:00,476,68.5,Clear,Highway,Night,505.5,Low
+2025-01-03 03:30:00,524,61.8,Clear,Arterial,Night,513.4,Medium
+2025-01-03 03:45:00,454,41.3,Cloudy,Collector,Night,413.5,Medium
+2025-01-03 04:00:00,634,54.2,Clear,Highway,Night,644.4,Medium
+2025-01-03 04:15:00,481,61.9,Cloudy,Highway,Night,501.7,Low
+2025-01-03 04:30:00,502,57.2,Cloudy,Highway,Night,533.0,Low
+2025-01-03 04:45:00,527,29.1,Cloudy,Residential,Night,502.5,High
+2025-01-03 05:00:00,624,46.1,Clear,Collector,Night,569.1,High
+2025-01-03 05:15:00,645,49.1,Rain,Highway,Night,611.5,Medium
+2025-01-03 05:30:00,487,62.3,Cloudy,Highway,Night,505.5,Low
+2025-01-03 05:45:00,459,51.9,Cloudy,Arterial,Night,434.0,Medium
+2025-01-03 06:00:00,1089,34.6,Clear,Highway,Morning Peak,969.2,High
+2025-01-03 06:15:00,652,52.1,Clear,Arterial,Morning Peak,681.9,Medium
+2025-01-03 06:30:00,808,21.7,Rain,Arterial,Morning Peak,716.7,High
+2025-01-03 06:45:00,555,26.3,Clear,Residential,Morning Peak,532.7,High
+2025-01-03 07:00:00,805,53.4,Clear,Highway,Morning Peak,785.5,Medium
+2025-01-03 07:15:00,711,30.3,Cloudy,Collector,Morning Peak,720.9,High
+2025-01-03 07:30:00,856,54.5,Cloudy,Highway,Morning Peak,787.7,Medium
+2025-01-03 07:45:00,552,13.4,Fog,Residential,Morning Peak,524.4,High
+2025-01-03 08:00:00,547,37.4,Clear,Residential,Morning Peak,550.4,High
+2025-01-03 08:15:00,754,26.0,Rain,Collector,Morning Peak,679.7,High
+2025-01-03 08:30:00,777,36.0,Clear,Arterial,Morning Peak,726.4,High
+2025-01-03 08:45:00,984,35.3,Cloudy,Highway,Morning Peak,909.1,High
+2025-01-03 09:00:00,847,29.4,Cloudy,Collector,Morning Peak,791.8,High
+2025-01-03 09:15:00,655,39.6,Clear,Collector,Morning Peak,649.6,High
+2025-01-03 09:30:00,774,43.7,Clear,Highway,Morning Peak,772.3,Medium
+2025-01-03 09:45:00,795,32.2,Clear,Arterial,Morning Peak,770.0,High
+2025-01-03 10:00:00,722,11.2,Fog,Arterial,Morning Peak,660.2,High
+2025-01-03 10:15:00,527,42.0,Cloudy,Collector,Morning Peak,537.0,High
+2025-01-03 10:30:00,521,29.0,Rain,Collector,Morning Peak,531.2,High
+2025-01-03 10:45:00,697,29.1,Rain,Arterial,Morning Peak,668.8,Medium
+2025-01-03 11:00:00,400,50.9,Clear,Arterial,Midday,394.2,Low
+2025-01-03 11:15:00,587,46.1,Rain,Highway,Midday,512.4,Medium
+2025-01-03 11:30:00,543,51.0,Clear,Arterial,Midday,477.0,Medium
+2025-01-03 11:45:00,677,56.4,Clear,Highway,Midday,642.5,Medium
+2025-01-03 12:00:00,573,33.7,Rain,Collector,Midday,521.5,Medium
+2025-01-03 12:15:00,198,58.7,Rain,Arterial,Midday,243.5,Low
+2025-01-03 12:30:00,449,68.6,Clear,Arterial,Midday,512.5,Medium
+2025-01-03 12:45:00,670,57.0,Cloudy,Highway,Midday,640.3,Medium
+2025-01-03 13:00:00,414,73.3,Cloudy,Highway,Midday,501.9,Low
+2025-01-03 13:15:00,345,45.5,Rain,Arterial,Midday,369.0,Low
+2025-01-03 13:30:00,493,56.1,Cloudy,Highway,Midday,471.1,Low
+2025-01-03 13:45:00,592,61.6,Clear,Highway,Midday,596.0,Medium
+2025-01-03 14:00:00,607,35.7,Clear,Collector,Midday,560.9,High
+2025-01-03 14:15:00,653,48.9,Clear,Arterial,Midday,594.0,Medium
+2025-01-03 14:30:00,326,55.5,Cloudy,Arterial,Midday,330.7,Low
+2025-01-03 14:45:00,481,34.2,Rain,Arterial,Midday,446.0,Medium
+2025-01-03 15:00:00,484,57.5,Clear,Collector,Midday,468.5,Medium
+2025-01-03 15:15:00,465,53.9,Clear,Arterial,Midday,497.4,Medium
+2025-01-03 15:30:00,466,41.4,Clear,Collector,Midday,436.5,Medium
+2025-01-03 15:45:00,455,43.5,Cloudy,Residential,Midday,483.3,High
+2025-01-03 16:00:00,834,20.6,Rain,Arterial,Evening Peak,695.7,High
+2025-01-03 16:15:00,767,44.5,Clear,Arterial,Evening Peak,745.5,High
+2025-01-03 16:30:00,518,38.7,Clear,Collector,Evening Peak,570.7,High
+2025-01-03 16:45:00,732,34.8,Cloudy,Arterial,Evening Peak,674.2,High
+2025-01-03 17:00:00,743,41.8,Clear,Arterial,Evening Peak,714.3,High
+2025-01-03 17:15:00,676,33.8,Rain,Arterial,Evening Peak,640.2,Medium
+2025-01-03 17:30:00,940,47.7,Clear,Highway,Evening Peak,867.2,Medium
+2025-01-03 17:45:00,832,47.9,Clear,Highway,Evening Peak,805.6,Medium
+2025-01-03 18:00:00,663,34.0,Rain,Arterial,Evening Peak,609.0,Medium
+2025-01-03 18:15:00,824,52.4,Clear,Highway,Evening Peak,799.9,Medium
+2025-01-03 18:30:00,408,55.0,Clear,Arterial,Evening Peak,495.6,Low
+2025-01-03 18:45:00,631,44.0,Clear,Arterial,Evening Peak,630.0,Medium
+2025-01-03 19:00:00,563,25.3,Clear,Residential,Evening Peak,520.7,High
+2025-01-03 19:15:00,674,57.9,Clear,Highway,Evening Peak,721.2,Medium
+2025-01-03 19:30:00,805,37.7,Clear,Arterial,Evening Peak,775.8,High
+2025-01-03 19:45:00,698,39.8,Clear,Arterial,Evening Peak,654.1,Medium
+2025-01-03 20:00:00,807,55.8,Clear,Highway,Evening Peak,765.0,Medium
+2025-01-03 20:15:00,745,41.8,Cloudy,Highway,Evening Peak,696.9,Medium
+2025-01-03 20:30:00,844,53.1,Cloudy,Highway,Evening Peak,832.6,High
+2025-01-03 20:45:00,924,44.4,Clear,Highway,Evening Peak,871.1,Medium
+2025-01-03 21:00:00,495,69.0,Clear,Highway,Night,543.1,Low
+2025-01-03 21:15:00,419,53.6,Cloudy,Arterial,Night,426.2,Low
+2025-01-03 21:30:00,520,34.0,Rain,Arterial,Night,451.4,Medium
+2025-01-03 21:45:00,367,60.0,Rain,Highway,Night,428.3,Low
+2025-01-03 22:00:00,583,65.4,Clear,Highway,Night,572.3,Low
+2025-01-03 22:15:00,541,68.8,Clear,Highway,Night,564.1,Low
+2025-01-03 22:30:00,405,58.1,Clear,Arterial,Night,394.9,Low
+2025-01-03 22:45:00,362,50.0,Clear,Arterial,Night,368.7,Low
+2025-01-03 23:00:00,436,47.1,Cloudy,Arterial,Night,458.5,Medium
+2025-01-03 23:15:00,811,64.5,Clear,Highway,Night,744.4,Medium
+2025-01-03 23:30:00,553,59.5,Clear,Highway,Night,569.9,Low
+2025-01-03 23:45:00,454,49.2,Clear,Residential,Night,396.6,High
+2025-01-04 00:00:00,819,46.2,Cloudy,Highway,Night,717.8,Medium
+2025-01-04 00:15:00,527,65.1,Clear,Highway,Night,537.1,Low
+2025-01-04 00:30:00,799,45.8,Rain,Highway,Night,756.6,Medium
+2025-01-04 00:45:00,421,39.4,Clear,Residential,Night,379.1,High
+2025-01-04 01:00:00,625,45.9,Rain,Arterial,Night,595.4,Medium
+2025-01-04 01:15:00,506,55.3,Clear,Arterial,Night,530.6,Medium
+2025-01-04 01:30:00,455,32.3,Rain,Residential,Night,402.2,High
+2025-01-04 01:45:00,582,50.4,Rain,Highway,Night,545.8,Low
+2025-01-04 02:00:00,348,32.8,Fog,Residential,Night,340.4,High
+2025-01-04 02:15:00,599,58.9,Rain,Highway,Night,549.5,Medium
+2025-01-04 02:30:00,523,41.6,Rain,Arterial,Night,480.2,Medium
+2025-01-04 02:45:00,418,64.2,Cloudy,Arterial,Night,485.1,Low
+2025-01-04 03:00:00,384,44.9,Rain,Arterial,Night,401.9,Low
+2025-01-04 03:15:00,391,48.5,Clear,Residential,Night,398.2,High
+2025-01-04 03:30:00,704,58.1,Cloudy,Highway,Night,668.0,Medium
+2025-01-04 03:45:00,561,29.3,Cloudy,Residential,Night,510.1,High
+2025-01-04 04:00:00,343,50.8,Rain,Arterial,Night,387.7,Low
+2025-01-04 04:15:00,343,61.7,Clear,Arterial,Night,377.6,Low
+2025-01-04 04:30:00,464,37.4,Clear,Residential,Night,473.6,High
+2025-01-04 04:45:00,766,54.9,Cloudy,Highway,Night,738.9,Medium
+2025-01-04 05:00:00,552,38.7,Clear,Residential,Night,524.2,High
+2025-01-04 05:15:00,276,64.1,Clear,Arterial,Night,323.2,Low
+2025-01-04 05:30:00,390,52.4,Clear,Collector,Night,384.5,Medium
+2025-01-04 05:45:00,483,67.4,Clear,Highway,Night,503.7,Low
+2025-01-04 06:00:00,609,43.8,Clear,Arterial,Morning Peak,619.1,Medium
+2025-01-04 06:15:00,825,30.3,Clear,Collector,Morning Peak,716.7,High
+2025-01-04 06:30:00,476,47.9,Clear,Arterial,Morning Peak,534.0,Medium
+2025-01-04 06:45:00,624,70.3,Clear,Highway,Morning Peak,713.2,Medium
+2025-01-04 07:00:00,715,46.2,Clear,Highway,Morning Peak,718.9,Medium
+2025-01-04 07:15:00,673,30.0,Cloudy,Collector,Morning Peak,623.7,High
+2025-01-04 07:30:00,881,43.8,Clear,Highway,Morning Peak,810.7,Medium
+2025-01-04 07:45:00,690,28.5,Fog,Collector,Morning Peak,657.4,High
+2025-01-04 08:00:00,775,5.1,Rain,Residential,Morning Peak,583.2,High
+2025-01-04 08:15:00,607,56.8,Cloudy,Highway,Morning Peak,652.7,Medium
+2025-01-04 08:30:00,947,44.8,Clear,Highway,Morning Peak,897.7,Medium
+2025-01-04 08:45:00,604,37.5,Cloudy,Collector,Morning Peak,627.3,High
+2025-01-04 09:00:00,894,39.9,Rain,Highway,Morning Peak,804.9,Medium
+2025-01-04 09:15:00,488,53.7,Cloudy,Arterial,Morning Peak,548.4,Medium
+2025-01-04 09:30:00,641,23.0,Rain,Collector,Morning Peak,592.3,High
+2025-01-04 09:45:00,667,41.2,Cloudy,Arterial,Morning Peak,655.3,Medium
+2025-01-04 10:00:00,773,26.5,Cloudy,Arterial,Morning Peak,731.7,High
+2025-01-04 10:15:00,458,45.4,Clear,Collector,Morning Peak,526.4,Medium
+2025-01-04 10:30:00,644,37.2,Cloudy,Arterial,Morning Peak,665.3,Medium
+2025-01-04 10:45:00,685,53.5,Clear,Highway,Morning Peak,706.5,Medium
+2025-01-04 11:00:00,478,44.7,Cloudy,Arterial,Midday,459.6,Medium
+2025-01-04 11:15:00,509,29.8,Rain,Residential,Midday,450.6,High
+2025-01-04 11:30:00,568,43.9,Clear,Arterial,Midday,489.2,Medium
+2025-01-04 11:45:00,358,58.8,Cloudy,Arterial,Midday,429.0,Low
+2025-01-04 12:00:00,527,47.9,Clear,Arterial,Midday,499.1,Medium
+2025-01-04 12:15:00,747,49.6,Cloudy,Highway,Midday,694.0,Medium
+2025-01-04 12:30:00,401,77.1,Clear,Highway,Midday,483.3,Low
+2025-01-04 12:45:00,660,51.4,Rain,Highway,Midday,587.7,Medium
+2025-01-04 13:00:00,530,44.7,Clear,Residential,Midday,480.6,High
+2025-01-04 13:15:00,560,55.5,Fog,Highway,Midday,584.9,Low
+2025-01-04 13:30:00,281,41.4,Rain,Collector,Midday,309.0,Medium
+2025-01-04 13:45:00,698,63.4,Cloudy,Highway,Midday,657.3,Medium
+2025-01-04 14:00:00,452,49.8,Rain,Highway,Midday,449.1,Low
+2025-01-04 14:15:00,399,51.1,Rain,Arterial,Midday,439.5,Low
+2025-01-04 14:30:00,415,39.2,Fog,Arterial,Midday,424.5,Medium
+2025-01-04 14:45:00,502,43.4,Clear,Collector,Midday,443.2,Medium
+2025-01-04 15:00:00,348,46.6,Cloudy,Residential,Midday,403.9,High
+2025-01-04 15:15:00,341,51.5,Clear,Residential,Midday,392.2,High
+2025-01-04 15:30:00,601,64.5,Cloudy,Highway,Midday,594.1,Medium
+2025-01-04 15:45:00,536,47.7,Clear,Collector,Midday,484.9,High
+2025-01-04 16:00:00,1073,36.0,Cloudy,Highway,Evening Peak,989.2,High
+2025-01-04 16:15:00,467,36.2,Cloudy,Residential,Evening Peak,503.1,High
+2025-01-04 16:30:00,676,44.4,Clear,Arterial,Evening Peak,636.1,Medium
+2025-01-04 16:45:00,515,49.2,Cloudy,Arterial,Evening Peak,549.5,Medium
+2025-01-04 17:00:00,927,33.4,Rain,Highway,Evening Peak,919.9,Medium
+2025-01-04 17:15:00,702,46.0,Rain,Highway,Evening Peak,695.0,Medium
+2025-01-04 17:30:00,732,41.4,Cloudy,Highway,Evening Peak,691.0,Medium
+2025-01-04 17:45:00,572,28.5,Cloudy,Residential,Evening Peak,534.0,High
+2025-01-04 18:00:00,631,18.8,Rain,Collector,Evening Peak,627.3,High
+2025-01-04 18:15:00,677,29.2,Clear,Residential,Evening Peak,583.2,High
+2025-01-04 18:30:00,866,55.1,Clear,Highway,Evening Peak,874.5,Medium
+2025-01-04 18:45:00,639,42.0,Clear,Arterial,Evening Peak,643.4,Medium
+2025-01-04 19:00:00,657,53.3,Cloudy,Highway,Evening Peak,704.2,Medium
+2025-01-04 19:15:00,724,44.6,Clear,Arterial,Evening Peak,688.6,High
+2025-01-04 19:30:00,634,22.2,Rain,Arterial,Evening Peak,597.8,High
+2025-01-04 19:45:00,944,38.1,Cloudy,Highway,Evening Peak,874.4,Medium
+2025-01-04 20:00:00,559,49.5,Clear,Arterial,Evening Peak,623.2,Medium
+2025-01-04 20:15:00,626,30.4,Rain,Highway,Evening Peak,611.7,Medium
+2025-01-04 20:30:00,636,27.6,Rain,Arterial,Evening Peak,591.3,Medium
+2025-01-04 20:45:00,789,43.6,Clear,Arterial,Evening Peak,759.2,High
+2025-01-04 21:00:00,609,67.6,Clear,Highway,Night,570.0,Medium
+2025-01-04 21:15:00,397,46.3,Clear,Residential,Night,346.6,High
+2025-01-04 21:30:00,320,67.1,Clear,Arterial,Night,403.8,Low
+2025-01-04 21:45:00,622,44.2,Clear,Collector,Night,564.6,High
+2025-01-04 22:00:00,302,54.2,Rain,Arterial,Night,337.7,Low
+2025-01-04 22:15:00,337,53.4,Clear,Collector,Night,389.6,Medium
+2025-01-04 22:30:00,486,49.3,Clear,Collector,Night,511.2,Medium
+2025-01-04 22:45:00,207,46.2,Cloudy,Residential,Night,266.7,Low
+2025-01-04 23:00:00,567,55.7,Cloudy,Arterial,Night,599.9,Medium
+2025-01-04 23:15:00,662,56.0,Rain,Highway,Night,640.4,Medium
+2025-01-04 23:30:00,693,54.0,Rain,Highway,Night,655.8,Medium
+2025-01-04 23:45:00,484,53.8,Clear,Arterial,Night,490.9,Medium
+2025-01-05 00:00:00,571,59.4,Clear,Highway,Night,533.3,Low
+2025-01-05 00:15:00,468,57.9,Fog,Highway,Night,503.8,Low
+2025-01-05 00:30:00,574,63.8,Cloudy,Highway,Night,516.6,Low
+2025-01-05 00:45:00,308,47.8,Fog,Arterial,Night,321.8,Low
+2025-01-05 01:00:00,646,57.9,Clear,Highway,Night,620.2,Medium
+2025-01-05 01:15:00,513,44.8,Rain,Arterial,Night,470.8,Medium
+2025-01-05 01:30:00,590,36.0,Cloudy,Collector,Night,521.4,High
+2025-01-05 01:45:00,463,52.9,Clear,Collector,Night,511.1,Medium
+2025-01-05 02:00:00,696,62.9,Cloudy,Highway,Night,695.2,Medium
+2025-01-05 02:15:00,386,65.1,Cloudy,Arterial,Night,414.8,Low
+2025-01-05 02:30:00,365,64.3,Clear,Arterial,Night,402.0,Low
+2025-01-05 02:45:00,474,49.3,Clear,Arterial,Night,437.7,Medium
+2025-01-05 03:00:00,376,49.3,Rain,Arterial,Night,408.8,Low
+2025-01-05 03:15:00,621,72.8,Clear,Highway,Night,624.0,Medium
+2025-01-05 03:30:00,298,44.2,Clear,Residential,Night,273.6,Medium
+2025-01-05 03:45:00,489,67.3,Clear,Highway,Night,518.4,Low
+2025-01-05 04:00:00,493,55.5,Clear,Collector,Night,506.1,Medium
+2025-01-05 04:15:00,522,45.3,Rain,Arterial,Night,520.9,Medium
+2025-01-05 04:30:00,477,68.5,Rain,Highway,Night,507.3,Low
+2025-01-05 04:45:00,497,44.6,Clear,Collector,Night,467.9,Medium
+2025-01-05 05:00:00,529,44.0,Fog,Highway,Night,548.3,Low
+2025-01-05 05:15:00,422,45.5,Rain,Collector,Night,420.3,Medium
+2025-01-05 05:30:00,583,45.7,Clear,Arterial,Night,563.4,Medium
+2025-01-05 05:45:00,683,46.6,Rain,Highway,Night,613.0,Medium
+2025-01-05 06:00:00,902,45.1,Clear,Highway,Morning Peak,865.3,Medium
+2025-01-05 06:15:00,860,16.3,Fog,Collector,Morning Peak,723.5,High
+2025-01-05 06:30:00,729,52.7,Cloudy,Highway,Morning Peak,717.9,Medium
+2025-01-05 06:45:00,527,33.3,Cloudy,Residential,Morning Peak,503.7,High
+2025-01-05 07:00:00,557,38.8,Clear,Collector,Morning Peak,552.5,High
+2025-01-05 07:15:00,611,32.6,Rain,Collector,Morning Peak,626.8,High
+2025-01-05 07:30:00,539,80.7,Clear,Highway,Morning Peak,622.1,Low
+2025-01-05 07:45:00,616,41.8,Clear,Collector,Morning Peak,636.3,High
+2025-01-05 08:00:00,577,32.5,Clear,Residential,Morning Peak,583.2,High
+2025-01-05 08:15:00,900,27.0,Rain,Highway,Morning Peak,810.3,Medium
+2025-01-05 08:30:00,681,39.4,Clear,Arterial,Morning Peak,688.8,Medium
+2025-01-05 08:45:00,741,39.1,Rain,Highway,Morning Peak,723.9,Medium
+2025-01-05 09:00:00,708,35.8,Cloudy,Arterial,Morning Peak,681.6,High
+2025-01-05 09:15:00,723,33.8,Clear,Collector,Morning Peak,704.5,High
+2025-01-05 09:30:00,552,56.9,Clear,Arterial,Morning Peak,643.5,Medium
+2025-01-05 09:45:00,583,52.9,Clear,Arterial,Morning Peak,600.2,Medium
+2025-01-05 10:00:00,554,56.1,Cloudy,Highway,Morning Peak,576.3,Low
+2025-01-05 10:15:00,685,36.4,Rain,Highway,Morning Peak,637.7,Medium
+2025-01-05 10:30:00,725,59.5,Clear,Highway,Morning Peak,763.4,Medium
+2025-01-05 10:45:00,649,24.7,Rain,Collector,Morning Peak,637.7,High
+2025-01-05 11:00:00,311,54.4,Clear,Arterial,Midday,338.5,Low
+2025-01-05 11:15:00,361,52.5,Rain,Arterial,Midday,335.3,Low
+2025-01-05 11:30:00,279,50.5,Rain,Collector,Midday,302.4,Low
+2025-01-05 11:45:00,610,38.5,Rain,Highway,Midday,565.9,Medium
+2025-01-05 12:00:00,639,54.3,Cloudy,Highway,Midday,605.4,Medium
+2025-01-05 12:15:00,636,48.9,Rain,Highway,Midday,598.2,Medium
+2025-01-05 12:30:00,421,47.1,Clear,Residential,Midday,410.0,High
+2025-01-05 12:45:00,243,56.3,Clear,Collector,Midday,326.5,Low
+2025-01-05 13:00:00,349,57.3,Clear,Arterial,Midday,395.1,Low
+2025-01-05 13:15:00,543,66.0,Cloudy,Highway,Midday,569.6,Low
+2025-01-05 13:30:00,544,60.0,Cloudy,Highway,Midday,548.1,Low
+2025-01-05 13:45:00,429,57.8,Cloudy,Arterial,Midday,462.8,Low
+2025-01-05 14:00:00,584,34.1,Rain,Arterial,Midday,534.7,Medium
+2025-01-05 14:15:00,513,32.9,Clear,Residential,Midday,443.7,High
+2025-01-05 14:30:00,306,57.0,Cloudy,Collector,Midday,361.6,Low
+2025-01-05 14:45:00,498,56.5,Clear,Arterial,Midday,520.4,Medium
+2025-01-05 15:00:00,494,53.0,Clear,Collector,Midday,519.0,Medium
+2025-01-05 15:15:00,327,41.7,Cloudy,Residential,Midday,348.4,Medium
+2025-01-05 15:30:00,518,33.4,Fog,Arterial,Midday,447.7,Medium
+2025-01-05 15:45:00,402,63.1,Cloudy,Arterial,Midday,420.3,Low
+2025-01-05 16:00:00,478,28.5,Clear,Residential,Evening Peak,474.4,High
+2025-01-05 16:15:00,862,50.3,Cloudy,Highway,Evening Peak,832.5,Medium
+2025-01-05 16:30:00,665,34.9,Clear,Residential,Evening Peak,583.2,High
+2025-01-05 16:45:00,784,42.6,Rain,Highway,Evening Peak,724.8,Medium
+2025-01-05 17:00:00,636,38.1,Cloudy,Arterial,Evening Peak,600.2,Medium
+2025-01-05 17:15:00,557,36.7,Clear,Collector,Evening Peak,512.5,High
+2025-01-05 17:30:00,710,40.4,Clear,Arterial,Evening Peak,614.7,High
+2025-01-05 17:45:00,635,38.1,Clear,Arterial,Evening Peak,623.3,Medium
+2025-01-05 18:00:00,659,21.7,Fog,Arterial,Evening Peak,668.1,High
+2025-01-05 18:15:00,851,50.8,Clear,Highway,Evening Peak,863.5,Medium
+2025-01-05 18:30:00,677,46.0,Rain,Highway,Evening Peak,651.6,Medium
+2025-01-05 18:45:00,707,45.3,Cloudy,Highway,Evening Peak,700.7,Medium
+2025-01-05 19:00:00,386,55.3,Cloudy,Arterial,Evening Peak,431.5,High
+2025-01-05 19:15:00,705,43.9,Clear,Arterial,Evening Peak,661.2,High
+2025-01-05 19:30:00,671,45.6,Fog,Highway,Evening Peak,640.8,Medium
+2025-01-05 19:45:00,655,31.6,Clear,Residential,Evening Peak,583.2,High
+2025-01-05 20:00:00,683,44.8,Cloudy,Arterial,Evening Peak,673.0,Medium
+2025-01-05 20:15:00,709,40.8,Cloudy,Arterial,Evening Peak,695.7,High
+2025-01-05 20:30:00,502,52.0,Cloudy,Arterial,Evening Peak,566.5,Medium
+2025-01-05 20:45:00,803,26.1,Fog,Highway,Evening Peak,725.5,Medium
+2025-01-05 21:00:00,612,42.9,Clear,Collector,Night,564.0,High
+2025-01-05 21:15:00,617,47.1,Cloudy,Arterial,Night,549.2,Medium
+2025-01-05 21:30:00,704,57.4,Clear,Highway,Night,631.7,Medium
+2025-01-05 21:45:00,459,44.1,Clear,Residential,Night,410.2,High
+2025-01-05 22:00:00,304,59.5,Clear,Collector,Night,371.7,Low
+2025-01-05 22:15:00,503,50.0,Clear,Collector,Night,484.2,Medium
+2025-01-05 22:30:00,402,51.4,Clear,Collector,Night,371.5,Medium
+2025-01-05 22:45:00,484,37.2,Clear,Residential,Night,450.4,High
+2025-01-05 23:00:00,347,67.0,Clear,Arterial,Night,374.7,Low
+2025-01-05 23:15:00,400,58.1,Cloudy,Arterial,Night,468.0,Low
+2025-01-05 23:30:00,439,49.6,Cloudy,Arterial,Night,427.7,Medium
+2025-01-05 23:45:00,618,61.3,Clear,Highway,Night,621.0,Medium
+2025-01-06 00:00:00,647,52.3,Clear,Highway,Night,635.4,Medium
+2025-01-06 00:15:00,523,66.4,Clear,Highway,Night,517.8,Low
+2025-01-06 00:30:00,266,60.9,Cloudy,Arterial,Night,331.1,Low
+2025-01-06 00:45:00,607,40.8,Clear,Collector,Night,568.3,High
+2025-01-06 01:00:00,706,47.5,Clear,Collector,Night,648.5,High
+2025-01-06 01:15:00,641,55.5,Clear,Highway,Night,619.6,Medium
+2025-01-06 01:30:00,438,73.3,Clear,Highway,Night,456.3,Low
+2025-01-06 01:45:00,331,73.1,Clear,Arterial,Night,417.7,Low
+2025-01-06 02:00:00,479,58.4,Cloudy,Arterial,Night,478.8,Medium
+2025-01-06 02:15:00,574,33.9,Cloudy,Residential,Night,523.9,High
+2025-01-06 02:30:00,281,40.6,Cloudy,Residential,Night,322.5,Medium
+2025-01-06 02:45:00,406,34.3,Cloudy,Residential,Night,401.3,High
+2025-01-06 03:00:00,443,45.5,Cloudy,Collector,Night,444.9,Medium
+2025-01-06 03:15:00,519,35.9,Clear,Residential,Night,492.0,High
+2025-01-06 03:30:00,380,44.6,Rain,Arterial,Night,402.1,Low
+2025-01-06 03:45:00,410,66.3,Cloudy,Highway,Night,488.3,Low
+2025-01-06 04:00:00,661,59.9,Clear,Highway,Night,634.6,Medium
+2025-01-06 04:15:00,549,52.6,Cloudy,Arterial,Night,537.4,Medium
+2025-01-06 04:30:00,581,57.6,Clear,Highway,Night,590.7,Low
+2025-01-06 04:45:00,637,55.0,Cloudy,Highway,Night,595.1,Medium
+2025-01-06 05:00:00,365,42.0,Cloudy,Residential,Night,336.7,High
+2025-01-06 05:15:00,493,54.5,Rain,Highway,Night,505.4,Low
+2025-01-06 05:30:00,538,35.8,Rain,Residential,Night,486.3,High
+2025-01-06 05:45:00,465,47.8,Cloudy,Collector,Night,429.3,Medium
+2025-01-06 06:00:00,696,30.9,Cloudy,Arterial,Morning Peak,671.7,Medium
+2025-01-06 06:15:00,813,20.2,Rain,Collector,Morning Peak,763.9,High
+2025-01-06 06:30:00,519,52.1,Clear,Arterial,Morning Peak,524.9,Medium
+2025-01-06 06:45:00,577,34.3,Rain,Arterial,Morning Peak,598.2,Medium
+2025-01-06 07:00:00,828,39.4,Cloudy,Highway,Morning Peak,718.8,Medium
+2025-01-06 07:15:00,575,40.8,Clear,Residential,Morning Peak,575.5,High
+2025-01-06 07:30:00,900,40.2,Clear,Highway,Morning Peak,881.6,Medium
+2025-01-06 07:45:00,788,41.5,Rain,Highway,Morning Peak,744.8,Medium
+2025-01-06 08:00:00,526,43.1,Clear,Collector,Morning Peak,553.6,High
+2025-01-06 08:15:00,648,47.0,Clear,Arterial,Morning Peak,672.7,Medium
+2025-01-06 08:30:00,660,52.0,Clear,Arterial,Morning Peak,632.6,Medium
+2025-01-06 08:45:00,747,42.7,Clear,Arterial,Morning Peak,724.8,High
+2025-01-06 09:00:00,855,44.6,Clear,Highway,Morning Peak,812.6,Medium
+2025-01-06 09:15:00,693,37.7,Cloudy,Collector,Morning Peak,715.6,High
+2025-01-06 09:30:00,847,44.6,Clear,Highway,Morning Peak,775.2,Medium
+2025-01-06 09:45:00,788,39.0,Rain,Highway,Morning Peak,738.5,Medium
+2025-01-06 10:00:00,728,34.2,Rain,Highway,Morning Peak,669.0,Medium
+2025-01-06 10:15:00,673,37.8,Clear,Arterial,Morning Peak,630.7,Medium
+2025-01-06 10:30:00,602,46.2,Clear,Arterial,Morning Peak,644.0,Medium
+2025-01-06 10:45:00,834,35.1,Cloudy,Arterial,Morning Peak,776.4,High
+2025-01-06 11:00:00,744,48.5,Clear,Highway,Midday,664.0,Medium
+2025-01-06 11:15:00,663,62.9,Clear,Highway,Midday,630.5,Medium
+2025-01-06 11:30:00,464,35.6,Fog,Arterial,Midday,419.6,Medium
+2025-01-06 11:45:00,580,53.2,Fog,Highway,Midday,547.4,Low
+2025-01-06 12:00:00,275,43.8,Rain,Collector,Midday,271.8,Low
+2025-01-06 12:15:00,395,38.9,Clear,Residential,Midday,379.7,High
+2025-01-06 12:30:00,432,55.4,Cloudy,Arterial,Midday,439.1,Low
+2025-01-06 12:45:00,446,34.8,Cloudy,Residential,Midday,399.3,High
+2025-01-06 13:00:00,644,67.5,Clear,Highway,Midday,641.0,Medium
+2025-01-06 13:15:00,696,56.0,Cloudy,Highway,Midday,660.6,Medium
+2025-01-06 13:30:00,340,54.1,Clear,Collector,Midday,360.0,Medium
+2025-01-06 13:45:00,341,57.8,Clear,Collector,Midday,378.1,Medium
+2025-01-06 14:00:00,587,36.5,Cloudy,Collector,Midday,582.7,High
+2025-01-06 14:15:00,679,53.3,Clear,Highway,Midday,687.1,Medium
+2025-01-06 14:30:00,375,55.4,Clear,Collector,Midday,378.0,Medium
+2025-01-06 14:45:00,408,41.5,Rain,Arterial,Midday,379.3,Medium
+2025-01-06 15:00:00,578,41.4,Fog,Highway,Midday,508.2,Medium
+2025-01-06 15:15:00,594,64.4,Cloudy,Highway,Midday,617.5,Medium
+2025-01-06 15:30:00,474,31.9,Rain,Residential,Midday,424.0,High
+2025-01-06 15:45:00,882,28.0,Fog,Highway,Midday,749.7,Medium
+2025-01-06 16:00:00,662,33.3,Clear,Collector,Evening Peak,685.9,High
+2025-01-06 16:15:00,716,36.6,Clear,Arterial,Evening Peak,686.4,High
+2025-01-06 16:30:00,446,54.3,Clear,Collector,Evening Peak,528.4,Medium
+2025-01-06 16:45:00,584,44.2,Clear,Collector,Evening Peak,611.4,High
+2025-01-06 17:00:00,781,17.4,Rain,Collector,Evening Peak,684.9,High
+2025-01-06 17:15:00,856,50.2,Clear,Highway,Evening Peak,848.5,Medium
+2025-01-06 17:30:00,305,63.5,Clear,Highway,Evening Peak,399.5,Low
+2025-01-06 17:45:00,718,37.7,Clear,Arterial,Evening Peak,722.6,High
+2025-01-06 18:00:00,861,35.6,Clear,Arterial,Evening Peak,783.7,High
+2025-01-06 18:15:00,580,49.1,Rain,Highway,Evening Peak,594.1,Low
+2025-01-06 18:30:00,985,41.5,Clear,Highway,Evening Peak,880.2,High
+2025-01-06 18:45:00,321,58.9,Clear,Arterial,Evening Peak,401.0,Low
+2025-01-06 19:00:00,918,45.1,Clear,Highway,Evening Peak,851.0,Medium
+2025-01-06 19:15:00,809,45.5,Cloudy,Highway,Evening Peak,718.7,Medium
+2025-01-06 19:30:00,370,36.1,Cloudy,Residential,Evening Peak,410.2,High
+2025-01-06 19:45:00,861,42.0,Cloudy,Highway,Evening Peak,798.4,Medium
+2025-01-06 20:00:00,772,25.0,Clear,Residential,Evening Peak,583.2,High
+2025-01-06 20:15:00,682,29.6,Clear,Residential,Evening Peak,583.2,High
+2025-01-06 20:30:00,877,35.5,Rain,Highway,Evening Peak,793.1,Low
+2025-01-06 20:45:00,593,30.4,Cloudy,Collector,Evening Peak,567.3,High
+2025-01-06 21:00:00,206,59.4,Cloudy,Arterial,Night,273.8,Low
+2025-01-06 21:15:00,500,47.2,Cloudy,Collector,Night,520.1,Medium
+2025-01-06 21:30:00,791,50.4,Rain,Highway,Night,698.0,Medium
+2025-01-06 21:45:00,720,58.8,Clear,Highway,Night,661.9,Medium
+2025-01-06 22:00:00,361,70.9,Clear,Highway,Night,396.3,Low
+2025-01-06 22:15:00,246,63.9,Cloudy,Arterial,Night,284.1,Low
+2025-01-06 22:30:00,323,41.9,Clear,Residential,Night,343.1,Medium
+2025-01-06 22:45:00,237,53.7,Rain,Collector,Night,297.1,Low
+2025-01-06 23:00:00,425,49.2,Cloudy,Collector,Night,460.7,Medium
+2025-01-06 23:15:00,465,26.3,Rain,Residential,Night,440.3,High
+2025-01-06 23:30:00,256,45.5,Rain,Collector,Night,348.2,Low
+2025-01-06 23:45:00,679,54.1,Cloudy,Highway,Night,636.0,Medium
+2025-01-07 00:00:00,489,43.2,Rain,Collector,Night,461.6,Medium
+2025-01-07 00:15:00,357,57.1,Cloudy,Arterial,Night,361.5,Low
+2025-01-07 00:30:00,570,53.0,Rain,Highway,Night,567.3,Low
+2025-01-07 00:45:00,196,70.7,Clear,Arterial,Night,297.1,Low
+2025-01-07 01:00:00,382,38.4,Cloudy,Residential,Night,390.4,High
+2025-01-07 01:15:00,591,61.3,Cloudy,Highway,Night,556.2,Medium
+2025-01-07 01:30:00,439,59.1,Clear,Arterial,Night,469.1,Medium
+2025-01-07 01:45:00,634,53.8,Clear,Highway,Night,607.0,Medium
+2025-01-07 02:00:00,618,51.5,Rain,Highway,Night,588.4,Medium
+2025-01-07 02:15:00,560,61.4,Cloudy,Highway,Night,543.2,Low
+2025-01-07 02:30:00,453,50.8,Clear,Collector,Night,483.5,Medium
+2025-01-07 02:45:00,535,46.9,Clear,Collector,Night,560.3,High
+2025-01-07 03:00:00,579,65.2,Clear,Highway,Night,555.4,Low
+2025-01-07 03:15:00,627,68.6,Clear,Highway,Night,643.6,Medium
+2025-01-07 03:30:00,569,46.4,Rain,Highway,Night,467.6,Low
+2025-01-07 03:45:00,516,64.8,Clear,Highway,Night,548.1,Low
+2025-01-07 04:00:00,480,59.3,Clear,Arterial,Night,448.1,Medium
+2025-01-07 04:15:00,356,53.6,Cloudy,Collector,Night,372.3,Medium
+2025-01-07 04:30:00,464,59.0,Clear,Arterial,Night,448.4,Medium
+2025-01-07 04:45:00,423,72.1,Clear,Arterial,Night,469.0,Low
+2025-01-07 05:00:00,385,60.0,Cloudy,Arterial,Night,440.4,Low
+2025-01-07 05:15:00,552,67.7,Cloudy,Highway,Night,521.4,Low
+2025-01-07 05:30:00,532,47.3,Fog,Highway,Night,500.9,Low
+2025-01-07 05:45:00,231,43.4,Cloudy,Residential,Night,254.7,Medium
+2025-01-07 06:00:00,684,33.9,Clear,Collector,Morning Peak,694.3,High
+2025-01-07 06:15:00,667,19.8,Rain,Residential,Morning Peak,583.2,High
+2025-01-07 06:30:00,738,15.3,Rain,Residential,Morning Peak,583.2,High
+2025-01-07 06:45:00,579,45.9,Cloudy,Arterial,Morning Peak,587.1,High
+2025-01-07 07:00:00,858,5.0,Fog,Residential,Morning Peak,583.2,High
+2025-01-07 07:15:00,596,32.3,Rain,Arterial,Morning Peak,601.6,Medium
+2025-01-07 07:30:00,709,40.6,Rain,Highway,Morning Peak,667.2,Medium
+2025-01-07 07:45:00,696,57.6,Clear,Highway,Morning Peak,706.7,Medium
+2025-01-07 08:00:00,611,58.7,Cloudy,Highway,Morning Peak,643.3,Medium
+2025-01-07 08:15:00,986,36.9,Clear,Highway,Morning Peak,885.0,High
+2025-01-07 08:30:00,798,38.6,Cloudy,Arterial,Morning Peak,713.6,High
+2025-01-07 08:45:00,709,28.2,Cloudy,Collector,Morning Peak,648.2,High
+2025-01-07 09:00:00,537,27.0,Fog,Collector,Morning Peak,561.2,High
+2025-01-07 09:15:00,848,17.7,Fog,Arterial,Morning Peak,742.7,High
+2025-01-07 09:30:00,770,58.7,Clear,Highway,Morning Peak,770.5,Medium
+2025-01-07 09:45:00,609,33.5,Cloudy,Collector,Morning Peak,600.4,High
+2025-01-07 10:00:00,805,35.4,Cloudy,Arterial,Morning Peak,806.9,High
+2025-01-07 10:15:00,886,49.1,Clear,Highway,Morning Peak,844.5,Medium
+2025-01-07 10:30:00,1063,34.3,Clear,Highway,Morning Peak,979.0,High
+2025-01-07 10:45:00,669,42.8,Clear,Arterial,Morning Peak,648.1,Medium
+2025-01-07 11:00:00,544,52.0,Rain,Highway,Midday,522.1,Low
+2025-01-07 11:15:00,350,48.8,Cloudy,Collector,Midday,370.9,Medium
+2025-01-07 11:30:00,208,41.1,Fog,Collector,Midday,225.9,Medium
+2025-01-07 11:45:00,388,58.4,Clear,Collector,Midday,414.6,Medium
+2025-01-07 12:00:00,722,37.9,Fog,Highway,Midday,660.3,Medium
+2025-01-07 12:15:00,489,51.5,Clear,Collector,Midday,465.2,Medium
+2025-01-07 12:30:00,422,41.0,Rain,Collector,Midday,411.2,Medium
+2025-01-07 12:45:00,476,61.2,Clear,Highway,Midday,510.7,Low
+2025-01-07 13:00:00,446,57.0,Cloudy,Arterial,Midday,442.1,Medium
+2025-01-07 13:15:00,536,34.6,Rain,Arterial,Midday,513.6,Medium
+2025-01-07 13:30:00,470,47.6,Rain,Arterial,Midday,463.5,Medium
+2025-01-07 13:45:00,609,48.1,Rain,Highway,Midday,567.3,Medium
+2025-01-07 14:00:00,328,62.4,Clear,Arterial,Midday,332.4,Low
+2025-01-07 14:15:00,690,52.8,Clear,Highway,Midday,634.8,Medium
+2025-01-07 14:30:00,230,79.0,Clear,Highway,Midday,346.3,Low
+2025-01-07 14:45:00,634,66.2,Clear,Highway,Midday,668.8,Medium
+2025-01-07 15:00:00,716,24.1,Cloudy,Residential,Midday,583.2,High
+2025-01-07 15:15:00,417,64.6,Cloudy,Highway,Midday,481.5,Low
+2025-01-07 15:30:00,392,49.9,Rain,Arterial,Midday,376.5,Low
+2025-01-07 15:45:00,419,48.9,Rain,Arterial,Midday,421.6,Low
+2025-01-07 16:00:00,587,16.4,Cloudy,Residential,Evening Peak,575.0,High
+2025-01-07 16:15:00,759,37.5,Rain,Arterial,Evening Peak,700.7,High
+2025-01-07 16:30:00,694,29.7,Clear,Residential,Evening Peak,583.2,High
+2025-01-07 16:45:00,828,52.0,Clear,Highway,Evening Peak,822.4,Medium
+2025-01-07 17:00:00,902,41.7,Cloudy,Highway,Evening Peak,848.6,Medium
+2025-01-07 17:15:00,642,23.0,Rain,Arterial,Evening Peak,593.9,High
+2025-01-07 17:30:00,1006,32.5,Clear,Arterial,Evening Peak,881.0,High
+2025-01-07 17:45:00,657,30.8,Cloudy,Collector,Evening Peak,671.7,High
+2025-01-07 18:00:00,662,28.1,Cloudy,Residential,Evening Peak,583.2,High
+2025-01-07 18:15:00,443,51.4,Clear,Arterial,Evening Peak,511.5,Medium
+2025-01-07 18:30:00,578,33.1,Clear,Residential,Evening Peak,562.1,High
+2025-01-07 18:45:00,772,23.0,Rain,Arterial,Evening Peak,704.1,High
+2025-01-07 19:00:00,656,57.0,Cloudy,Highway,Evening Peak,684.6,Medium
+2025-01-07 19:15:00,392,48.7,Clear,Arterial,Evening Peak,467.8,Low
+2025-01-07 19:30:00,814,48.3,Rain,Highway,Evening Peak,804.1,Medium
+2025-01-07 19:45:00,798,41.9,Clear,Collector,Evening Peak,742.5,High
+2025-01-07 20:00:00,815,45.2,Rain,Highway,Evening Peak,745.9,Medium
+2025-01-07 20:15:00,771,57.3,Clear,Highway,Evening Peak,773.0,Medium
+2025-01-07 20:30:00,426,49.8,Cloudy,Arterial,Evening Peak,444.9,Low
+2025-01-07 20:45:00,862,52.9,Clear,Highway,Evening Peak,825.4,Medium
+2025-01-07 21:00:00,666,59.8,Clear,Highway,Night,626.9,Medium
+2025-01-07 21:15:00,215,40.3,Rain,Collector,Night,260.1,Medium
+2025-01-07 21:30:00,720,65.5,Clear,Highway,Night,740.2,Medium
+2025-01-07 21:45:00,508,60.5,Clear,Arterial,Night,470.6,Medium
+2025-01-07 22:00:00,550,52.9,Clear,Arterial,Night,589.4,Medium
+2025-01-07 22:15:00,657,51.5,Cloudy,Highway,Night,609.9,Medium
+2025-01-07 22:30:00,665,45.4,Rain,Highway,Night,617.8,Medium
+2025-01-07 22:45:00,480,22.9,Fog,Collector,Night,386.2,High
+2025-01-07 23:00:00,520,44.1,Clear,Residential,Night,517.7,Low
+2025-01-07 23:15:00,381,64.1,Clear,Highway,Night,426.4,Low
+2025-01-07 23:30:00,247,52.1,Clear,Residential,Night,295.4,Medium
+2025-01-07 23:45:00,335,54.8,Cloudy,Arterial,Night,324.4,Low
+2025-01-08 00:00:00,405,35.0,Fog,Arterial,Night,387.7,Medium
+2025-01-08 00:15:00,465,47.8,Cloudy,Collector,Night,478.6,Medium
+2025-01-08 00:30:00,457,45.3,Cloudy,Collector,Night,441.4,Medium
+2025-01-08 00:45:00,548,50.4,Clear,Collector,Night,556.4,High
+2025-01-08 01:00:00,552,34.7,Rain,Arterial,Night,527.1,Medium
+2025-01-08 01:15:00,320,55.9,Cloudy,Arterial,Night,346.0,Low
+2025-01-08 01:30:00,447,45.4,Clear,Arterial,Night,477.7,Medium
+2025-01-08 01:45:00,492,56.6,Clear,Highway,Night,498.0,Low
+2025-01-08 02:00:00,398,68.4,Clear,Arterial,Night,448.4,Low
+2025-01-08 02:15:00,627,72.3,Clear,Highway,Night,636.0,Medium
+2025-01-08 02:30:00,198,80.2,Clear,Highway,Night,316.5,Low
+2025-01-08 02:45:00,867,47.8,Clear,Highway,Night,708.7,Medium
+2025-01-08 03:00:00,655,56.2,Cloudy,Highway,Night,618.8,Medium
+2025-01-08 03:15:00,351,65.7,Clear,Arterial,Night,372.4,High
+2025-01-08 03:30:00,642,46.7,Clear,Arterial,Night,633.2,Medium
+2025-01-08 03:45:00,380,44.4,Fog,Arterial,Night,423.3,Low
+2025-01-08 04:00:00,605,50.7,Rain,Highway,Night,593.7,Medium
+2025-01-08 04:15:00,364,55.0,Cloudy,Arterial,Night,388.2,Low
+2025-01-08 04:30:00,610,48.0,Clear,Arterial,Night,547.6,Medium
+2025-01-08 04:45:00,408,41.5,Rain,Collector,Night,385.5,Medium
+2025-01-08 05:00:00,437,52.9,Clear,Arterial,Night,493.3,Medium
+2025-01-08 05:15:00,558,55.0,Clear,Arterial,Night,528.6,Medium
+2025-01-08 05:30:00,487,41.4,Rain,Arterial,Night,406.1,Medium
+2025-01-08 05:45:00,414,41.4,Cloudy,Residential,Night,430.4,High
+2025-01-08 06:00:00,768,35.9,Cloudy,Collector,Morning Peak,761.9,High
+2025-01-08 06:15:00,932,28.3,Cloudy,Arterial,Morning Peak,878.4,High
+2025-01-08 06:30:00,677,44.4,Cloudy,Arterial,Morning Peak,696.8,Medium
+2025-01-08 06:45:00,823,39.7,Clear,Highway,Morning Peak,805.2,Medium
+2025-01-08 07:00:00,660,26.1,Clear,Residential,Morning Peak,583.2,High
+2025-01-08 07:15:00,961,43.1,Clear,Highway,Morning Peak,840.9,High
+2025-01-08 07:30:00,741,61.7,Clear,Highway,Morning Peak,757.0,Medium
+2025-01-08 07:45:00,608,8.9,Rain,Residential,Morning Peak,562.0,High
+2025-01-08 08:00:00,463,44.2,Clear,Collector,Morning Peak,501.3,Medium
+2025-01-08 08:15:00,674,59.2,Cloudy,Highway,Morning Peak,694.8,Medium
+2025-01-08 08:30:00,750,35.8,Rain,Highway,Morning Peak,688.5,Medium
+2025-01-08 08:45:00,804,36.4,Rain,Highway,Morning Peak,730.9,Medium
+2025-01-08 09:00:00,843,37.5,Clear,Arterial,Morning Peak,831.7,High
+2025-01-08 09:15:00,872,47.6,Clear,Highway,Morning Peak,875.3,Medium
+2025-01-08 09:30:00,535,24.5,Fog,Residential,Morning Peak,521.2,High
+2025-01-08 09:45:00,556,32.1,Cloudy,Residential,Morning Peak,559.6,High
+2025-01-08 10:00:00,798,32.4,Rain,Arterial,Morning Peak,718.7,High
+2025-01-08 10:15:00,770,25.1,Rain,Arterial,Morning Peak,721.2,High
+2025-01-08 10:30:00,813,33.4,Rain,Highway,Morning Peak,798.2,Medium
+2025-01-08 10:45:00,759,50.2,Clear,Highway,Morning Peak,710.7,Medium
+2025-01-08 11:00:00,549,37.3,Cloudy,Collector,Midday,514.0,High
+2025-01-08 11:15:00,476,70.6,Clear,Highway,Midday,525.4,Low
+2025-01-08 11:30:00,635,56.6,Cloudy,Highway,Midday,621.2,Medium
+2025-01-08 11:45:00,851,32.2,Fog,Highway,Midday,767.6,High
+2025-01-08 12:00:00,614,61.9,Cloudy,Highway,Midday,651.6,Medium
+2025-01-08 12:15:00,331,56.5,Clear,Arterial,Midday,365.6,Low
+2025-01-08 12:30:00,467,53.4,Clear,Collector,Midday,487.2,Medium
+2025-01-08 12:45:00,366,34.4,Fog,Collector,Midday,356.3,Medium
+2025-01-08 13:00:00,260,71.0,Clear,Arterial,Midday,329.6,Low
+2025-01-08 13:15:00,501,46.2,Clear,Collector,Midday,489.7,Medium
+2025-01-08 13:30:00,549,56.3,Clear,Arterial,Midday,556.9,Medium
+2025-01-08 13:45:00,384,53.9,Clear,Collector,Midday,412.5,Medium
+2025-01-08 14:00:00,377,64.0,Clear,Arterial,Midday,400.9,Low
+2025-01-08 14:15:00,479,65.6,Cloudy,Highway,Midday,493.7,Low
+2025-01-08 14:30:00,403,35.9,Clear,Residential,Midday,375.2,High
+2025-01-08 14:45:00,525,71.2,Clear,Highway,Midday,531.7,Low
+2025-01-08 15:00:00,474,67.8,Clear,Highway,Midday,512.8,Low
+2025-01-08 15:15:00,808,58.3,Clear,Highway,Midday,756.9,Medium
+2025-01-08 15:30:00,474,59.7,Clear,Arterial,Midday,512.6,Medium
+2025-01-08 15:45:00,486,48.9,Cloudy,Arterial,Midday,456.3,Medium
+2025-01-08 16:00:00,742,35.5,Clear,Arterial,Evening Peak,690.9,High
+2025-01-08 16:15:00,729,28.9,Clear,Residential,Evening Peak,583.2,High
+2025-01-08 16:30:00,762,49.7,Clear,Highway,Evening Peak,744.8,Medium
+2025-01-08 16:45:00,671,47.7,Clear,Arterial,Evening Peak,674.5,Medium
+2025-01-08 17:00:00,609,44.7,Clear,Arterial,Evening Peak,615.2,Medium
+2025-01-08 17:15:00,690,40.4,Clear,Collector,Evening Peak,701.2,High
+2025-01-08 17:30:00,849,37.7,Rain,Highway,Evening Peak,820.7,Medium
+2025-01-08 17:45:00,766,52.5,Clear,Highway,Evening Peak,784.2,Medium
+2025-01-08 18:00:00,487,45.8,Cloudy,Arterial,Evening Peak,527.1,Medium
+2025-01-08 18:15:00,657,34.8,Cloudy,Collector,Evening Peak,616.1,High
+2025-01-08 18:30:00,617,44.3,Clear,Collector,Evening Peak,671.1,High
+2025-01-08 18:45:00,423,53.1,Clear,Arterial,Evening Peak,511.7,Low
+2025-01-08 19:00:00,698,25.6,Rain,Collector,Evening Peak,639.7,High
+2025-01-08 19:15:00,751,27.9,Rain,Arterial,Evening Peak,730.8,High
+2025-01-08 19:30:00,1100,37.8,Clear,Highway,Evening Peak,975.7,High
+2025-01-08 19:45:00,765,59.7,Clear,Highway,Evening Peak,805.0,Medium
+2025-01-08 20:00:00,748,57.8,Clear,Highway,Evening Peak,789.5,Medium
+2025-01-08 20:15:00,512,50.1,Clear,Arterial,Evening Peak,532.4,Medium
+2025-01-08 20:30:00,664,41.4,Cloudy,Arterial,Evening Peak,669.7,Medium
+2025-01-08 20:45:00,663,39.9,Clear,Arterial,Evening Peak,670.7,Medium
+2025-01-08 21:00:00,327,61.5,Clear,Arterial,Night,440.8,Low
+2025-01-08 21:15:00,400,48.9,Rain,Arterial,Night,392.0,Low
+2025-01-08 21:30:00,192,65.3,Clear,Collector,Night,314.7,Low
+2025-01-08 21:45:00,527,57.8,Clear,Arterial,Night,527.1,Medium
+2025-01-08 22:00:00,501,58.6,Cloudy,Highway,Night,478.2,Low
+2025-01-08 22:15:00,416,63.6,Clear,Arterial,Night,448.8,Low
+2025-01-08 22:30:00,256,64.9,Clear,Arterial,Night,329.5,Low
+2025-01-08 22:45:00,353,56.4,Clear,Arterial,Night,362.7,Low
+2025-01-08 23:00:00,558,59.4,Rain,Highway,Night,561.5,Low
+2025-01-08 23:15:00,419,65.9,Clear,Arterial,Night,481.6,Low
+2025-01-08 23:30:00,475,50.5,Clear,Collector,Night,477.2,Medium
+2025-01-08 23:45:00,585,55.2,Clear,Arterial,Night,553.7,Medium
+2025-01-09 00:00:00,674,63.8,Clear,Highway,Night,649.8,Medium
+2025-01-09 00:15:00,531,57.9,Cloudy,Arterial,Night,529.9,Medium
+2025-01-09 00:30:00,586,40.2,Clear,Residential,Night,542.7,High
+2025-01-09 00:45:00,656,51.0,Cloudy,Highway,Night,640.3,Medium
+2025-01-09 01:00:00,416,58.7,Cloudy,Collector,Night,448.4,Medium
+2025-01-09 01:15:00,706,51.9,Rain,Highway,Night,620.8,Medium
+2025-01-09 01:30:00,543,50.8,Clear,Arterial,Night,511.6,Medium
+2025-01-09 01:45:00,495,38.2,Rain,Arterial,Night,466.5,Medium
+2025-01-09 02:00:00,423,69.9,Cloudy,Highway,Night,496.7,Low
+2025-01-09 02:15:00,323,46.2,Clear,Residential,Night,375.5,Medium
+2025-01-09 02:30:00,388,49.5,Rain,Arterial,Night,444.2,Low
+2025-01-09 02:45:00,510,31.5,Rain,Residential,Night,463.9,High
+2025-01-09 03:00:00,588,60.7,Clear,Highway,Night,598.4,Medium
+2025-01-09 03:15:00,551,28.5,Rain,Collector,Night,451.9,High
+2025-01-09 03:30:00,571,39.1,Clear,Residential,Night,533.9,High
+2025-01-09 03:45:00,558,47.1,Cloudy,Arterial,Night,503.6,Medium
+2025-01-09 04:00:00,729,41.4,Fog,Highway,Night,649.9,Medium
+2025-01-09 04:15:00,301,49.7,Clear,Collector,Night,406.9,Low
+2025-01-09 04:30:00,476,42.9,Rain,Arterial,Night,464.4,Medium
+2025-01-09 04:45:00,350,50.0,Clear,Residential,Night,352.3,High
+2025-01-09 05:00:00,230,57.4,Rain,Arterial,Night,304.0,Low
+2025-01-09 05:15:00,557,57.8,Cloudy,Highway,Night,537.7,Low
+2025-01-09 05:30:00,742,51.2,Clear,Highway,Night,658.1,Medium
+2025-01-09 05:45:00,473,49.4,Clear,Collector,Night,518.2,Low
+2025-01-09 06:00:00,872,22.5,Clear,Residential,Morning Peak,583.2,High
+2025-01-09 06:15:00,830,50.4,Clear,Highway,Morning Peak,811.5,Medium
+2025-01-09 06:30:00,921,23.1,Clear,Collector,Morning Peak,810.2,High
+2025-01-09 06:45:00,660,30.0,Clear,Residential,Morning Peak,583.2,High
+2025-01-09 07:00:00,813,56.6,Clear,Highway,Morning Peak,839.4,Medium
+2025-01-09 07:15:00,663,56.4,Clear,Highway,Morning Peak,692.3,Medium
+2025-01-09 07:30:00,768,20.8,Cloudy,Collector,Morning Peak,621.7,High
+2025-01-09 07:45:00,582,44.8,Cloudy,Arterial,Morning Peak,656.7,Medium
+2025-01-09 08:00:00,736,59.6,Cloudy,Highway,Morning Peak,752.7,Medium
+2025-01-09 08:15:00,787,24.8,Clear,Collector,Morning Peak,726.7,High
+2025-01-09 08:30:00,773,26.9,Rain,Arterial,Morning Peak,737.8,High
+2025-01-09 08:45:00,770,19.8,Cloudy,Residential,Morning Peak,583.2,High
+2025-01-09 09:00:00,598,31.6,Clear,Residential,Morning Peak,583.2,High
+2025-01-09 09:15:00,634,38.6,Clear,Collector,Morning Peak,616.6,High
+2025-01-09 09:30:00,633,47.3,Cloudy,Arterial,Morning Peak,613.8,Medium
+2025-01-09 09:45:00,900,45.9,Clear,Highway,Morning Peak,855.5,Medium
+2025-01-09 10:00:00,819,40.3,Cloudy,Arterial,Morning Peak,808.8,High
+2025-01-09 10:15:00,852,29.9,Fog,Highway,Morning Peak,763.8,Medium
+2025-01-09 10:30:00,867,33.1,Clear,Arterial,Morning Peak,780.0,High
+2025-01-09 10:45:00,913,41.6,Clear,Highway,Morning Peak,879.6,Medium
+2025-01-09 11:00:00,393,33.5,Fog,Arterial,Midday,362.6,Medium
+2025-01-09 11:15:00,685,57.8,Cloudy,Highway,Midday,640.0,Medium
+2025-01-09 11:30:00,786,65.5,Clear,Highway,Midday,735.1,Medium
+2025-01-09 11:45:00,820,44.1,Rain,Highway,Midday,726.2,Medium
+2025-01-09 12:00:00,556,44.3,Rain,Arterial,Midday,484.5,Medium
+2025-01-09 12:15:00,423,46.3,Cloudy,Collector,Midday,409.6,Medium
+2025-01-09 12:30:00,565,60.2,Cloudy,Highway,Midday,566.6,Low
+2025-01-09 12:45:00,486,53.7,Clear,Collector,Midday,491.8,Medium
+2025-01-09 13:00:00,613,53.5,Clear,Collector,Midday,612.9,High
+2025-01-09 13:15:00,470,60.9,Cloudy,Arterial,Midday,532.5,Medium
+2025-01-09 13:30:00,472,60.4,Clear,Arterial,Midday,525.3,Medium
+2025-01-09 13:45:00,426,55.4,Cloudy,Arterial,Midday,465.0,Low
+2025-01-09 14:00:00,552,54.0,Rain,Highway,Midday,535.0,Low
+2025-01-09 14:15:00,401,55.5,Clear,Arterial,Midday,408.8,Low
+2025-01-09 14:30:00,606,52.5,Cloudy,Highway,Midday,578.1,Medium
+2025-01-09 14:45:00,618,29.6,Clear,Residential,Midday,555.3,High
+2025-01-09 15:00:00,392,32.9,Rain,Residential,Midday,391.3,High
+2025-01-09 15:15:00,426,49.8,Clear,Collector,Midday,446.8,Medium
+2025-01-09 15:30:00,320,52.3,Cloudy,Arterial,Midday,351.3,Low
+2025-01-09 15:45:00,502,51.9,Cloudy,Arterial,Midday,514.2,Medium
+2025-01-09 16:00:00,797,21.2,Clear,Residential,Evening Peak,583.2,High
+2025-01-09 16:15:00,997,32.6,Cloudy,Highway,Evening Peak,919.0,High
+2025-01-09 16:30:00,833,43.4,Cloudy,Highway,Evening Peak,790.8,Medium
+2025-01-09 16:45:00,706,37.0,Cloudy,Arterial,Evening Peak,659.7,High
+2025-01-09 17:00:00,622,30.0,Rain,Arterial,Evening Peak,579.6,Medium
+2025-01-09 17:15:00,701,29.4,Fog,Arterial,Evening Peak,644.2,Medium
+2025-01-09 17:30:00,846,38.2,Clear,Highway,Evening Peak,797.4,Medium
+2025-01-09 17:45:00,647,31.1,Cloudy,Arterial,Evening Peak,634.3,Medium
+2025-01-09 18:00:00,826,48.6,Clear,Highway,Evening Peak,762.5,Medium
+2025-01-09 18:15:00,862,35.6,Rain,Highway,Evening Peak,786.5,Medium
+2025-01-09 18:30:00,776,49.7,Cloudy,Highway,Evening Peak,765.5,Medium
+2025-01-09 18:45:00,612,42.8,Clear,Arterial,Evening Peak,596.4,Medium
+2025-01-09 19:00:00,836,16.6,Clear,Residential,Evening Peak,583.2,High
+2025-01-09 19:15:00,952,19.3,Rain,Arterial,Evening Peak,828.8,High
+2025-01-09 19:30:00,501,40.9,Clear,Collector,Evening Peak,510.2,Medium
+2025-01-09 19:45:00,495,48.1,Cloudy,Collector,Evening Peak,538.6,Medium
+2025-01-09 20:00:00,530,47.3,Clear,Arterial,Evening Peak,572.4,Medium
+2025-01-09 20:15:00,628,20.6,Fog,Collector,Evening Peak,565.7,High
+2025-01-09 20:30:00,743,45.4,Clear,Collector,Evening Peak,719.5,High
+2025-01-09 20:45:00,708,40.5,Clear,Arterial,Evening Peak,699.5,High
+2025-01-09 21:00:00,610,53.4,Rain,Highway,Night,564.3,Medium
+2025-01-09 21:15:00,651,52.1,Rain,Highway,Night,572.2,Medium
+2025-01-09 21:30:00,340,50.5,Clear,Residential,Night,329.3,High
+2025-01-09 21:45:00,392,54.1,Clear,Collector,Night,403.9,Medium
+2025-01-09 22:00:00,418,41.6,Cloudy,Residential,Night,377.6,High
+2025-01-09 22:15:00,238,39.6,Rain,Residential,Night,256.5,Medium
+2025-01-09 22:30:00,456,66.1,Clear,Highway,Night,527.8,Low
+2025-01-09 22:45:00,291,55.5,Cloudy,Collector,Night,304.9,Low
+2025-01-09 23:00:00,508,62.0,Cloudy,Arterial,Night,513.5,Medium
+2025-01-09 23:15:00,448,53.4,Cloudy,Collector,Night,507.4,Medium
+2025-01-09 23:30:00,660,50.0,Rain,Highway,Night,624.6,Medium
+2025-01-09 23:45:00,378,73.5,Cloudy,Highway,Night,433.0,Low
+2025-01-10 00:00:00,249,54.3,Clear,Collector,Night,299.1,Low
+2025-01-10 00:15:00,496,35.0,Rain,Collector,Night,467.2,Medium
+2025-01-10 00:30:00,100,64.6,Rain,Arterial,Night,247.9,Low
+2025-01-10 00:45:00,731,53.0,Rain,Highway,Night,663.4,Medium
+2025-01-10 01:00:00,380,68.3,Clear,Highway,Night,414.8,Low
+2025-01-10 01:15:00,517,37.0,Clear,Residential,Night,444.2,High
+2025-01-10 01:30:00,318,70.7,Cloudy,Arterial,Night,391.9,Low
+2025-01-10 01:45:00,541,53.9,Clear,Arterial,Night,496.0,Medium
+2025-01-10 02:00:00,789,35.2,Fog,Arterial,Night,674.7,High
+2025-01-10 02:15:00,159,70.4,Clear,Arterial,Night,243.0,Low
+2025-01-10 02:30:00,500,53.4,Cloudy,Arterial,Night,522.6,Medium
+2025-01-10 02:45:00,212,53.6,Rain,Arterial,Night,260.4,Low
+2025-01-10 03:00:00,469,54.2,Clear,Collector,Night,483.7,Medium
+2025-01-10 03:15:00,396,51.3,Clear,Residential,Night,373.0,High
+2025-01-10 03:30:00,435,34.7,Cloudy,Residential,Night,411.9,High
+2025-01-10 03:45:00,315,58.1,Cloudy,Arterial,Night,333.0,Low
+2025-01-10 04:00:00,510,59.3,Clear,Arterial,Night,506.2,Medium
+2025-01-10 04:15:00,253,54.8,Cloudy,Collector,Night,360.0,Low
+2025-01-10 04:30:00,563,31.1,Rain,Collector,Night,523.7,High
+2025-01-10 04:45:00,373,65.5,Clear,Arterial,Night,418.9,Low
+2025-01-10 05:00:00,259,63.7,Clear,Collector,Night,406.2,Low
+2025-01-10 05:15:00,603,41.6,Clear,Collector,Night,531.6,High
+2025-01-10 05:30:00,412,52.9,Clear,Collector,Night,455.1,Medium
+2025-01-10 05:45:00,639,36.3,Clear,Collector,Night,534.2,High
+2025-01-10 06:00:00,950,38.9,Clear,Highway,Morning Peak,867.9,High
+2025-01-10 06:15:00,548,45.8,Cloudy,Arterial,Morning Peak,541.7,Medium
+2025-01-10 06:30:00,630,44.9,Clear,Arterial,Morning Peak,642.4,Medium
+2025-01-10 06:45:00,824,26.8,Fog,Highway,Morning Peak,752.7,Medium
+2025-01-10 07:00:00,816,26.4,Clear,Collector,Morning Peak,736.9,High
+2025-01-10 07:15:00,690,36.9,Clear,Arterial,Morning Peak,693.2,Medium
+2025-01-10 07:30:00,830,38.7,Rain,Highway,Morning Peak,766.2,Medium
+2025-01-10 07:45:00,617,16.5,Rain,Collector,Morning Peak,577.1,High
+2025-01-10 08:00:00,634,32.5,Clear,Collector,Morning Peak,634.2,High
+2025-01-10 08:15:00,790,21.8,Clear,Collector,Morning Peak,679.2,High
+2025-01-10 08:30:00,640,46.4,Clear,Arterial,Morning Peak,629.0,Medium
+2025-01-10 08:45:00,595,27.2,Cloudy,Collector,Morning Peak,574.8,High
+2025-01-10 09:00:00,575,47.2,Clear,Arterial,Morning Peak,613.0,Medium
+2025-01-10 09:15:00,576,55.2,Clear,Arterial,Morning Peak,648.8,Medium
+2025-01-10 09:30:00,649,64.3,Clear,Highway,Morning Peak,684.6,Medium
+2025-01-10 09:45:00,554,35.9,Cloudy,Arterial,Morning Peak,551.3,Medium
+2025-01-10 10:00:00,812,14.7,Fog,Collector,Morning Peak,696.8,High
+2025-01-10 10:15:00,616,37.4,Cloudy,Arterial,Morning Peak,618.2,Medium
+2025-01-10 10:30:00,721,32.0,Cloudy,Arterial,Morning Peak,674.2,High
+2025-01-10 10:45:00,355,48.6,Clear,Collector,Morning Peak,422.5,Medium
+2025-01-10 11:00:00,485,54.9,Clear,Collector,Midday,485.8,Medium
+2025-01-10 11:15:00,571,67.2,Clear,Highway,Midday,593.0,Low
+2025-01-10 11:30:00,365,30.2,Rain,Residential,Midday,331.6,Low
+2025-01-10 11:45:00,441,42.2,Rain,Collector,Midday,409.8,Medium
+2025-01-10 12:00:00,363,22.7,Rain,Residential,Midday,338.9,High
+2025-01-10 12:15:00,176,32.9,Fog,Residential,Midday,130.5,Medium
+2025-01-10 12:30:00,526,18.0,Fog,Residential,Midday,431.8,High
+2025-01-10 12:45:00,448,33.7,Fog,Collector,Midday,389.2,Medium
+2025-01-10 13:00:00,384,59.0,Clear,Arterial,Midday,446.4,Low
+2025-01-10 13:15:00,479,67.3,Clear,Highway,Midday,497.6,Low
+2025-01-10 13:30:00,251,64.7,Clear,Arterial,Midday,311.7,Low
+2025-01-10 13:45:00,446,47.5,Cloudy,Collector,Midday,441.7,Medium
+2025-01-10 14:00:00,606,53.5,Clear,Arterial,Midday,565.4,Medium
+2025-01-10 14:15:00,443,39.3,Rain,Collector,Midday,414.5,Medium
+2025-01-10 14:30:00,431,65.6,Cloudy,Highway,Midday,469.7,Low
+2025-01-10 14:45:00,446,56.4,Cloudy,Arterial,Midday,450.6,Medium
+2025-01-10 15:00:00,414,62.9,Clear,Arterial,Midday,438.4,Low
+2025-01-10 15:15:00,519,51.6,Clear,Arterial,Midday,483.8,Medium
+2025-01-10 15:30:00,660,60.2,Clear,Highway,Midday,607.5,Medium
+2025-01-10 15:45:00,247,71.5,Rain,Highway,Midday,337.1,Low
+2025-01-10 16:00:00,703,26.2,Cloudy,Collector,Evening Peak,663.1,High
+2025-01-10 16:15:00,525,55.1,Cloudy,Arterial,Evening Peak,540.4,Medium
+2025-01-10 16:30:00,647,49.3,Clear,Highway,Evening Peak,676.5,Medium
+2025-01-10 16:45:00,788,48.4,Clear,Highway,Evening Peak,784.8,Medium
+2025-01-10 17:00:00,687,37.6,Clear,Arterial,Evening Peak,689.5,Medium
+2025-01-10 17:15:00,621,56.1,Rain,Highway,Evening Peak,658.8,Medium
+2025-01-10 17:30:00,721,19.4,Rain,Collector,Evening Peak,671.5,High
+2025-01-10 17:45:00,728,31.2,Clear,Collector,Evening Peak,737.7,High
+2025-01-10 18:00:00,815,30.2,Fog,Highway,Evening Peak,743.9,Medium
+2025-01-10 18:15:00,540,49.0,Clear,Arterial,Evening Peak,549.1,Medium
+2025-01-10 18:30:00,697,40.3,Rain,Highway,Evening Peak,642.4,Medium
+2025-01-10 18:45:00,928,43.7,Clear,Highway,Evening Peak,908.4,Medium
+2025-01-10 19:00:00,466,18.9,Clear,Residential,Evening Peak,498.7,High
+2025-01-10 19:15:00,762,27.5,Rain,Arterial,Evening Peak,682.2,High
+2025-01-10 19:30:00,621,30.2,Clear,Residential,Evening Peak,582.3,High
+2025-01-10 19:45:00,799,54.9,Clear,Highway,Evening Peak,780.2,Medium
+2025-01-10 20:00:00,444,59.0,Clear,Arterial,Evening Peak,548.7,Medium
+2025-01-10 20:15:00,623,44.1,Clear,Arterial,Evening Peak,598.2,Medium
+2025-01-10 20:30:00,711,42.5,Cloudy,Arterial,Evening Peak,647.4,High
+2025-01-10 20:45:00,486,18.2,Rain,Residential,Evening Peak,522.5,High
+2025-01-10 21:00:00,647,52.9,Rain,Highway,Night,618.0,Medium
+2025-01-10 21:15:00,430,48.2,Clear,Collector,Night,442.7,Medium
+2025-01-10 21:30:00,346,45.7,Cloudy,Collector,Night,356.4,Medium
+2025-01-10 21:45:00,518,53.5,Clear,Arterial,Night,522.2,Medium
+2025-01-10 22:00:00,167,76.0,Clear,Arterial,Night,245.9,Low
+2025-01-10 22:15:00,460,57.7,Clear,Arterial,Night,454.0,Medium
+2025-01-10 22:30:00,776,46.1,Fog,Highway,Night,700.0,Medium
+2025-01-10 22:45:00,586,28.8,Rain,Collector,Night,460.2,High
+2025-01-10 23:00:00,465,49.9,Rain,Arterial,Night,455.2,Medium
+2025-01-10 23:15:00,385,38.7,Cloudy,Residential,Night,369.0,High
+2025-01-10 23:30:00,347,59.7,Cloudy,Arterial,Night,382.8,Low
+2025-01-10 23:45:00,385,58.0,Cloudy,Arterial,Night,403.1,Medium
+2025-01-11 00:00:00,483,49.2,Cloudy,Collector,Night,451.2,Medium
+2025-01-11 00:15:00,327,63.6,Clear,Arterial,Night,338.5,Low
+2025-01-11 00:30:00,507,36.2,Clear,Residential,Night,471.3,High
+2025-01-11 00:45:00,835,57.6,Clear,Highway,Night,759.3,Medium
+2025-01-11 01:00:00,413,35.4,Fog,Residential,Night,359.9,High
+2025-01-11 01:15:00,265,52.0,Cloudy,Collector,Night,312.2,Low
+2025-01-11 01:30:00,265,31.8,Fog,Collector,Night,263.2,Medium
+2025-01-11 01:45:00,509,57.3,Clear,Arterial,Night,500.6,Medium
+2025-01-11 02:00:00,413,47.1,Cloudy,Collector,Night,364.6,Medium
+2025-01-11 02:15:00,691,58.6,Clear,Highway,Night,672.6,Medium
+2025-01-11 02:30:00,359,56.8,Clear,Collector,Night,364.0,Medium
+2025-01-11 02:45:00,686,57.1,Clear,Highway,Night,650.8,Medium
+2025-01-11 03:00:00,572,62.8,Clear,Highway,Night,552.4,Low
+2025-01-11 03:15:00,336,49.5,Rain,Arterial,Night,351.8,Low
+2025-01-11 03:30:00,374,67.8,Clear,Arterial,Night,455.0,Low
+2025-01-11 03:45:00,282,61.4,Cloudy,Arterial,Night,355.5,Low
+2025-01-11 04:00:00,649,35.8,Clear,Collector,Night,604.9,High
+2025-01-11 04:15:00,579,57.9,Clear,Highway,Night,575.3,Low
+2025-01-11 04:30:00,494,46.1,Cloudy,Collector,Night,487.0,Medium
+2025-01-11 04:45:00,528,60.4,Clear,Highway,Night,489.9,Low
+2025-01-11 05:00:00,299,31.7,Fog,Collector,Night,289.0,Medium
+2025-01-11 05:15:00,393,43.8,Rain,Collector,Night,388.7,Medium
+2025-01-11 05:30:00,547,53.6,Cloudy,Arterial,Night,563.2,Medium
+2025-01-11 05:45:00,360,52.2,Clear,Collector,Night,373.1,Medium
+2025-01-11 06:00:00,540,35.0,Clear,Residential,Morning Peak,552.6,High
+2025-01-11 06:15:00,658,25.5,Rain,Collector,Morning Peak,624.7,High
+2025-01-11 06:30:00,697,45.0,Clear,Arterial,Morning Peak,716.4,Medium
+2025-01-11 06:45:00,829,39.5,Clear,Arterial,Morning Peak,777.4,High
+2025-01-11 07:00:00,681,22.6,Clear,Collector,Morning Peak,651.2,High
+2025-01-11 07:15:00,884,33.0,Rain,Highway,Morning Peak,769.6,Medium
+2025-01-11 07:30:00,723,33.5,Cloudy,Collector,Morning Peak,647.2,High
+2025-01-11 07:45:00,507,35.8,Rain,Arterial,Morning Peak,467.3,Medium
+2025-01-11 08:00:00,529,30.1,Rain,Collector,Morning Peak,546.7,High
+2025-01-11 08:15:00,685,58.2,Clear,Highway,Morning Peak,721.9,Medium
+2025-01-11 08:30:00,657,44.0,Rain,Highway,Morning Peak,677.0,Medium
+2025-01-11 08:45:00,731,33.1,Clear,Residential,Morning Peak,583.2,High
+2025-01-11 09:00:00,673,38.6,Cloudy,Collector,Morning Peak,643.6,High
+2025-01-11 09:15:00,649,28.4,Clear,Residential,Morning Peak,583.2,High
+2025-01-11 09:30:00,342,23.8,Fog,Residential,Morning Peak,404.0,High
+2025-01-11 09:45:00,876,20.2,Clear,Arterial,Morning Peak,819.3,High
+2025-01-11 10:00:00,707,51.9,Clear,Highway,Morning Peak,729.3,Medium
+2025-01-11 10:15:00,1046,32.7,Clear,Highway,Morning Peak,944.2,High
+2025-01-11 10:30:00,473,52.4,Clear,Arterial,Morning Peak,560.8,Medium
+2025-01-11 10:45:00,717,53.9,Clear,Highway,Morning Peak,715.9,Medium
+2025-01-11 11:00:00,167,54.5,Cloudy,Residential,Midday,229.9,Low
+2025-01-11 11:15:00,632,68.7,Clear,Highway,Midday,627.3,Medium
+2025-01-11 11:30:00,463,56.6,Rain,Highway,Midday,450.9,Low
+2025-01-11 11:45:00,467,79.9,Clear,Highway,Midday,519.9,Low
+2025-01-11 12:00:00,432,68.2,Cloudy,Highway,Midday,446.5,Low
+2025-01-11 12:15:00,679,53.2,Clear,Highway,Midday,660.6,Medium
+2025-01-11 12:30:00,502,49.3,Cloudy,Arterial,Midday,503.2,Medium
+2025-01-11 12:45:00,628,45.0,Cloudy,Arterial,Midday,614.1,Low
+2025-01-11 13:00:00,341,64.8,Clear,Arterial,Midday,356.5,Low
+2025-01-11 13:15:00,445,20.7,Fog,Residential,Midday,434.1,High
+2025-01-11 13:30:00,272,63.2,Clear,Arterial,Midday,300.8,Low
+2025-01-11 13:45:00,381,52.3,Clear,Collector,Midday,373.0,Medium
+2025-01-11 14:00:00,360,55.8,Cloudy,Arterial,Midday,377.5,Low
+2025-01-11 14:15:00,643,53.3,Rain,Highway,Midday,639.5,Medium
+2025-01-11 14:30:00,537,56.8,Clear,Arterial,Midday,537.9,Medium
+2025-01-11 14:45:00,534,44.6,Clear,Residential,Midday,499.9,High
+2025-01-11 15:00:00,323,48.9,Rain,Arterial,Midday,330.7,Low
+2025-01-11 15:15:00,705,61.6,Cloudy,Highway,Midday,640.1,Medium
+2025-01-11 15:30:00,415,34.9,Fog,Arterial,Midday,420.7,Medium
+2025-01-11 15:45:00,383,43.1,Cloudy,Collector,Midday,404.1,Medium
+2025-01-11 16:00:00,559,38.6,Cloudy,Arterial,Evening Peak,600.7,Medium
+2025-01-11 16:15:00,576,47.0,Clear,Arterial,Evening Peak,607.8,Medium
+2025-01-11 16:30:00,840,10.0,Fog,Residential,Evening Peak,583.2,High
+2025-01-11 16:45:00,675,32.9,Clear,Collector,Evening Peak,617.4,High
+2025-01-11 17:00:00,660,38.1,Cloudy,Arterial,Evening Peak,657.2,Medium
+2025-01-11 17:15:00,780,49.4,Clear,Highway,Evening Peak,753.3,Medium
+2025-01-11 17:30:00,1091,37.4,Cloudy,Highway,Evening Peak,967.4,High
+2025-01-11 17:45:00,790,17.7,Cloudy,Residential,Evening Peak,583.2,High
+2025-01-11 18:00:00,557,42.1,Cloudy,Arterial,Evening Peak,596.4,Medium
+2025-01-11 18:15:00,609,26.9,Rain,Arterial,Evening Peak,594.8,Medium
+2025-01-11 18:30:00,615,42.5,Clear,Arterial,Evening Peak,631.7,Medium
+2025-01-11 18:45:00,827,51.4,Cloudy,Highway,Evening Peak,787.7,Medium
+2025-01-11 19:00:00,559,41.2,Clear,Collector,Evening Peak,577.7,High
+2025-01-11 19:15:00,860,43.5,Clear,Highway,Evening Peak,780.7,Medium
+2025-01-11 19:30:00,807,36.6,Clear,Collector,Evening Peak,754.5,High
+2025-01-11 19:45:00,489,47.7,Clear,Arterial,Evening Peak,471.1,Medium
+2025-01-11 20:00:00,680,61.8,Clear,Highway,Evening Peak,671.4,Medium
+2025-01-11 20:15:00,754,55.6,Cloudy,Highway,Evening Peak,746.6,Medium
+2025-01-11 20:30:00,590,36.7,Cloudy,Collector,Evening Peak,645.6,High
+2025-01-11 20:45:00,1040,29.2,Cloudy,Highway,Evening Peak,881.4,High
+2025-01-11 21:00:00,705,70.1,Clear,Highway,Night,660.3,Medium
+2025-01-11 21:15:00,529,48.9,Clear,Collector,Night,515.6,High
+2025-01-11 21:30:00,390,58.1,Clear,Arterial,Night,462.9,Low
+2025-01-11 21:45:00,387,52.7,Rain,Arterial,Night,412.1,Low
+2025-01-11 22:00:00,423,61.9,Rain,Highway,Night,470.6,Low
+2025-01-11 22:15:00,510,54.3,Clear,Collector,Night,498.3,High
+2025-01-11 22:30:00,646,54.8,Cloudy,Highway,Night,601.2,Medium
+2025-01-11 22:45:00,738,58.8,Clear,Highway,Night,695.2,High
+2025-01-11 23:00:00,566,58.5,Clear,Highway,Night,542.7,Low
+2025-01-11 23:15:00,574,67.4,Clear,Highway,Night,599.9,Low
+2025-01-11 23:30:00,610,62.5,Clear,Highway,Night,562.2,Medium
+2025-01-11 23:45:00,693,57.5,Cloudy,Highway,Night,676.9,Medium
+2025-01-12 00:00:00,421,57.7,Rain,Highway,Night,444.7,Low
+2025-01-12 00:15:00,505,53.7,Clear,Arterial,Night,496.1,Medium
+2025-01-12 00:30:00,418,36.2,Cloudy,Residential,Night,359.0,High
+2025-01-12 00:45:00,468,69.5,Cloudy,Highway,Night,480.5,Low
+2025-01-12 01:00:00,350,63.9,Fog,Highway,Night,429.6,Low
+2025-01-12 01:15:00,404,38.4,Cloudy,Residential,Night,386.9,High
+2025-01-12 01:30:00,586,39.4,Clear,Residential,Night,542.6,High
+2025-01-12 01:45:00,613,42.6,Cloudy,Collector,Night,542.2,High
+2025-01-12 02:00:00,631,61.7,Clear,Highway,Night,614.9,High
+2025-01-12 02:15:00,646,24.5,Fog,Arterial,Night,519.9,Medium
+2025-01-12 02:30:00,585,57.1,Clear,Highway,Night,572.9,Medium
+2025-01-12 02:45:00,700,51.9,Cloudy,Highway,Night,658.7,Medium
+2025-01-12 03:00:00,368,50.0,Clear,Arterial,Night,394.7,Low
+2025-01-12 03:15:00,361,68.0,Clear,Arterial,Night,395.9,Low
+2025-01-12 03:30:00,342,51.6,Rain,Arterial,Night,361.8,Low
+2025-01-12 03:45:00,183,65.2,Cloudy,Arterial,Night,286.0,Low
+2025-01-12 04:00:00,738,46.3,Clear,Highway,Night,663.2,Medium
+2025-01-12 04:15:00,346,40.5,Rain,Arterial,Night,344.0,Medium
+2025-01-12 04:30:00,328,43.3,Rain,Collector,Night,388.1,Medium
+2025-01-12 04:45:00,284,59.0,Clear,Residential,Night,316.7,Medium
+2025-01-12 05:00:00,396,53.0,Cloudy,Arterial,Night,440.8,Low
+2025-01-12 05:15:00,623,51.4,Cloudy,Arterial,Night,561.0,Medium
+2025-01-12 05:30:00,831,48.0,Cloudy,Highway,Night,759.9,Medium
+2025-01-12 05:45:00,399,71.7,Clear,Highway,Night,471.6,Low
+2025-01-12 06:00:00,599,45.1,Clear,Collector,Morning Peak,600.2,High
+2025-01-12 06:15:00,691,40.5,Rain,Highway,Morning Peak,645.8,Medium
+2025-01-12 06:30:00,754,24.1,Rain,Arterial,Morning Peak,644.0,High
+2025-01-12 06:45:00,673,38.0,Rain,Arterial,Morning Peak,641.2,Medium
+2025-01-12 07:00:00,737,35.5,Fog,Highway,Morning Peak,713.5,Low
+2025-01-12 07:15:00,818,51.4,Cloudy,Highway,Morning Peak,770.0,Medium
+2025-01-12 07:30:00,585,31.2,Rain,Arterial,Morning Peak,576.0,Medium
+2025-01-12 07:45:00,826,16.6,Rain,Residential,Morning Peak,583.2,High
+2025-01-12 08:00:00,703,40.1,Cloudy,Arterial,Morning Peak,677.9,High
+2025-01-12 08:15:00,717,43.3,Clear,Arterial,Morning Peak,673.3,High
+2025-01-12 08:30:00,503,62.7,Clear,Highway,Morning Peak,570.9,Low
+2025-01-12 08:45:00,632,39.1,Cloudy,Arterial,Morning Peak,614.1,Medium
+2025-01-12 09:00:00,1050,39.2,Clear,Highway,Morning Peak,923.8,High
+2025-01-12 09:15:00,793,35.7,Clear,Arterial,Morning Peak,729.1,High
+2025-01-12 09:30:00,428,48.0,Cloudy,Collector,Morning Peak,462.4,Medium
+2025-01-12 09:45:00,604,44.8,Clear,Arterial,Morning Peak,584.2,Medium
+2025-01-12 10:00:00,672,47.5,Clear,Highway,Morning Peak,700.1,Medium
+2025-01-12 10:15:00,1007,20.6,Rain,Highway,Morning Peak,873.0,High
+2025-01-12 10:30:00,838,27.4,Rain,Highway,Morning Peak,710.6,Medium
+2025-01-12 10:45:00,552,51.1,Clear,Arterial,Morning Peak,572.8,Medium
+2025-01-12 11:00:00,424,37.6,Clear,Residential,Midday,427.9,High
+2025-01-12 11:15:00,290,77.4,Clear,Highway,Midday,362.7,Low
+2025-01-12 11:30:00,295,52.4,Rain,Arterial,Midday,370.8,Low
+2025-01-12 11:45:00,424,39.0,Rain,Collector,Midday,388.2,Medium
+2025-01-12 12:00:00,687,61.6,Clear,Highway,Midday,671.1,Medium
+2025-01-12 12:15:00,367,61.5,Rain,Highway,Midday,434.1,Low
+2025-01-12 12:30:00,376,46.8,Clear,Arterial,Midday,397.7,Low
+2025-01-12 12:45:00,536,45.0,Clear,Collector,Midday,475.1,High
+2025-01-12 13:00:00,253,50.6,Fog,Arterial,Midday,275.9,Low
+2025-01-12 13:15:00,446,58.6,Clear,Collector,Midday,493.2,Medium
+2025-01-12 13:30:00,428,59.6,Clear,Collector,Midday,433.7,Medium
+2025-01-12 13:45:00,617,36.5,Clear,Collector,Midday,577.7,High
+2025-01-12 14:00:00,394,39.8,Cloudy,Residential,Midday,376.6,High
+2025-01-12 14:15:00,400,32.5,Rain,Collector,Midday,380.4,Medium
+2025-01-12 14:30:00,518,38.0,Fog,Collector,Midday,446.8,High
+2025-01-12 14:45:00,267,62.9,Clear,Collector,Midday,319.5,Low
+2025-01-12 15:00:00,395,54.3,Clear,Collector,Midday,395.7,Medium
+2025-01-12 15:15:00,368,42.5,Rain,Collector,Midday,377.5,Medium
+2025-01-12 15:30:00,404,51.1,Clear,Residential,Midday,419.6,High
+2025-01-12 15:45:00,518,48.5,Rain,Arterial,Midday,512.1,Medium
+2025-01-12 16:00:00,704,44.5,Cloudy,Arterial,Evening Peak,681.3,High
+2025-01-12 16:15:00,554,50.2,Clear,Arterial,Evening Peak,565.2,Medium
+2025-01-12 16:30:00,656,22.9,Rain,Collector,Evening Peak,616.9,High
+2025-01-12 16:45:00,811,41.0,Clear,Arterial,Evening Peak,744.9,High
+2025-01-12 17:00:00,544,45.4,Clear,Collector,Evening Peak,596.0,High
+2025-01-12 17:15:00,657,32.7,Cloudy,Collector,Evening Peak,630.1,High
+2025-01-12 17:30:00,618,25.5,Cloudy,Residential,Evening Peak,580.2,High
+2025-01-12 17:45:00,803,52.2,Cloudy,Highway,Evening Peak,796.8,Medium
+2025-01-12 18:00:00,452,50.5,Cloudy,Collector,Evening Peak,506.7,Medium
+2025-01-12 18:15:00,802,9.8,Fog,Collector,Evening Peak,660.4,High
+2025-01-12 18:30:00,551,14.7,Fog,Residential,Evening Peak,488.7,High
+2025-01-12 18:45:00,758,23.2,Cloudy,Residential,Evening Peak,583.2,High
+2025-01-12 19:00:00,569,49.7,Clear,Arterial,Evening Peak,600.2,Medium
+2025-01-12 19:15:00,568,41.7,Cloudy,Arterial,Evening Peak,541.1,Medium
+2025-01-12 19:30:00,950,35.8,Fog,Highway,Evening Peak,876.1,High
+2025-01-12 19:45:00,754,26.7,Clear,Residential,Evening Peak,583.2,High
+2025-01-12 20:00:00,834,50.9,Clear,Highway,Evening Peak,786.3,Medium
+2025-01-12 20:15:00,728,42.5,Clear,Collector,Evening Peak,680.4,High
+2025-01-12 20:30:00,607,36.5,Clear,Collector,Evening Peak,625.5,High
+2025-01-12 20:45:00,639,40.9,Cloudy,Arterial,Evening Peak,588.0,Medium
+2025-01-12 21:00:00,514,60.3,Clear,Highway,Night,501.4,Low
+2025-01-12 21:15:00,694,46.2,Rain,Highway,Night,636.6,Medium
+2025-01-12 21:30:00,340,35.4,Rain,Collector,Night,373.9,Medium
+2025-01-12 21:45:00,591,43.1,Rain,Arterial,Night,560.5,Medium
+2025-01-12 22:00:00,554,67.0,Clear,Highway,Night,545.8,Low
+2025-01-12 22:15:00,422,50.0,Clear,Collector,Night,465.9,Medium
+2025-01-12 22:30:00,677,56.3,Cloudy,Highway,Night,608.1,Medium
+2025-01-12 22:45:00,423,35.2,Rain,Residential,Night,406.7,High
+2025-01-12 23:00:00,556,56.2,Cloudy,Highway,Night,557.8,Low
+2025-01-12 23:15:00,587,52.6,Rain,Highway,Night,541.9,Medium
+2025-01-12 23:30:00,693,62.6,Clear,Highway,Night,682.5,Medium
+2025-01-12 23:45:00,344,40.8,Rain,Arterial,Night,337.6,Medium
+2025-01-13 00:00:00,405,62.5,Clear,Arterial,Night,457.6,Low
+2025-01-13 00:15:00,421,43.1,Clear,Collector,Night,370.4,Medium
+2025-01-13 00:30:00,519,50.8,Cloudy,Arterial,Night,514.5,Medium
+2025-01-13 00:45:00,409,53.1,Clear,Arterial,Night,415.3,Low
+2025-01-13 01:00:00,798,61.9,Clear,Highway,Night,773.8,Medium
+2025-01-13 01:15:00,572,58.4,Clear,Highway,Night,561.9,Low
+2025-01-13 01:30:00,393,36.4,Clear,Residential,Night,409.3,High
+2025-01-13 01:45:00,570,52.9,Rain,Highway,Night,562.6,Low
+2025-01-13 02:00:00,269,47.7,Clear,Residential,Night,302.2,Medium
+2025-01-13 02:15:00,301,52.9,Cloudy,Arterial,Night,359.5,Low
+2025-01-13 02:30:00,529,56.6,Rain,Highway,Night,544.9,Low
+2025-01-13 02:45:00,721,48.0,Clear,Highway,Night,669.7,Medium
+2025-01-13 03:00:00,586,58.4,Clear,Highway,Night,518.9,Medium
+2025-01-13 03:15:00,364,39.0,Rain,Collector,Night,338.3,Medium
+2025-01-13 03:30:00,561,44.6,Rain,Arterial,Night,560.0,Medium
+2025-01-13 03:45:00,598,54.6,Cloudy,Arterial,Night,545.5,Medium
+2025-01-13 04:00:00,564,46.0,Rain,Arterial,Night,553.1,Medium
+2025-01-13 04:15:00,322,61.8,Clear,Arterial,Night,391.7,Low
+2025-01-13 04:30:00,363,33.7,Clear,Residential,Night,333.1,High
+2025-01-13 04:45:00,629,33.7,Cloudy,Residential,Night,510.1,High
+2025-01-13 05:00:00,448,57.7,Clear,Collector,Night,451.2,Medium
+2025-01-13 05:15:00,389,47.0,Rain,Collector,Night,447.3,Medium
+2025-01-13 05:30:00,503,47.4,Cloudy,Collector,Night,466.4,Medium
+2025-01-13 05:45:00,536,35.7,Rain,Arterial,Night,470.4,Medium
+2025-01-13 06:00:00,574,37.5,Clear,Collector,Morning Peak,553.8,High
+2025-01-13 06:15:00,835,57.9,Clear,Highway,Morning Peak,851.3,Medium
+2025-01-13 06:30:00,747,25.8,Clear,Collector,Morning Peak,683.4,High
+2025-01-13 06:45:00,507,29.1,Clear,Residential,Morning Peak,493.6,High
+2025-01-13 07:00:00,811,41.9,Rain,Highway,Morning Peak,805.3,Medium
+2025-01-13 07:15:00,512,40.5,Clear,Collector,Morning Peak,549.3,High
+2025-01-13 07:30:00,527,28.1,Clear,Residential,Morning Peak,500.2,High
+2025-01-13 07:45:00,745,59.6,Clear,Highway,Morning Peak,725.9,Medium
+2025-01-13 08:00:00,695,44.3,Clear,Arterial,Morning Peak,713.5,Medium
+2025-01-13 08:15:00,603,17.0,Rain,Residential,Morning Peak,559.7,High
+2025-01-13 08:30:00,565,26.7,Clear,Residential,Morning Peak,511.9,High
+2025-01-13 08:45:00,816,42.2,Fog,Highway,Morning Peak,733.1,Medium
+2025-01-13 09:00:00,508,49.7,Clear,Arterial,Morning Peak,523.9,Medium
+2025-01-13 09:15:00,689,39.3,Cloudy,Collector,Morning Peak,641.3,High
+2025-01-13 09:30:00,940,48.3,Clear,Highway,Morning Peak,835.7,Medium
+2025-01-13 09:45:00,631,42.1,Clear,Arterial,Morning Peak,605.0,Medium
+2025-01-13 10:00:00,787,35.6,Rain,Highway,Morning Peak,718.0,Medium
+2025-01-13 10:15:00,853,37.7,Fog,Highway,Morning Peak,784.6,Medium
+2025-01-13 10:30:00,407,49.4,Rain,Arterial,Morning Peak,511.9,Low
+2025-01-13 10:45:00,702,32.4,Clear,Arterial,Morning Peak,661.0,Medium
+2025-01-13 11:00:00,777,46.4,Clear,Arterial,Midday,694.8,High
+2025-01-13 11:15:00,406,48.5,Cloudy,Collector,Midday,425.9,Medium
+2025-01-13 11:30:00,406,53.9,Clear,Arterial,Midday,418.8,Low
+2025-01-13 11:45:00,676,58.1,Cloudy,Highway,Midday,653.1,Medium
+2025-01-13 12:00:00,779,45.8,Cloudy,Highway,Midday,706.0,Medium
+2025-01-13 12:15:00,702,53.4,Cloudy,Highway,Midday,657.3,Medium
+2025-01-13 12:30:00,342,57.8,Rain,Highway,Midday,448.8,Low
+2025-01-13 12:45:00,655,55.2,Cloudy,Highway,Midday,643.2,Medium
+2025-01-13 13:00:00,886,50.7,Clear,Highway,Midday,766.5,Medium
+2025-01-13 13:15:00,662,55.3,Clear,Highway,Midday,635.8,Medium
+2025-01-13 13:30:00,287,68.9,Cloudy,Arterial,Midday,342.7,Low
+2025-01-13 13:45:00,452,56.6,Cloudy,Arterial,Midday,476.5,Medium
+2025-01-13 14:00:00,273,58.6,Clear,Residential,Midday,297.1,High
+2025-01-13 14:15:00,562,44.8,Clear,Collector,Midday,501.4,High
+2025-01-13 14:30:00,310,48.3,Rain,Arterial,Midday,346.7,Low
+2025-01-13 14:45:00,599,59.8,Rain,Highway,Midday,610.8,Medium
+2025-01-13 15:00:00,321,56.7,Cloudy,Arterial,Midday,375.8,Low
+2025-01-13 15:15:00,527,65.2,Clear,Highway,Midday,562.0,Low
+2025-01-13 15:30:00,591,55.0,Clear,Arterial,Midday,580.0,Medium
+2025-01-13 15:45:00,432,48.8,Cloudy,Arterial,Midday,438.7,Low
+2025-01-13 16:00:00,576,50.6,Clear,Arterial,Evening Peak,593.4,Medium
+2025-01-13 16:15:00,678,54.7,Cloudy,Highway,Evening Peak,712.8,Medium
+2025-01-13 16:30:00,425,49.6,Cloudy,Collector,Evening Peak,510.3,Medium
+2025-01-13 16:45:00,496,47.8,Clear,Collector,Evening Peak,536.0,Medium
+2025-01-13 17:00:00,653,43.3,Clear,Collector,Evening Peak,648.1,High
+2025-01-13 17:15:00,753,39.1,Clear,Arterial,Evening Peak,758.7,High
+2025-01-13 17:30:00,576,30.7,Rain,Arterial,Evening Peak,565.2,Medium
+2025-01-13 17:45:00,991,49.3,Cloudy,Highway,Evening Peak,928.4,High
+2025-01-13 18:00:00,557,33.2,Clear,Collector,Evening Peak,567.5,High
+2025-01-13 18:15:00,613,26.3,Rain,Arterial,Evening Peak,583.4,Medium
+2025-01-13 18:30:00,686,57.2,Clear,Highway,Evening Peak,684.8,Medium
+2025-01-13 18:45:00,754,47.7,Clear,Arterial,Evening Peak,747.6,High
+2025-01-13 19:00:00,881,8.2,Rain,Residential,Evening Peak,583.2,High
+2025-01-13 19:15:00,437,57.8,Clear,Arterial,Evening Peak,555.7,Medium
+2025-01-13 19:30:00,600,36.0,Clear,Arterial,Evening Peak,613.9,Medium
+2025-01-13 19:45:00,785,32.8,Cloudy,Arterial,Evening Peak,718.6,High
+2025-01-13 20:00:00,474,41.9,Clear,Arterial,Evening Peak,526.0,Medium
+2025-01-13 20:15:00,705,42.5,Cloudy,Arterial,Evening Peak,697.3,High
+2025-01-13 20:30:00,950,35.7,Clear,Highway,Evening Peak,898.8,High
+2025-01-13 20:45:00,649,37.6,Clear,Arterial,Evening Peak,623.8,Medium
+2025-01-13 21:00:00,483,51.4,Clear,Collector,Night,484.1,Medium
+2025-01-13 21:15:00,793,60.3,Clear,Highway,Night,736.8,Medium
+2025-01-13 21:30:00,644,41.4,Clear,Collector,Night,586.5,High
+2025-01-13 21:45:00,583,66.6,Clear,Highway,Night,566.7,Low
+2025-01-13 22:00:00,359,44.7,Rain,Collector,Night,383.2,Medium
+2025-01-13 22:15:00,314,61.8,Clear,Arterial,Night,378.6,Low
+2025-01-13 22:30:00,532,48.4,Clear,Arterial,Night,542.6,Medium
+2025-01-13 22:45:00,262,67.9,Clear,Arterial,Night,339.9,Low
+2025-01-13 23:00:00,391,47.8,Clear,Residential,Night,390.7,High
+2025-01-13 23:15:00,432,62.5,Clear,Arterial,Night,480.9,Low
+2025-01-13 23:30:00,362,52.5,Cloudy,Collector,Night,368.3,Medium
+2025-01-13 23:45:00,452,44.3,Clear,Collector,Night,467.2,Medium
+2025-01-14 00:00:00,885,42.6,Rain,Highway,Night,801.5,Medium
+2025-01-14 00:15:00,576,52.0,Rain,Highway,Night,583.5,Low
+2025-01-14 00:30:00,370,58.2,Clear,Arterial,Night,414.0,Low
+2025-01-14 00:45:00,707,57.1,Clear,Highway,Night,654.0,Medium
+2025-01-14 01:00:00,448,53.9,Clear,Arterial,Night,459.9,Medium
+2025-01-14 01:15:00,586,53.0,Cloudy,Arterial,Night,572.2,Medium
+2025-01-14 01:30:00,439,50.6,Clear,Arterial,Night,430.2,Medium
+2025-01-14 01:45:00,561,47.7,Rain,Highway,Night,565.0,Low
+2025-01-14 02:00:00,215,46.4,Rain,Collector,Night,274.4,Low
+2025-01-14 02:15:00,234,62.3,Rain,Arterial,Night,285.7,Low
+2025-01-14 02:30:00,209,62.6,Cloudy,Collector,Night,333.4,Low
+2025-01-14 02:45:00,634,36.4,Fog,Highway,Night,569.7,Medium
+2025-01-14 03:00:00,263,71.8,Clear,Arterial,Night,322.5,Low
+2025-01-14 03:15:00,734,64.2,Clear,Highway,Night,681.0,Medium
+2025-01-14 03:30:00,423,45.5,Clear,Collector,Night,456.6,Medium
+2025-01-14 03:45:00,392,30.1,Fog,Arterial,Night,409.8,Medium
+2025-01-14 04:00:00,323,44.2,Cloudy,Residential,Night,364.6,Medium
+2025-01-14 04:15:00,492,49.1,Rain,Arterial,Night,513.6,Medium
+2025-01-14 04:30:00,327,70.3,Clear,Arterial,Night,424.9,Low
+2025-01-14 04:45:00,477,46.8,Fog,Highway,Night,479.0,Low
+2025-01-14 05:00:00,557,58.6,Cloudy,Arterial,Night,559.6,Medium
+2025-01-14 05:15:00,461,42.7,Cloudy,Arterial,Night,457.9,Medium
+2025-01-14 05:30:00,393,40.8,Fog,Arterial,Night,405.8,Medium
+2025-01-14 05:45:00,664,58.2,Clear,Highway,Night,616.5,Medium
+2025-01-14 06:00:00,811,55.0,Clear,Highway,Morning Peak,815.1,Medium
+2025-01-14 06:15:00,854,50.9,Cloudy,Highway,Morning Peak,857.9,Medium
+2025-01-14 06:30:00,546,38.0,Clear,Residential,Morning Peak,551.9,High
+2025-01-14 06:45:00,878,27.7,Clear,Arterial,Morning Peak,787.7,High
+2025-01-14 07:00:00,743,56.4,Clear,Highway,Morning Peak,758.8,Medium
+2025-01-14 07:15:00,819,24.4,Clear,Residential,Morning Peak,583.2,High
+2025-01-14 07:30:00,788,29.8,Rain,Highway,Morning Peak,697.6,Medium
+2025-01-14 07:45:00,733,27.1,Cloudy,Arterial,Morning Peak,708.5,High
+2025-01-14 08:00:00,724,39.0,Clear,Collector,Morning Peak,686.9,High
+2025-01-14 08:15:00,772,22.9,Clear,Residential,Morning Peak,583.2,High
+2025-01-14 08:30:00,543,34.9,Clear,Collector,Morning Peak,533.7,High
+2025-01-14 08:45:00,764,35.1,Cloudy,Arterial,Morning Peak,751.8,High
+2025-01-14 09:00:00,852,10.3,Rain,Residential,Morning Peak,583.2,High
+2025-01-14 09:15:00,780,38.1,Rain,Highway,Morning Peak,733.8,Medium
+2025-01-14 09:30:00,644,21.4,Clear,Residential,Morning Peak,571.8,High
+2025-01-14 09:45:00,580,49.3,Clear,Collector,Morning Peak,597.7,High
+2025-01-14 10:00:00,600,36.0,Clear,Residential,Morning Peak,583.2,High
+2025-01-14 10:15:00,1007,36.4,Cloudy,Highway,Morning Peak,917.8,High
+2025-01-14 10:30:00,695,52.6,Clear,Highway,Morning Peak,704.9,Medium
+2025-01-14 10:45:00,532,47.6,Cloudy,Arterial,Morning Peak,570.2,Medium
+2025-01-14 11:00:00,605,42.1,Cloudy,Arterial,Midday,574.3,Medium
+2025-01-14 11:15:00,492,57.1,Clear,Arterial,Midday,497.0,Medium
+2025-01-14 11:30:00,664,26.7,Clear,Residential,Midday,582.1,High
+2025-01-14 11:45:00,368,60.3,Clear,Arterial,Midday,384.0,Low
+2025-01-14 12:00:00,605,56.9,Clear,Highway,Midday,647.0,Medium
+2025-01-14 12:15:00,344,56.1,Clear,Arterial,Midday,373.7,Low
+2025-01-14 12:30:00,606,68.0,Cloudy,Highway,Midday,613.6,Medium
+2025-01-14 12:45:00,386,72.2,Clear,Highway,Midday,459.1,Low
+2025-01-14 13:00:00,669,61.2,Clear,Highway,Midday,634.4,Medium
+2025-01-14 13:15:00,457,36.9,Cloudy,Collector,Midday,430.4,Medium
+2025-01-14 13:30:00,413,36.8,Rain,Collector,Midday,395.6,Medium
+2025-01-14 13:45:00,375,62.7,Clear,Arterial,Midday,396.0,Low
+2025-01-14 14:00:00,317,51.8,Rain,Arterial,Midday,361.4,Low
+2025-01-14 14:15:00,504,32.2,Rain,Arterial,Midday,417.9,Medium
+2025-01-14 14:30:00,285,55.2,Cloudy,Collector,Midday,374.8,Low
+2025-01-14 14:45:00,479,39.9,Cloudy,Residential,Midday,472.5,High
+2025-01-14 15:00:00,659,55.0,Clear,Arterial,Midday,639.4,Medium
+2025-01-14 15:15:00,591,24.1,Fog,Collector,Midday,467.5,High
+2025-01-14 15:30:00,247,54.5,Clear,Arterial,Midday,282.6,Low
+2025-01-14 15:45:00,358,44.1,Rain,Arterial,Midday,400.8,Low
+2025-01-14 16:00:00,688,26.8,Cloudy,Collector,Evening Peak,744.9,High
+2025-01-14 16:15:00,632,48.4,Clear,Arterial,Evening Peak,673.4,Medium
+2025-01-14 16:30:00,479,37.5,Clear,Arterial,Evening Peak,528.5,Medium
+2025-01-14 16:45:00,854,42.2,Cloudy,Highway,Evening Peak,818.1,Medium
+2025-01-14 17:00:00,639,48.5,Cloudy,Arterial,Evening Peak,630.1,Medium
+2025-01-14 17:15:00,860,35.2,Clear,Arterial,Evening Peak,820.1,High
+2025-01-14 17:30:00,611,47.0,Cloudy,Arterial,Evening Peak,599.2,Medium
+2025-01-14 17:45:00,774,18.5,Rain,Arterial,Evening Peak,666.7,High
+2025-01-14 18:00:00,664,44.3,Cloudy,Highway,Evening Peak,631.0,Medium
+2025-01-14 18:15:00,522,49.4,Clear,Collector,Evening Peak,584.4,High
+2025-01-14 18:30:00,723,41.4,Clear,Arterial,Evening Peak,700.4,High
+2025-01-14 18:45:00,765,12.6,Rain,Residential,Evening Peak,583.2,High
+2025-01-14 19:00:00,700,48.2,Clear,Highway,Evening Peak,697.0,Medium
+2025-01-14 19:15:00,643,32.7,Rain,Arterial,Evening Peak,594.9,Medium
+2025-01-14 19:30:00,481,45.2,Clear,Arterial,Evening Peak,504.5,Medium
+2025-01-14 19:45:00,619,41.1,Cloudy,Collector,Evening Peak,605.1,High
+2025-01-14 20:00:00,906,58.9,Clear,Highway,Evening Peak,845.8,Medium
+2025-01-14 20:15:00,590,33.8,Clear,Residential,Evening Peak,570.7,High
+2025-01-14 20:30:00,611,30.4,Rain,Arterial,Evening Peak,566.4,Medium
+2025-01-14 20:45:00,510,34.1,Cloudy,Arterial,Evening Peak,534.9,Medium
+2025-01-14 21:00:00,345,50.2,Cloudy,Arterial,Night,385.4,Low
+2025-01-14 21:15:00,792,45.8,Fog,Highway,Night,678.3,Medium
+2025-01-14 21:30:00,428,36.0,Fog,Arterial,Night,398.7,Medium
+2025-01-14 21:45:00,475,54.4,Rain,Highway,Night,523.8,Low
+2025-01-14 22:00:00,384,63.3,Clear,Arterial,Night,402.6,Low
+2025-01-14 22:15:00,236,70.6,Cloudy,Arterial,Night,335.5,Low
+2025-01-14 22:30:00,303,50.4,Rain,Arterial,Night,339.7,Low
+2025-01-14 22:45:00,746,54.9,Clear,Highway,Night,717.9,Medium
+2025-01-14 23:00:00,574,64.4,Clear,Highway,Night,583.6,Low
+2025-01-14 23:15:00,807,39.2,Rain,Highway,Night,697.5,Medium
+2025-01-14 23:30:00,579,58.0,Cloudy,Highway,Night,569.2,Low
+2025-01-14 23:45:00,416,57.7,Cloudy,Arterial,Night,441.8,Low
+2025-01-15 00:00:00,664,44.3,Fog,Highway,Night,604.3,Medium
+2025-01-15 00:15:00,113,63.9,Cloudy,Residential,Night,184.3,Low
+2025-01-15 00:30:00,614,64.6,Clear,Highway,Night,638.0,Medium
+2025-01-15 00:45:00,584,69.4,Clear,Highway,Night,619.9,Medium
+2025-01-15 01:00:00,591,31.0,Clear,Residential,Night,497.9,High
+2025-01-15 01:15:00,701,61.4,Clear,Highway,Night,662.4,Medium
+2025-01-15 01:30:00,290,48.3,Rain,Arterial,Night,317.4,Low
+2025-01-15 01:45:00,563,27.5,Rain,Residential,Night,466.4,High
+2025-01-15 02:00:00,390,48.2,Clear,Residential,Night,355.8,High
+2025-01-15 02:15:00,316,56.1,Clear,Collector,Night,342.6,Medium
+2025-01-15 02:30:00,613,62.5,Rain,Highway,Night,594.6,Medium
+2025-01-15 02:45:00,397,66.6,Clear,Arterial,Night,408.3,Low
+2025-01-15 03:00:00,597,39.0,Cloudy,Residential,Night,547.9,High
+2025-01-15 03:15:00,459,45.7,Clear,Residential,Night,477.3,High
+2025-01-15 03:30:00,614,68.2,Cloudy,Highway,Night,635.5,Medium
+2025-01-15 03:45:00,524,47.0,Clear,Arterial,Night,499.7,Medium
+2025-01-15 04:00:00,716,62.0,Cloudy,Highway,Night,638.3,Medium
+2025-01-15 04:15:00,680,54.7,Clear,Highway,Night,657.0,Medium
+2025-01-15 04:30:00,583,38.9,Cloudy,Collector,Night,536.1,High
+2025-01-15 04:45:00,660,63.3,Clear,Highway,Night,651.6,Medium
+2025-01-15 05:00:00,439,63.9,Clear,Arterial,Night,516.7,Medium
+2025-01-15 05:15:00,733,48.7,Cloudy,Highway,Night,649.3,Medium
+2025-01-15 05:30:00,410,56.4,Clear,Arterial,Night,363.6,Low
+2025-01-15 05:45:00,594,63.7,Clear,Highway,Night,565.4,Medium
+2025-01-15 06:00:00,838,35.2,Clear,Arterial,Morning Peak,790.7,High
+2025-01-15 06:15:00,997,45.7,Clear,Highway,Morning Peak,924.7,High
+2025-01-15 06:30:00,639,46.6,Clear,Residential,Morning Peak,583.2,High
+2025-01-15 06:45:00,758,36.5,Fog,Highway,Morning Peak,685.2,Medium
+2025-01-15 07:00:00,808,33.7,Clear,Arterial,Morning Peak,744.1,High
+2025-01-15 07:15:00,902,26.9,Rain,Highway,Morning Peak,782.5,Medium
+2025-01-15 07:30:00,846,29.1,Fog,Highway,Morning Peak,785.6,Medium
+2025-01-15 07:45:00,773,46.1,Clear,Highway,Morning Peak,740.3,Medium
+2025-01-15 08:00:00,848,47.0,Cloudy,Highway,Morning Peak,795.4,Medium
+2025-01-15 08:15:00,808,39.6,Rain,Highway,Morning Peak,746.2,Medium
+2025-01-15 08:30:00,564,42.2,Cloudy,Arterial,Morning Peak,585.6,Medium
+2025-01-15 08:45:00,655,53.6,Clear,Arterial,Morning Peak,674.1,Medium
+2025-01-15 09:00:00,841,44.3,Clear,Highway,Morning Peak,804.4,Medium
+2025-01-15 09:15:00,597,45.5,Clear,Arterial,Morning Peak,616.0,Medium
+2025-01-15 09:30:00,744,40.2,Cloudy,Arterial,Morning Peak,714.0,High
+2025-01-15 09:45:00,958,30.5,Fog,Highway,Morning Peak,838.4,High
+2025-01-15 10:00:00,752,29.1,Fog,Arterial,Morning Peak,682.2,High
+2025-01-15 10:15:00,778,52.7,Clear,Highway,Morning Peak,757.8,Medium
+2025-01-15 10:30:00,897,47.9,Cloudy,Highway,Morning Peak,900.0,Medium
+2025-01-15 10:45:00,649,40.6,Clear,Arterial,Morning Peak,610.0,Low
+2025-01-15 11:00:00,278,42.0,Rain,Residential,Midday,290.8,Medium
+2025-01-15 11:15:00,497,44.8,Clear,Residential,Midday,479.6,High
+2025-01-15 11:30:00,437,38.4,Rain,Residential,Midday,410.4,High
+2025-01-15 11:45:00,718,25.7,Rain,Arterial,Midday,637.2,High
+2025-01-15 12:00:00,758,51.9,Clear,Highway,Midday,687.6,Medium
+2025-01-15 12:15:00,502,59.2,Clear,Arterial,Midday,504.3,Medium
+2025-01-15 12:30:00,619,37.0,Rain,Highway,Midday,576.4,Medium
+2025-01-15 12:45:00,609,65.1,Clear,Highway,Midday,648.7,Medium
+2025-01-15 13:00:00,475,70.5,Cloudy,Highway,Midday,545.3,Low
+2025-01-15 13:15:00,220,52.0,Rain,Arterial,Midday,272.3,Low
+2025-01-15 13:30:00,320,57.5,Cloudy,Arterial,Midday,363.4,Low
+2025-01-15 13:45:00,585,58.3,Clear,Highway,Midday,574.0,Medium
+2025-01-15 14:00:00,178,59.0,Clear,Collector,Midday,260.4,Low
+2025-01-15 14:15:00,357,58.7,Clear,Arterial,Midday,375.5,Low
+2025-01-15 14:30:00,392,32.3,Fog,Collector,Midday,392.8,Medium
+2025-01-15 14:45:00,565,60.8,Clear,Highway,Midday,567.3,Low
+2025-01-15 15:00:00,344,60.3,Clear,Arterial,Midday,387.8,Low
+2025-01-15 15:15:00,551,63.6,Clear,Highway,Midday,526.5,Low
+2025-01-15 15:30:00,618,42.6,Fog,Arterial,Midday,568.7,Medium
+2025-01-15 15:45:00,666,58.3,Clear,Highway,Midday,590.6,Medium
+2025-01-15 16:00:00,746,41.6,Rain,Highway,Evening Peak,706.1,Medium
+2025-01-15 16:15:00,632,38.8,Cloudy,Arterial,Evening Peak,612.0,Medium
+2025-01-15 16:30:00,807,34.4,Rain,Highway,Evening Peak,760.1,Medium
+2025-01-15 16:45:00,722,27.4,Fog,Highway,Evening Peak,718.1,Medium
+2025-01-15 17:00:00,552,13.1,Rain,Residential,Evening Peak,525.5,High
+2025-01-15 17:15:00,926,21.4,Fog,Highway,Evening Peak,854.8,High
+2025-01-15 17:30:00,592,47.3,Clear,Arterial,Evening Peak,626.8,Medium
+2025-01-15 17:45:00,514,43.0,Rain,Arterial,Evening Peak,568.9,Medium
+2025-01-15 18:00:00,805,37.5,Cloudy,Highway,Evening Peak,802.5,Medium
+2025-01-15 18:15:00,654,38.0,Cloudy,Arterial,Evening Peak,623.6,Medium
+2025-01-15 18:30:00,583,39.9,Rain,Highway,Evening Peak,570.4,Medium
+2025-01-15 18:45:00,635,19.2,Fog,Collector,Evening Peak,604.8,High
+2025-01-15 19:00:00,910,47.5,Cloudy,Highway,Evening Peak,859.7,Medium
+2025-01-15 19:15:00,862,41.8,Cloudy,Highway,Evening Peak,816.2,Medium
+2025-01-15 19:30:00,1066,38.3,Clear,Highway,Evening Peak,957.1,High
+2025-01-15 19:45:00,784,30.6,Clear,Residential,Evening Peak,583.2,High
+2025-01-15 20:00:00,807,32.7,Clear,Collector,Evening Peak,788.8,High
+2025-01-15 20:15:00,962,12.1,Clear,Residential,Evening Peak,583.2,High
+2025-01-15 20:30:00,727,41.5,Clear,Arterial,Evening Peak,721.5,High
+2025-01-15 20:45:00,659,39.4,Clear,Arterial,Evening Peak,660.4,Medium
+2025-01-15 21:00:00,532,43.9,Rain,Arterial,Night,464.9,Medium
+2025-01-15 21:15:00,356,48.7,Clear,Residential,Night,355.1,High
+2025-01-15 21:30:00,432,39.2,Rain,Arterial,Night,399.5,Medium
+2025-01-15 21:45:00,346,59.5,Cloudy,Arterial,Night,402.4,Low
+2025-01-15 22:00:00,466,56.0,Clear,Arterial,Night,466.7,Medium
+2025-01-15 22:15:00,345,64.3,Clear,Arterial,Night,395.6,Low
+2025-01-15 22:30:00,511,70.9,Clear,Highway,Night,505.4,Low
+2025-01-15 22:45:00,468,41.9,Fog,Arterial,Night,504.7,Medium
+2025-01-15 23:00:00,574,62.6,Clear,Highway,Night,574.6,Low
+2025-01-15 23:15:00,198,62.4,Cloudy,Collector,Night,291.2,Low
+2025-01-15 23:30:00,253,49.1,Rain,Arterial,Night,282.6,Low
+2025-01-15 23:45:00,288,33.4,Fog,Collector,Night,275.8,Medium
+2025-01-16 00:00:00,318,46.8,Clear,Arterial,Night,387.5,Low
+2025-01-16 00:15:00,468,49.1,Clear,Collector,Night,417.2,Medium
+2025-01-16 00:30:00,615,58.3,Clear,Highway,Night,603.0,Medium
+2025-01-16 00:45:00,543,40.4,Clear,Residential,Night,475.3,High
+2025-01-16 01:00:00,507,45.0,Clear,Arterial,Night,475.7,Medium
+2025-01-16 01:15:00,713,52.1,Cloudy,Highway,Night,645.0,Medium
+2025-01-16 01:30:00,660,50.9,Rain,Highway,Night,592.9,Medium
+2025-01-16 01:45:00,614,54.3,Cloudy,Highway,Night,588.4,Medium
+2025-01-16 02:00:00,546,52.3,Cloudy,Arterial,Night,468.8,Low
+2025-01-16 02:15:00,526,44.3,Clear,Collector,Night,491.3,High
+2025-01-16 02:30:00,463,29.5,Rain,Residential,Night,418.0,High
+2025-01-16 02:45:00,566,52.4,Cloudy,Arterial,Night,513.7,Medium
+2025-01-16 03:00:00,150,62.5,Rain,Arterial,Night,278.3,Low
+2025-01-16 03:15:00,387,43.3,Fog,Arterial,Night,374.2,Low
+2025-01-16 03:30:00,385,48.9,Clear,Collector,Night,392.4,Medium
+2025-01-16 03:45:00,553,43.7,Clear,Collector,Night,504.5,High
+2025-01-16 04:00:00,771,59.1,Clear,Highway,Night,717.6,Medium
+2025-01-16 04:15:00,253,45.4,Clear,Residential,Night,319.5,Medium
+2025-01-16 04:30:00,582,33.9,Fog,Arterial,Night,581.1,Medium
+2025-01-16 04:45:00,285,55.2,Clear,Collector,Night,350.6,Low
+2025-01-16 05:00:00,289,36.4,Rain,Residential,Night,324.3,Medium
+2025-01-16 05:15:00,393,44.6,Cloudy,Collector,Night,436.9,Medium
+2025-01-16 05:30:00,553,55.7,Clear,Highway,Night,548.7,Low
+2025-01-16 05:45:00,241,68.6,Clear,Arterial,Night,362.9,Low
+2025-01-16 06:00:00,885,47.9,Cloudy,Highway,Morning Peak,860.1,Medium
+2025-01-16 06:15:00,718,22.1,Cloudy,Collector,Morning Peak,662.7,High
+2025-01-16 06:30:00,931,46.1,Clear,Highway,Morning Peak,881.8,Medium
+2025-01-16 06:45:00,590,44.8,Clear,Collector,Morning Peak,561.1,High
+2025-01-16 07:00:00,635,29.5,Cloudy,Residential,Morning Peak,583.2,High
+2025-01-16 07:15:00,807,47.3,Clear,Highway,Morning Peak,742.0,Medium
+2025-01-16 07:30:00,834,19.5,Rain,Arterial,Morning Peak,705.5,High
+2025-01-16 07:45:00,314,58.3,Clear,Arterial,Morning Peak,421.1,Low
+2025-01-16 08:00:00,530,50.2,Clear,Arterial,Morning Peak,542.1,Medium
+2025-01-16 08:15:00,811,46.7,Cloudy,Highway,Morning Peak,780.8,Medium
+2025-01-16 08:30:00,685,50.6,Cloudy,Highway,Morning Peak,693.8,Medium
+2025-01-16 08:45:00,610,37.2,Cloudy,Arterial,Morning Peak,609.6,Medium
+2025-01-16 09:00:00,626,47.0,Clear,Arterial,Morning Peak,615.6,Medium
+2025-01-16 09:15:00,564,32.9,Fog,Arterial,Morning Peak,582.3,Medium
+2025-01-16 09:30:00,817,47.0,Cloudy,Highway,Morning Peak,784.1,Medium
+2025-01-16 09:45:00,712,41.9,Clear,Arterial,Morning Peak,704.7,High
+2025-01-16 10:00:00,613,53.9,Clear,Arterial,Morning Peak,612.2,Medium
+2025-01-16 10:15:00,758,48.3,Clear,Highway,Morning Peak,738.6,Medium
+2025-01-16 10:30:00,621,41.5,Cloudy,Collector,Morning Peak,648.7,High
+2025-01-16 10:45:00,809,45.6,Clear,Highway,Morning Peak,800.5,Medium
+2025-01-16 11:00:00,220,69.4,Cloudy,Arterial,Midday,291.3,Low
+2025-01-16 11:15:00,473,47.5,Clear,Residential,Midday,450.8,High
+2025-01-16 11:30:00,368,42.2,Fog,Arterial,Midday,347.7,Medium
+2025-01-16 11:45:00,565,60.8,Clear,Arterial,Midday,546.5,Medium
+2025-01-16 12:00:00,658,50.9,Rain,Highway,Midday,581.5,Medium
+2025-01-16 12:15:00,725,53.4,Clear,Highway,Midday,669.0,Medium
+2025-01-16 12:30:00,474,66.4,Clear,Highway,Midday,517.7,Low
+2025-01-16 12:45:00,377,47.0,Rain,Collector,Midday,369.2,Medium
+2025-01-16 13:00:00,277,59.1,Cloudy,Collector,Midday,332.1,Low
+2025-01-16 13:15:00,509,49.5,Rain,Highway,Midday,490.7,Low
+2025-01-16 13:30:00,734,56.7,Clear,Highway,Midday,711.2,Medium
+2025-01-16 13:45:00,591,49.4,Cloudy,Arterial,Midday,545.1,Medium
+2025-01-16 14:00:00,288,49.5,Rain,Arterial,Midday,309.8,Low
+2025-01-16 14:15:00,367,69.5,Cloudy,Arterial,Midday,405.0,Low
+2025-01-16 14:30:00,411,53.0,Clear,Collector,Midday,399.3,Medium
+2025-01-16 14:45:00,487,37.4,Cloudy,Residential,Midday,467.4,High
+2025-01-16 15:00:00,388,74.8,Cloudy,Highway,Midday,449.0,Low
+2025-01-16 15:15:00,236,47.3,Fog,Arterial,Midday,280.0,Low
+2025-01-16 15:30:00,476,61.2,Clear,Arterial,Midday,524.3,Medium
+2025-01-16 15:45:00,366,64.4,Clear,Highway,Midday,446.2,Low
+2025-01-16 16:00:00,589,17.2,Rain,Residential,Evening Peak,509.3,High
+2025-01-16 16:15:00,829,50.7,Cloudy,Highway,Evening Peak,818.6,Medium
+2025-01-16 16:30:00,688,40.2,Cloudy,Collector,Evening Peak,677.5,High
+2025-01-16 16:45:00,624,34.1,Clear,Collector,Evening Peak,598.8,High
+2025-01-16 17:00:00,598,26.6,Clear,Residential,Evening Peak,582.5,High
+2025-01-16 17:15:00,737,40.1,Cloudy,Arterial,Evening Peak,668.6,High
+2025-01-16 17:30:00,673,39.8,Clear,Arterial,Evening Peak,694.6,Medium
+2025-01-16 17:45:00,566,39.1,Clear,Collector,Evening Peak,587.0,High
+2025-01-16 18:00:00,644,38.5,Cloudy,Collector,Evening Peak,613.6,High
+2025-01-16 18:15:00,684,36.8,Cloudy,Arterial,Evening Peak,648.1,High
+2025-01-16 18:30:00,838,7.3,Rain,Collector,Evening Peak,682.4,High
+2025-01-16 18:45:00,900,39.0,Clear,Highway,Evening Peak,827.5,Medium
+2025-01-16 19:00:00,780,38.5,Clear,Arterial,Evening Peak,728.8,High
+2025-01-16 19:15:00,570,13.9,Fog,Collector,Evening Peak,495.6,High
+2025-01-16 19:30:00,750,50.3,Clear,Highway,Evening Peak,759.2,Medium
+2025-01-16 19:45:00,613,38.5,Clear,Arterial,Evening Peak,640.8,Medium
+2025-01-16 20:00:00,623,38.2,Clear,Residential,Evening Peak,583.2,High
+2025-01-16 20:15:00,524,50.0,Cloudy,Collector,Evening Peak,556.4,High
+2025-01-16 20:30:00,786,6.0,Rain,Residential,Evening Peak,583.2,High
+2025-01-16 20:45:00,742,29.4,Rain,Arterial,Evening Peak,692.1,High
+2025-01-16 21:00:00,385,37.2,Cloudy,Residential,Night,348.7,High
+2025-01-16 21:15:00,664,58.8,Clear,Highway,Night,619.9,Medium
+2025-01-16 21:30:00,446,66.4,Clear,Arterial,Night,473.6,Medium
+2025-01-16 21:45:00,503,52.7,Clear,Arterial,Night,503.7,Medium
+2025-01-16 22:00:00,265,56.5,Clear,Collector,Night,319.9,Low
+2025-01-16 22:15:00,403,39.5,Clear,Residential,Night,398.4,High
+2025-01-16 22:30:00,413,57.5,Clear,Collector,Night,400.5,Medium
+2025-01-16 22:45:00,492,39.2,Clear,Arterial,Night,478.1,Medium
+2025-01-16 23:00:00,348,56.3,Cloudy,Arterial,Night,384.1,Low
+2025-01-16 23:15:00,133,67.2,Cloudy,Arterial,Night,299.4,Low
+2025-01-16 23:30:00,296,60.4,Clear,Arterial,Night,342.4,Low
+2025-01-16 23:45:00,583,65.0,Cloudy,Highway,Night,592.5,Low
+2025-01-17 00:00:00,427,52.2,Rain,Arterial,Night,505.4,Low
+2025-01-17 00:15:00,614,33.4,Cloudy,Collector,Night,550.4,High
+2025-01-17 00:30:00,487,47.2,Rain,Collector,Night,472.6,Medium
+2025-01-17 00:45:00,429,44.0,Clear,Collector,Night,398.9,Medium
+2025-01-17 01:00:00,416,53.1,Rain,Arterial,Night,467.4,Low
+2025-01-17 01:15:00,547,54.0,Clear,Arterial,Night,506.8,Medium
+2025-01-17 01:30:00,522,63.7,Clear,Highway,Night,544.8,Low
+2025-01-17 01:45:00,404,57.1,Clear,Arterial,Night,418.0,Low
+2025-01-17 02:00:00,295,63.5,Clear,Arterial,Night,352.6,Low
+2025-01-17 02:15:00,753,57.7,Clear,Highway,Night,668.6,Medium
+2025-01-17 02:30:00,635,56.9,Clear,Highway,Night,641.3,Medium
+2025-01-17 02:45:00,339,41.7,Rain,Collector,Night,341.2,Medium
+2025-01-17 03:00:00,407,55.2,Clear,Arterial,Night,398.7,Low
+2025-01-17 03:15:00,479,50.0,Clear,Arterial,Night,503.7,Medium
+2025-01-17 03:30:00,561,60.5,Clear,Highway,Night,546.5,Low
+2025-01-17 03:45:00,359,55.3,Clear,Arterial,Night,398.7,Low
+2025-01-17 04:00:00,345,59.5,Clear,Arterial,Night,408.3,Low
+2025-01-17 04:15:00,459,59.0,Clear,Arterial,Night,487.4,Medium
+2025-01-17 04:30:00,379,60.8,Clear,Arterial,Night,364.5,Low
+2025-01-17 04:45:00,538,63.5,Rain,Highway,Night,563.3,Low
+2025-01-17 05:00:00,266,26.9,Rain,Residential,Night,258.9,Medium
+2025-01-17 05:15:00,599,62.4,Cloudy,Highway,Night,584.1,Medium
+2025-01-17 05:30:00,399,56.4,Cloudy,Arterial,Night,421.4,Low
+2025-01-17 05:45:00,553,57.0,Rain,Highway,Night,506.7,Low
+2025-01-17 06:00:00,663,30.0,Fog,Arterial,Morning Peak,636.8,Medium
+2025-01-17 06:15:00,896,41.8,Cloudy,Highway,Morning Peak,804.7,Medium
+2025-01-17 06:30:00,721,22.8,Rain,Collector,Morning Peak,656.1,High
+2025-01-17 06:45:00,704,25.9,Rain,Arterial,Morning Peak,659.7,High
+2025-01-17 07:00:00,612,36.6,Rain,Arterial,Morning Peak,631.3,Medium
+2025-01-17 07:15:00,745,42.6,Clear,Highway,Morning Peak,701.6,Medium
+2025-01-17 07:30:00,690,58.1,Clear,Highway,Morning Peak,744.2,Medium
+2025-01-17 07:45:00,572,47.1,Clear,Arterial,Morning Peak,618.1,Medium
+2025-01-17 08:00:00,642,41.8,Clear,Arterial,Morning Peak,629.1,Medium
+2025-01-17 08:15:00,550,43.9,Cloudy,Arterial,Morning Peak,545.2,Medium
+2025-01-17 08:30:00,651,28.1,Clear,Residential,Morning Peak,583.2,High
+2025-01-17 08:45:00,529,45.4,Cloudy,Collector,Morning Peak,564.9,High
+2025-01-17 09:00:00,449,50.5,Cloudy,Residential,Morning Peak,488.5,High
+2025-01-17 09:15:00,904,39.4,Rain,Highway,Morning Peak,867.7,Medium
+2025-01-17 09:30:00,585,36.8,Clear,Collector,Morning Peak,568.6,High
+2025-01-17 09:45:00,544,51.5,Clear,Arterial,Morning Peak,560.7,Medium
+2025-01-17 10:00:00,514,40.9,Rain,Arterial,Morning Peak,543.3,Medium
+2025-01-17 10:15:00,689,10.7,Rain,Residential,Morning Peak,583.2,High
+2025-01-17 10:30:00,798,14.4,Fog,Arterial,Morning Peak,706.4,High
+2025-01-17 10:45:00,594,18.9,Rain,Residential,Morning Peak,579.8,High
+2025-01-17 11:00:00,395,44.6,Rain,Collector,Midday,400.1,Medium
+2025-01-17 11:15:00,713,50.2,Clear,Highway,Midday,659.4,Medium
+2025-01-17 11:30:00,212,56.6,Clear,Collector,Midday,283.5,Low
+2025-01-17 11:45:00,646,51.9,Clear,Arterial,Midday,567.0,Medium
+2025-01-17 12:00:00,701,29.0,Cloudy,Residential,Midday,583.2,High
+2025-01-17 12:15:00,109,59.5,Rain,Collector,Midday,207.9,Low
+2025-01-17 12:30:00,579,56.8,Clear,Highway,Midday,586.6,Low
+2025-01-17 12:45:00,507,75.6,Cloudy,Highway,Midday,561.2,Low
+2025-01-17 13:00:00,560,57.0,Clear,Highway,Midday,546.0,Low
+2025-01-17 13:15:00,372,50.4,Clear,Arterial,Midday,415.7,Low
+2025-01-17 13:30:00,683,59.2,Clear,Highway,Midday,644.1,Medium
+2025-01-17 13:45:00,407,46.4,Clear,Collector,Midday,416.2,Medium
+2025-01-17 14:00:00,315,45.7,Fog,Arterial,Midday,329.6,Low
+2025-01-17 14:15:00,400,52.0,Clear,Collector,Midday,427.1,Medium
+2025-01-17 14:30:00,649,48.0,Rain,Highway,Midday,593.2,Medium
+2025-01-17 14:45:00,284,57.0,Cloudy,Arterial,Midday,375.1,Low
+2025-01-17 15:00:00,401,73.5,Clear,Highway,Midday,508.2,Low
+2025-01-17 15:15:00,649,32.4,Clear,Residential,Midday,583.2,High
+2025-01-17 15:30:00,516,60.0,Rain,Highway,Midday,559.5,Low
+2025-01-17 15:45:00,574,63.2,Clear,Highway,Midday,537.2,Low
+2025-01-17 16:00:00,764,34.3,Rain,Highway,Evening Peak,685.4,Medium
+2025-01-17 16:15:00,703,26.3,Clear,Collector,Evening Peak,648.2,High
+2025-01-17 16:30:00,1014,36.9,Cloudy,Highway,Evening Peak,920.7,High
+2025-01-17 16:45:00,707,23.2,Rain,Arterial,Evening Peak,648.1,High
+2025-01-17 17:00:00,465,37.9,Clear,Collector,Evening Peak,454.1,Medium
+2025-01-17 17:15:00,481,46.6,Clear,Collector,Evening Peak,551.0,Medium
+2025-01-17 17:30:00,764,25.3,Fog,Highway,Evening Peak,753.2,Medium
+2025-01-17 17:45:00,779,57.6,Clear,Highway,Evening Peak,808.6,Medium
+2025-01-17 18:00:00,442,53.4,Clear,Arterial,Evening Peak,532.6,Medium
+2025-01-17 18:15:00,904,45.1,Clear,Highway,Evening Peak,855.7,Medium
+2025-01-17 18:30:00,515,37.4,Clear,Collector,Evening Peak,511.3,High
+2025-01-17 18:45:00,812,29.0,Rain,Arterial,Evening Peak,748.1,High
+2025-01-17 19:00:00,849,23.6,Rain,Arterial,Evening Peak,815.0,High
+2025-01-17 19:15:00,781,47.0,Clear,Highway,Evening Peak,749.7,Medium
+2025-01-17 19:30:00,690,31.2,Rain,Arterial,Evening Peak,644.7,Medium
+2025-01-17 19:45:00,668,46.8,Clear,Highway,Evening Peak,696.2,Medium
+2025-01-17 20:00:00,712,26.2,Clear,Collector,Evening Peak,690.9,High
+2025-01-17 20:15:00,753,43.0,Cloudy,Highway,Evening Peak,708.0,Medium
+2025-01-17 20:30:00,515,19.3,Fog,Residential,Evening Peak,489.0,High
+2025-01-17 20:45:00,607,38.7,Clear,Collector,Evening Peak,593.8,High
+2025-01-17 21:00:00,536,70.9,Clear,Highway,Night,561.6,Low
+2025-01-17 21:15:00,553,57.4,Cloudy,Highway,Night,572.6,Low
+2025-01-17 21:30:00,529,44.8,Rain,Arterial,Night,482.9,Medium
+2025-01-17 21:45:00,500,66.6,Clear,Highway,Night,549.4,Low
+2025-01-17 22:00:00,790,50.4,Clear,Highway,Night,719.4,Medium
+2025-01-17 22:15:00,268,48.8,Cloudy,Residential,Night,362.5,Medium
+2025-01-17 22:30:00,606,50.4,Clear,Arterial,Night,581.1,Medium
+2025-01-17 22:45:00,473,65.1,Clear,Highway,Night,496.8,Low
+2025-01-17 23:00:00,420,58.7,Clear,Arterial,Night,458.8,Low
+2025-01-17 23:15:00,534,65.1,Clear,Highway,Night,538.6,Low
+2025-01-17 23:30:00,380,44.4,Clear,Residential,Night,342.1,High
+2025-01-17 23:45:00,682,45.5,Rain,Highway,Night,617.2,Medium
+2025-01-18 00:00:00,592,34.8,Cloudy,Collector,Night,525.2,High
+2025-01-18 00:15:00,557,43.2,Cloudy,Collector,Night,482.6,Medium
+2025-01-18 00:30:00,543,44.4,Fog,Highway,Night,510.6,Low
+2025-01-18 00:45:00,611,57.4,Clear,Highway,Night,541.8,Medium
+2025-01-18 01:00:00,330,61.0,Clear,Arterial,Night,371.1,Low
+2025-01-18 01:15:00,306,47.9,Rain,Collector,Night,340.3,Low
+2025-01-18 01:30:00,288,64.9,Clear,Arterial,Night,356.8,Low
+2025-01-18 01:45:00,370,54.9,Cloudy,Arterial,Night,388.5,Low
+2025-01-18 02:00:00,449,35.4,Rain,Collector,Night,419.0,Medium
+2025-01-18 02:15:00,200,63.8,Clear,Collector,Night,264.8,Low
+2025-01-18 02:30:00,415,46.7,Clear,Arterial,Night,417.4,Low
+2025-01-18 02:45:00,594,55.2,Clear,Arterial,Night,575.1,Medium
+2025-01-18 03:00:00,549,36.8,Clear,Collector,Night,480.2,High
+2025-01-18 03:15:00,523,59.1,Clear,Highway,Night,532.6,Low
+2025-01-18 03:30:00,259,55.6,Clear,Collector,Night,319.5,Low
+2025-01-18 03:45:00,643,60.1,Rain,Highway,Night,617.8,Medium
+2025-01-18 04:00:00,323,70.9,Rain,Highway,Night,451.8,Low
+2025-01-18 04:15:00,548,37.7,Rain,Collector,Night,499.5,High
+2025-01-18 04:30:00,395,61.3,Clear,Arterial,Night,424.0,Low
+2025-01-18 04:45:00,801,45.3,Clear,Highway,Night,705.2,Medium
+2025-01-18 05:00:00,391,72.5,Clear,Highway,Night,426.7,Low
+2025-01-18 05:15:00,526,51.3,Clear,Arterial,Night,529.3,Medium
+2025-01-18 05:30:00,408,30.9,Fog,Collector,Night,363.6,Medium
+2025-01-18 05:45:00,552,65.8,Clear,Highway,Night,548.5,Low
+2025-01-18 06:00:00,652,53.5,Clear,Highway,Morning Peak,657.6,Medium
+2025-01-18 06:15:00,709,33.8,Rain,Arterial,Morning Peak,652.0,High
+2025-01-18 06:30:00,718,16.4,Clear,Residential,Morning Peak,583.2,High
+2025-01-18 06:45:00,1015,41.1,Clear,Highway,Morning Peak,917.8,High
+2025-01-18 07:00:00,756,20.1,Clear,Residential,Morning Peak,583.2,High
+2025-01-18 07:15:00,572,27.1,Cloudy,Residential,Morning Peak,560.1,High
+2025-01-18 07:30:00,695,43.6,Rain,Highway,Morning Peak,721.8,Medium
+2025-01-18 07:45:00,483,38.3,Clear,Collector,Morning Peak,526.4,Medium
+2025-01-18 08:00:00,809,19.1,Rain,Collector,Morning Peak,736.8,High
+2025-01-18 08:15:00,551,35.0,Rain,Arterial,Morning Peak,600.0,Medium
+2025-01-18 08:30:00,810,21.9,Rain,Arterial,Morning Peak,728.3,High
+2025-01-18 08:45:00,700,32.5,Clear,Collector,Morning Peak,667.5,High
+2025-01-18 09:00:00,678,35.0,Clear,Collector,Morning Peak,653.6,High
+2025-01-18 09:15:00,605,23.0,Rain,Collector,Morning Peak,610.0,High
+2025-01-18 09:30:00,716,26.2,Clear,Residential,Morning Peak,583.2,High
+2025-01-18 09:45:00,638,40.0,Cloudy,Arterial,Morning Peak,617.1,Medium
+2025-01-18 10:00:00,598,24.0,Rain,Collector,Morning Peak,583.5,High
+2025-01-18 10:15:00,720,41.9,Clear,Collector,Morning Peak,680.8,High
+2025-01-18 10:30:00,793,40.0,Rain,Highway,Morning Peak,766.3,Medium
+2025-01-18 10:45:00,718,39.2,Rain,Highway,Morning Peak,703.4,Medium
+2025-01-18 11:00:00,489,53.4,Cloudy,Arterial,Midday,483.7,Medium
+2025-01-18 11:15:00,413,46.7,Clear,Collector,Midday,429.1,Medium
+2025-01-18 11:30:00,646,46.9,Rain,Highway,Midday,562.0,Medium
+2025-01-18 11:45:00,368,49.1,Cloudy,Collector,Midday,389.2,Medium
+2025-01-18 12:00:00,451,60.0,Cloudy,Highway,Midday,460.7,Low
+2025-01-18 12:15:00,620,40.1,Rain,Arterial,Midday,632.5,Medium
+2025-01-18 12:30:00,598,45.6,Cloudy,Arterial,Midday,561.4,Medium
+2025-01-18 12:45:00,692,57.4,Clear,Highway,Midday,640.2,Medium
+2025-01-18 13:00:00,375,42.5,Clear,Residential,Midday,344.4,High
+2025-01-18 13:15:00,555,79.7,Clear,Highway,Midday,623.6,Low
+2025-01-18 13:30:00,579,30.6,Cloudy,Residential,Midday,504.4,High
+2025-01-18 13:45:00,549,51.8,Cloudy,Highway,Midday,512.8,Low
+2025-01-18 14:00:00,347,35.5,Cloudy,Residential,Midday,349.7,High
+2025-01-18 14:15:00,635,53.3,Clear,Arterial,Midday,617.5,Medium
+2025-01-18 14:30:00,585,58.3,Rain,Highway,Midday,588.1,Medium
+2025-01-18 14:45:00,793,39.5,Rain,Highway,Midday,698.0,Medium
+2025-01-18 15:00:00,429,76.5,Clear,Highway,Midday,491.4,Low
+2025-01-18 15:15:00,480,56.7,Cloudy,Arterial,Midday,493.4,Medium
+2025-01-18 15:30:00,658,37.6,Cloudy,Collector,Midday,596.5,High
+2025-01-18 15:45:00,423,54.1,Cloudy,Arterial,Midday,448.3,Low
+2025-01-18 16:00:00,610,46.5,Clear,Arterial,Evening Peak,650.1,Medium
+2025-01-18 16:15:00,506,42.3,Rain,Arterial,Evening Peak,535.6,Medium
+2025-01-18 16:30:00,764,24.2,Fog,Arterial,Evening Peak,679.7,High
+2025-01-18 16:45:00,551,34.7,Cloudy,Collector,Evening Peak,550.7,High
+2025-01-18 17:00:00,629,31.9,Rain,Arterial,Evening Peak,627.5,Medium
+2025-01-18 17:15:00,498,36.2,Fog,Collector,Evening Peak,473.0,Medium
+2025-01-18 17:30:00,819,23.1,Clear,Residential,Evening Peak,583.2,High
+2025-01-18 17:45:00,773,40.1,Cloudy,Arterial,Evening Peak,760.2,High
+2025-01-18 18:00:00,806,52.1,Clear,Highway,Evening Peak,824.4,Medium
+2025-01-18 18:15:00,677,39.2,Fog,Highway,Evening Peak,631.1,Medium
+2025-01-18 18:30:00,817,37.5,Clear,Arterial,Evening Peak,769.7,High
+2025-01-18 18:45:00,598,50.6,Clear,Arterial,Evening Peak,613.1,Medium
+2025-01-18 19:00:00,513,26.2,Rain,Residential,Evening Peak,501.3,Medium
+2025-01-18 19:15:00,437,54.1,Clear,Arterial,Evening Peak,511.4,Medium
+2025-01-18 19:30:00,566,31.9,Rain,Arterial,Evening Peak,529.3,Medium
+2025-01-18 19:45:00,473,46.2,Clear,Collector,Evening Peak,489.8,Medium
+2025-01-18 20:00:00,738,34.9,Fog,Highway,Evening Peak,693.2,Medium
+2025-01-18 20:15:00,726,20.2,Rain,Collector,Evening Peak,658.2,High
+2025-01-18 20:30:00,767,64.4,Clear,Highway,Evening Peak,755.0,Medium
+2025-01-18 20:45:00,681,22.9,Rain,Arterial,Evening Peak,650.9,High
+2025-01-18 21:00:00,337,51.8,Clear,Residential,Night,356.4,High
+2025-01-18 21:15:00,427,43.9,Cloudy,Collector,Night,410.7,Medium
+2025-01-18 21:30:00,641,39.9,Cloudy,Collector,Night,586.6,High
+2025-01-18 21:45:00,380,61.0,Rain,Arterial,Night,415.3,Low
+2025-01-18 22:00:00,464,44.9,Clear,Collector,Night,471.8,Medium
+2025-01-18 22:15:00,240,62.4,Clear,Arterial,Night,289.6,Medium
+2025-01-18 22:30:00,595,48.1,Cloudy,Arterial,Night,526.8,Medium
+2025-01-18 22:45:00,535,58.5,Cloudy,Highway,Night,526.9,Low
+2025-01-18 23:00:00,711,59.8,Cloudy,Highway,Night,675.6,Medium
+2025-01-18 23:15:00,406,56.4,Clear,Arterial,Night,399.7,Low
+2025-01-18 23:30:00,660,63.8,Clear,Highway,Night,609.1,Medium
+2025-01-18 23:45:00,497,29.6,Rain,Collector,Night,451.2,Medium
+2025-01-19 00:00:00,368,44.6,Clear,Collector,Night,358.1,Medium
+2025-01-19 00:15:00,546,37.1,Clear,Residential,Night,465.2,High
+2025-01-19 00:30:00,503,42.2,Fog,Highway,Night,499.9,Medium
+2025-01-19 00:45:00,509,47.4,Clear,Residential,Night,476.7,High
+2025-01-19 01:00:00,545,54.6,Cloudy,Highway,Night,561.9,Low
+2025-01-19 01:15:00,460,51.6,Clear,Arterial,Night,462.7,Medium
+2025-01-19 01:30:00,367,43.8,Rain,Collector,Night,380.9,Medium
+2025-01-19 01:45:00,596,57.2,Cloudy,Highway,Night,574.2,Medium
+2025-01-19 02:00:00,466,49.0,Rain,Highway,Night,397.8,Low
+2025-01-19 02:15:00,618,72.4,Clear,Highway,Night,599.6,Medium
+2025-01-19 02:30:00,425,50.3,Cloudy,Arterial,Night,429.1,Low
+2025-01-19 02:45:00,358,41.1,Rain,Collector,Night,370.2,Medium
+2025-01-19 03:00:00,584,62.6,Clear,Highway,Night,537.8,Medium
+2025-01-19 03:15:00,605,66.3,Clear,Highway,Night,603.2,Medium
+2025-01-19 03:30:00,349,63.8,Clear,Arterial,Night,372.9,Low
+2025-01-19 03:45:00,575,42.9,Fog,Highway,Night,539.9,Medium
+2025-01-19 04:00:00,304,51.7,Cloudy,Collector,Night,340.1,Low
+2025-01-19 04:15:00,690,28.1,Cloudy,Residential,Night,583.2,High
+2025-01-19 04:30:00,542,47.2,Cloudy,Collector,Night,542.8,High
+2025-01-19 04:45:00,451,33.4,Cloudy,Residential,Night,429.6,High
+2025-01-19 05:00:00,555,63.0,Clear,Arterial,Night,579.5,Medium
+2025-01-19 05:15:00,192,57.2,Clear,Collector,Night,255.8,Low
+2025-01-19 05:30:00,296,72.6,Cloudy,Highway,Night,443.8,Low
+2025-01-19 05:45:00,544,59.5,Clear,Highway,Night,514.1,Low
+2025-01-19 06:00:00,481,32.5,Rain,Arterial,Morning Peak,482.5,Medium
+2025-01-19 06:15:00,783,34.0,Rain,Highway,Morning Peak,755.4,Medium
+2025-01-19 06:30:00,664,23.5,Clear,Residential,Morning Peak,583.2,High
+2025-01-19 06:45:00,746,27.8,Cloudy,Collector,Morning Peak,704.2,High
+2025-01-19 07:00:00,509,29.9,Clear,Residential,Morning Peak,528.0,High
+2025-01-19 07:15:00,856,33.8,Fog,Highway,Morning Peak,740.3,Medium
+2025-01-19 07:30:00,642,28.3,Rain,Arterial,Morning Peak,650.5,Medium
+2025-01-19 07:45:00,680,19.2,Rain,Collector,Morning Peak,618.9,High
+2025-01-19 08:00:00,750,49.8,Clear,Highway,Morning Peak,769.5,Medium
+2025-01-19 08:15:00,799,42.7,Clear,Arterial,Morning Peak,714.8,High
+2025-01-19 08:30:00,628,45.9,Clear,Arterial,Morning Peak,642.8,Medium
+2025-01-19 08:45:00,844,20.3,Clear,Residential,Morning Peak,583.2,High
+2025-01-19 09:00:00,549,34.0,Clear,Collector,Morning Peak,565.0,High
+2025-01-19 09:15:00,895,40.0,Clear,Highway,Morning Peak,840.7,Medium
+2025-01-19 09:30:00,633,21.2,Fog,Arterial,Morning Peak,599.9,High
+2025-01-19 09:45:00,602,52.5,Clear,Arterial,Morning Peak,604.1,Medium
+2025-01-19 10:00:00,883,48.9,Clear,Highway,Morning Peak,840.2,Medium
+2025-01-19 10:15:00,606,29.4,Rain,Arterial,Morning Peak,582.2,Medium
+2025-01-19 10:30:00,504,56.2,Cloudy,Highway,Morning Peak,572.4,Low
+2025-01-19 10:45:00,458,47.8,Rain,Highway,Morning Peak,531.6,Low
+2025-01-19 11:00:00,566,45.0,Cloudy,Arterial,Midday,535.1,Medium
+2025-01-19 11:15:00,731,47.8,Rain,Highway,Midday,635.2,Medium
+2025-01-19 11:30:00,637,45.0,Cloudy,Arterial,Midday,589.4,Medium
+2025-01-19 11:45:00,588,70.9,Cloudy,Highway,Midday,663.1,Medium
+2025-01-19 12:00:00,271,61.0,Cloudy,Collector,Midday,372.9,Low
+2025-01-19 12:15:00,542,72.0,Clear,Highway,Midday,495.4,Low
+2025-01-19 12:30:00,421,46.8,Clear,Residential,Midday,423.5,High
+2025-01-19 12:45:00,474,66.1,Clear,Highway,Midday,524.3,Low
+2025-01-19 13:00:00,610,53.6,Clear,Arterial,Midday,578.6,Medium
+2025-01-19 13:15:00,678,34.0,Rain,Arterial,Midday,585.8,Medium
+2025-01-19 13:30:00,645,69.3,Clear,Highway,Midday,635.3,Medium
+2025-01-19 13:45:00,419,60.6,Clear,Arterial,Midday,461.3,Low
+2025-01-19 14:00:00,271,59.0,Clear,Collector,Midday,301.8,Low
+2025-01-19 14:15:00,598,24.7,Rain,Residential,Midday,544.4,High
+2025-01-19 14:30:00,599,71.7,Clear,Highway,Midday,609.3,Medium
+2025-01-19 14:45:00,557,54.6,Cloudy,Highway,Midday,521.2,Low
+2025-01-19 15:00:00,475,46.4,Rain,Collector,Midday,490.3,Medium
+2025-01-19 15:15:00,353,60.4,Clear,Arterial,Midday,359.1,Low
+2025-01-19 15:30:00,607,43.7,Rain,Highway,Midday,547.5,Medium
+2025-01-19 15:45:00,254,54.7,Clear,Collector,Midday,293.8,Low
+2025-01-19 16:00:00,765,30.9,Clear,Arterial,Evening Peak,765.0,High
+2025-01-19 16:15:00,628,45.1,Cloudy,Arterial,Evening Peak,618.6,Medium
+2025-01-19 16:30:00,773,21.6,Rain,Arterial,Evening Peak,649.4,High
+2025-01-19 16:45:00,617,46.1,Clear,Arterial,Evening Peak,614.5,Medium
+2025-01-19 17:00:00,794,52.6,Cloudy,Highway,Evening Peak,790.5,Medium
+2025-01-19 17:15:00,501,39.8,Clear,Collector,Evening Peak,544.2,Medium
+2025-01-19 17:30:00,897,41.3,Cloudy,Highway,Evening Peak,891.9,Medium
+2025-01-19 17:45:00,539,32.0,Cloudy,Collector,Evening Peak,573.2,High
+2025-01-19 18:00:00,584,34.7,Cloudy,Collector,Evening Peak,584.4,High
+2025-01-19 18:15:00,640,47.2,Cloudy,Collector,Evening Peak,627.2,High
+2025-01-19 18:30:00,824,52.6,Clear,Highway,Evening Peak,841.9,Medium
+2025-01-19 18:45:00,614,53.1,Cloudy,Highway,Evening Peak,631.3,Medium
+2025-01-19 19:00:00,613,39.4,Cloudy,Arterial,Evening Peak,596.1,Medium
+2025-01-19 19:15:00,731,37.3,Cloudy,Arterial,Evening Peak,689.8,High
+2025-01-19 19:30:00,596,31.8,Clear,Residential,Evening Peak,553.4,High
+2025-01-19 19:45:00,614,43.3,Clear,Arterial,Evening Peak,609.4,Medium
+2025-01-19 20:00:00,659,31.2,Clear,Residential,Evening Peak,583.2,High
+2025-01-19 20:15:00,796,45.1,Clear,Highway,Evening Peak,783.6,Medium
+2025-01-19 20:30:00,521,44.5,Clear,Arterial,Evening Peak,541.1,Medium
+2025-01-19 20:45:00,806,51.3,Clear,Highway,Evening Peak,755.9,Medium
+2025-01-19 21:00:00,534,37.9,Cloudy,Collector,Night,453.8,High
+2025-01-19 21:15:00,469,72.1,Clear,Highway,Night,515.0,Low
+2025-01-19 21:30:00,547,53.1,Rain,Highway,Night,534.6,Low
+2025-01-19 21:45:00,261,46.0,Cloudy,Collector,Night,282.3,Low
+2025-01-19 22:00:00,528,42.5,Rain,Arterial,Night,485.6,Medium
+2025-01-19 22:15:00,579,55.4,Clear,Highway,Night,571.7,Low
+2025-01-19 22:30:00,492,68.0,Cloudy,Highway,Night,553.1,Low
+2025-01-19 22:45:00,431,53.8,Cloudy,Arterial,Night,425.1,Low
+2025-01-19 23:00:00,452,66.4,Rain,Highway,Night,487.5,Low
+2025-01-19 23:15:00,471,70.7,Cloudy,Highway,Night,531.8,Low
+2025-01-19 23:30:00,252,57.2,Cloudy,Arterial,Night,292.3,Low
+2025-01-19 23:45:00,467,55.4,Cloudy,Highway,Night,474.7,Low
+2025-01-20 00:00:00,576,45.2,Cloudy,Arterial,Night,538.8,Medium
+2025-01-20 00:15:00,336,55.9,Clear,Arterial,Night,342.4,Low
+2025-01-20 00:30:00,644,67.3,Cloudy,Highway,Night,641.0,Medium
+2025-01-20 00:45:00,494,64.4,Cloudy,Highway,Night,514.9,Low
+2025-01-20 01:00:00,677,52.5,Rain,Highway,Night,646.4,Medium
+2025-01-20 01:15:00,472,63.9,Cloudy,Highway,Night,467.5,Low
+2025-01-20 01:30:00,595,62.3,Clear,Highway,Night,588.9,Medium
+2025-01-20 01:45:00,426,26.1,Fog,Residential,Night,417.6,High
+2025-01-20 02:00:00,688,45.9,Clear,Collector,Night,678.3,High
+2025-01-20 02:15:00,492,57.1,Clear,Arterial,Night,528.7,Low
+2025-01-20 02:30:00,352,56.0,Clear,Arterial,Night,358.3,Low
+2025-01-20 02:45:00,499,63.3,Clear,Arterial,Night,526.6,Medium
+2025-01-20 03:00:00,666,39.8,Clear,Collector,Night,587.5,High
+2025-01-20 03:15:00,403,68.9,Clear,Highway,Night,459.0,Low
+2025-01-20 03:30:00,493,41.3,Rain,Highway,Night,448.6,Medium
+2025-01-20 03:45:00,563,64.7,Cloudy,Highway,Night,527.4,Low
+2025-01-20 04:00:00,542,65.9,Clear,Highway,Night,546.3,Low
+2025-01-20 04:15:00,552,62.5,Cloudy,Highway,Night,572.9,Low
+2025-01-20 04:30:00,270,47.7,Clear,Residential,Night,312.9,Medium
+2025-01-20 04:45:00,581,16.9,Fog,Residential,Night,496.7,High
+2025-01-20 05:00:00,426,68.4,Clear,Highway,Night,474.3,Low
+2025-01-20 05:15:00,397,58.8,Cloudy,Arterial,Night,437.0,Low
+2025-01-20 05:30:00,540,56.7,Clear,Arterial,Night,547.3,Medium
+2025-01-20 05:45:00,417,54.5,Cloudy,Arterial,Night,427.7,Low
+2025-01-20 06:00:00,527,53.8,Clear,Arterial,Morning Peak,575.6,Medium
+2025-01-20 06:15:00,655,43.3,Rain,Highway,Morning Peak,694.3,Medium
+2025-01-20 06:30:00,614,35.9,Clear,Collector,Morning Peak,609.1,High
+2025-01-20 06:45:00,553,22.0,Rain,Residential,Morning Peak,531.4,High
+2025-01-20 07:00:00,664,33.5,Cloudy,Arterial,Morning Peak,642.4,Medium
+2025-01-20 07:15:00,479,40.2,Rain,Arterial,Morning Peak,503.8,Medium
+2025-01-20 07:30:00,733,20.7,Rain,Arterial,Morning Peak,657.7,High
+2025-01-20 07:45:00,653,21.7,Fog,Arterial,Morning Peak,612.7,High
+2025-01-20 08:00:00,832,38.2,Clear,Highway,Morning Peak,768.2,Medium
+2025-01-20 08:15:00,806,36.5,Clear,Arterial,Morning Peak,753.2,High
+2025-01-20 08:30:00,760,59.4,Clear,Highway,Morning Peak,747.6,Medium
+2025-01-20 08:45:00,557,40.2,Clear,Collector,Morning Peak,572.5,High
+2025-01-20 09:00:00,577,47.2,Cloudy,Arterial,Morning Peak,613.5,Medium
+2025-01-20 09:15:00,618,40.0,Fog,Arterial,Morning Peak,612.0,Medium
+2025-01-20 09:30:00,630,29.8,Fog,Arterial,Morning Peak,557.8,Medium
+2025-01-20 09:45:00,544,26.5,Cloudy,Residential,Morning Peak,546.5,Medium
+2025-01-20 10:00:00,577,52.8,Cloudy,Highway,Morning Peak,613.5,Medium
+2025-01-20 10:15:00,745,40.0,Rain,Highway,Morning Peak,692.3,Medium
+2025-01-20 10:30:00,851,32.4,Rain,Highway,Morning Peak,802.1,Medium
+2025-01-20 10:45:00,656,40.9,Clear,Arterial,Morning Peak,614.9,Medium
+2025-01-20 11:00:00,558,39.7,Cloudy,Residential,Midday,539.7,High
+2025-01-20 11:15:00,815,47.2,Rain,Highway,Midday,728.7,Medium
+2025-01-20 11:30:00,507,31.6,Clear,Residential,Midday,404.2,High
+2025-01-20 11:45:00,749,52.7,Clear,Highway,Midday,693.9,Medium
+2025-01-20 12:00:00,508,35.5,Fog,Arterial,Midday,457.5,Medium
+2025-01-20 12:15:00,787,41.2,Fog,Highway,Midday,682.9,Medium
+2025-01-20 12:30:00,633,43.3,Rain,Arterial,Midday,562.6,Medium
+2025-01-20 12:45:00,529,55.5,Rain,Arterial,Midday,520.6,Medium
+2025-01-20 13:00:00,501,52.8,Clear,Arterial,Midday,484.7,Medium
+2025-01-20 13:15:00,566,62.3,Clear,Highway,Midday,521.5,Low
+2025-01-20 13:30:00,415,51.7,Cloudy,Collector,Midday,457.6,Medium
+2025-01-20 13:45:00,381,38.7,Cloudy,Residential,Midday,368.7,High
+2025-01-20 14:00:00,491,51.8,Cloudy,Arterial,Midday,469.0,Medium
+2025-01-20 14:15:00,337,56.9,Cloudy,Arterial,Midday,349.6,Low
+2025-01-20 14:30:00,398,39.3,Clear,Collector,Midday,407.5,Low
+2025-01-20 14:45:00,319,72.3,Cloudy,Highway,Midday,362.3,Low
+2025-01-20 15:00:00,618,42.3,Clear,Collector,Midday,569.9,High
+2025-01-20 15:15:00,565,70.8,Clear,Highway,Midday,568.3,Low
+2025-01-20 15:30:00,472,49.4,Clear,Collector,Midday,454.3,Medium
+2025-01-20 15:45:00,758,50.1,Clear,Highway,Midday,665.0,Medium
+2025-01-20 16:00:00,845,34.5,Rain,Highway,Evening Peak,768.2,Medium
+2025-01-20 16:15:00,806,27.0,Clear,Arterial,Evening Peak,737.9,High
+2025-01-20 16:30:00,497,44.2,Clear,Arterial,Evening Peak,536.7,Medium
+2025-01-20 16:45:00,916,17.0,Rain,Collector,Evening Peak,784.6,High
+2025-01-20 17:00:00,765,19.9,Cloudy,Residential,Evening Peak,583.2,High
+2025-01-20 17:15:00,834,52.9,Clear,Highway,Evening Peak,832.6,Medium
+2025-01-20 17:30:00,974,32.6,Clear,Highway,Evening Peak,840.0,High
+2025-01-20 17:45:00,506,48.7,Clear,Arterial,Evening Peak,546.9,Medium
+2025-01-20 18:00:00,607,40.3,Cloudy,Arterial,Evening Peak,586.2,Medium
+2025-01-20 18:15:00,806,42.2,Clear,Arterial,Evening Peak,742.8,High
+2025-01-20 18:30:00,425,49.7,Clear,Collector,Evening Peak,492.2,Medium
+2025-01-20 18:45:00,704,37.9,Clear,Collector,Evening Peak,666.8,High
+2025-01-20 19:00:00,871,51.4,Cloudy,Highway,Evening Peak,808.0,Medium
+2025-01-20 19:15:00,866,33.1,Clear,Arterial,Evening Peak,828.5,High
+2025-01-20 19:30:00,458,46.6,Rain,Arterial,Evening Peak,527.5,Medium
+2025-01-20 19:45:00,825,31.4,Clear,Arterial,Evening Peak,714.9,High
+2025-01-20 20:00:00,746,43.5,Cloudy,Highway,Evening Peak,688.5,Medium
+2025-01-20 20:15:00,589,50.2,Clear,Arterial,Evening Peak,629.1,Medium
+2025-01-20 20:30:00,499,42.7,Clear,Arterial,Evening Peak,522.8,Medium
+2025-01-20 20:45:00,685,57.3,Clear,Highway,Evening Peak,739.9,Medium
+2025-01-20 21:00:00,466,38.1,Rain,Collector,Night,454.5,Medium
+2025-01-20 21:15:00,292,57.2,Rain,Arterial,Night,349.3,Low
+2025-01-20 21:30:00,505,54.7,Clear,Arterial,Night,478.8,Medium
+2025-01-20 21:45:00,344,61.9,Clear,Arterial,Night,403.9,Low
+2025-01-20 22:00:00,281,39.8,Rain,Residential,Night,268.2,Medium
+2025-01-20 22:15:00,529,59.6,Cloudy,Highway,Night,563.1,Low
+2025-01-20 22:30:00,629,58.3,Clear,Highway,Night,617.4,Medium
+2025-01-20 22:45:00,558,67.1,Clear,Highway,Night,549.6,Low
+2025-01-20 23:00:00,424,55.2,Cloudy,Arterial,Night,460.4,Low
+2025-01-20 23:15:00,670,55.0,Cloudy,Highway,Night,686.4,Medium
+2025-01-20 23:30:00,544,42.9,Cloudy,Collector,Night,504.9,High
+2025-01-20 23:45:00,554,55.9,Fog,Highway,Night,557.1,High
+2025-01-21 00:00:00,470,63.2,Cloudy,Highway,Night,482.6,Low
+2025-01-21 00:15:00,429,55.8,Clear,Arterial,Night,448.3,Low
+2025-01-21 00:30:00,474,40.7,Clear,Collector,Night,414.9,Medium
+2025-01-21 00:45:00,252,58.3,Clear,Collector,Night,313.1,Low
+2025-01-21 01:00:00,318,59.0,Clear,Collector,Night,367.1,Medium
+2025-01-21 01:15:00,337,66.1,Clear,Arterial,Night,438.2,Low
+2025-01-21 01:30:00,396,53.0,Clear,Collector,Night,371.8,Medium
+2025-01-21 01:45:00,332,56.9,Cloudy,Collector,Night,366.0,Medium
+2025-01-21 02:00:00,671,63.7,Clear,Highway,Night,681.7,Medium
+2025-01-21 02:15:00,235,71.8,Clear,Arterial,Night,321.1,Low
+2025-01-21 02:30:00,238,61.0,Cloudy,Collector,Night,303.5,Low
+2025-01-21 02:45:00,552,69.8,Cloudy,Highway,Night,550.2,Medium
+2025-01-21 03:00:00,400,46.5,Rain,Arterial,Night,382.6,Low
+2025-01-21 03:15:00,253,46.8,Rain,Arterial,Night,247.1,Low
+2025-01-21 03:30:00,350,61.7,Cloudy,Arterial,Night,381.3,Low
+2025-01-21 03:45:00,544,69.2,Clear,Highway,Night,539.0,Low
+2025-01-21 04:00:00,375,68.2,Clear,Arterial,Night,431.7,Low
+2025-01-21 04:15:00,437,54.2,Cloudy,Collector,Night,430.4,Medium
+2025-01-21 04:30:00,514,76.3,Clear,Highway,Night,542.0,Low
+2025-01-21 04:45:00,590,54.5,Clear,Arterial,Night,558.3,Medium
+2025-01-21 05:00:00,646,62.2,Clear,Highway,Night,627.1,Medium
+2025-01-21 05:15:00,497,60.4,Clear,Highway,Night,495.8,Low
+2025-01-21 05:30:00,431,44.6,Clear,Residential,Night,399.9,High
+2025-01-21 05:45:00,434,55.2,Clear,Arterial,Night,451.0,Medium
+2025-01-21 06:00:00,780,27.6,Rain,Arterial,Morning Peak,744.2,High
+2025-01-21 06:15:00,741,40.4,Rain,Highway,Morning Peak,716.9,Medium
+2025-01-21 06:30:00,728,28.0,Clear,Residential,Morning Peak,583.2,High
+2025-01-21 06:45:00,815,36.6,Rain,Highway,Morning Peak,760.9,Medium
+2025-01-21 07:00:00,812,34.8,Clear,Collector,Morning Peak,708.7,High
+2025-01-21 07:15:00,958,17.5,Rain,Highway,Morning Peak,833.9,High
+2025-01-21 07:30:00,833,32.2,Fog,Highway,Morning Peak,759.5,Medium
+2025-01-21 07:45:00,610,44.6,Clear,Collector,Morning Peak,597.6,High
+2025-01-21 08:00:00,868,44.2,Rain,Highway,Morning Peak,802.4,Medium
+2025-01-21 08:15:00,619,24.9,Fog,Collector,Morning Peak,577.8,High
+2025-01-21 08:30:00,1003,37.6,Rain,Highway,Morning Peak,936.4,High
+2025-01-21 08:45:00,649,20.8,Fog,Collector,Morning Peak,629.0,High
+2025-01-21 09:00:00,593,36.3,Cloudy,Collector,Morning Peak,567.9,High
+2025-01-21 09:15:00,587,42.2,Clear,Collector,Morning Peak,584.8,High
+2025-01-21 09:30:00,671,43.0,Rain,Highway,Morning Peak,652.6,Medium
+2025-01-21 09:45:00,704,27.8,Cloudy,Collector,Morning Peak,679.1,High
+2025-01-21 10:00:00,546,27.7,Cloudy,Residential,Morning Peak,539.8,High
+2025-01-21 10:15:00,936,38.4,Clear,Highway,Morning Peak,864.1,Medium
+2025-01-21 10:30:00,661,55.1,Cloudy,Highway,Morning Peak,693.7,Medium
+2025-01-21 10:45:00,655,36.8,Clear,Collector,Morning Peak,625.2,High
+2025-01-21 11:00:00,722,53.1,Cloudy,Highway,Midday,702.1,Medium
+2025-01-21 11:15:00,172,66.0,Clear,Arterial,Midday,266.1,Low
+2025-01-21 11:30:00,652,41.4,Cloudy,Collector,Midday,570.8,High
+2025-01-21 11:45:00,541,57.4,Rain,Highway,Midday,531.3,Low
+2025-01-21 12:00:00,436,52.2,Clear,Arterial,Midday,474.0,Medium
+2025-01-21 12:15:00,486,46.3,Cloudy,Arterial,Midday,461.5,Medium
+2025-01-21 12:30:00,674,64.7,Clear,Highway,Midday,677.9,Medium
+2025-01-21 12:45:00,451,18.3,Fog,Residential,Midday,373.4,High
+2025-01-21 13:00:00,705,58.4,Cloudy,Highway,Midday,648.3,Medium
+2025-01-21 13:15:00,480,64.1,Clear,Arterial,Midday,518.4,Medium
+2025-01-21 13:30:00,623,51.1,Clear,Collector,Midday,567.2,High
+2025-01-21 13:45:00,650,64.6,Clear,Highway,Midday,655.9,Medium
+2025-01-21 14:00:00,646,45.6,Clear,Collector,Midday,603.5,High
+2025-01-21 14:15:00,694,53.3,Fog,Highway,Midday,627.0,Medium
+2025-01-21 14:30:00,212,52.5,Cloudy,Arterial,Midday,268.6,Low
+2025-01-21 14:45:00,890,48.6,Clear,Highway,Midday,778.2,Medium
+2025-01-21 15:00:00,354,46.5,Rain,Collector,Midday,377.5,Medium
+2025-01-21 15:15:00,592,42.6,Clear,Collector,Midday,592.3,High
+2025-01-21 15:30:00,423,45.6,Rain,Collector,Midday,412.2,Medium
+2025-01-21 15:45:00,542,38.2,Clear,Residential,Midday,512.0,High
+2025-01-21 16:00:00,561,38.3,Cloudy,Collector,Evening Peak,569.8,High
+2025-01-21 16:15:00,712,21.0,Rain,Collector,Evening Peak,652.9,High
+2025-01-21 16:30:00,611,42.9,Clear,Arterial,Evening Peak,613.4,Medium
+2025-01-21 16:45:00,822,16.0,Cloudy,Residential,Evening Peak,583.2,High
+2025-01-21 17:00:00,690,26.6,Fog,Arterial,Evening Peak,654.4,Medium
+2025-01-21 17:15:00,748,21.0,Clear,Residential,Evening Peak,583.2,High
+2025-01-21 17:30:00,561,64.4,Clear,Highway,Evening Peak,599.7,Low
+2025-01-21 17:45:00,630,45.0,Cloudy,Arterial,Evening Peak,660.7,Medium
+2025-01-21 18:00:00,687,40.9,Clear,Collector,Evening Peak,675.0,High
+2025-01-21 18:15:00,836,42.5,Clear,Highway,Evening Peak,786.6,Medium
+2025-01-21 18:30:00,921,36.1,Clear,Highway,Evening Peak,877.7,Medium
+2025-01-21 18:45:00,598,19.1,Rain,Residential,Evening Peak,515.6,High
+2025-01-21 19:00:00,646,58.6,Clear,Arterial,Evening Peak,706.6,Medium
+2025-01-21 19:15:00,946,49.9,Clear,Highway,Evening Peak,871.6,Medium
+2025-01-21 19:30:00,378,40.5,Rain,Arterial,Evening Peak,435.9,Medium
+2025-01-21 19:45:00,708,40.6,Cloudy,Arterial,Evening Peak,674.3,High
+2025-01-21 20:00:00,602,37.6,Rain,Arterial,Evening Peak,577.6,Medium
+2025-01-21 20:15:00,535,26.9,Clear,Residential,Evening Peak,557.6,High
+2025-01-21 20:30:00,679,17.6,Fog,Residential,Evening Peak,583.2,High
+2025-01-21 20:45:00,781,34.6,Cloudy,Arterial,Evening Peak,728.1,High
+2025-01-21 21:00:00,540,46.0,Clear,Collector,Night,521.3,High
+2025-01-21 21:15:00,404,47.3,Rain,Arterial,Night,411.1,Low
+2025-01-21 21:30:00,521,50.0,Cloudy,Collector,Night,547.9,High
+2025-01-21 21:45:00,690,55.5,Clear,Highway,Night,598.5,Medium
+2025-01-21 22:00:00,580,55.3,Clear,Highway,Night,572.1,Low
+2025-01-21 22:15:00,340,45.4,Cloudy,Residential,Night,338.5,High
+2025-01-21 22:30:00,347,44.3,Clear,Collector,Night,302.7,Medium
+2025-01-21 22:45:00,686,57.9,Clear,Highway,Night,642.2,Medium
+2025-01-21 23:00:00,415,57.6,Clear,Collector,Night,483.3,Medium
+2025-01-21 23:15:00,300,66.4,Clear,Arterial,Night,351.1,Low
+2025-01-21 23:30:00,226,71.8,Clear,Arterial,Night,338.9,Low
+2025-01-21 23:45:00,686,59.5,Cloudy,Highway,Night,682.8,Medium
+2025-01-22 00:00:00,527,78.1,Clear,Highway,Night,567.0,Low
+2025-01-22 00:15:00,458,54.0,Clear,Arterial,Night,468.1,Medium
+2025-01-22 00:30:00,563,51.5,Cloudy,Arterial,Night,500.9,Medium
+2025-01-22 00:45:00,269,62.6,Clear,Arterial,Night,317.8,Low
+2025-01-22 01:00:00,585,65.4,Cloudy,Highway,Night,608.9,Medium
+2025-01-22 01:15:00,400,44.0,Clear,Residential,Night,401.5,High
+2025-01-22 01:30:00,464,65.3,Clear,Arterial,Night,501.3,Medium
+2025-01-22 01:45:00,563,34.9,Clear,Residential,Night,512.1,High
+2025-01-22 02:00:00,437,76.8,Clear,Highway,Night,547.1,Low
+2025-01-22 02:15:00,486,58.7,Clear,Arterial,Night,486.1,Medium
+2025-01-22 02:30:00,539,34.4,Rain,Collector,Night,527.7,High
+2025-01-22 02:45:00,399,62.1,Clear,Arterial,Night,438.6,Low
+2025-01-22 03:00:00,574,62.4,Cloudy,Highway,Night,613.2,Low
+2025-01-22 03:15:00,638,60.2,Cloudy,Highway,Night,588.6,Medium
+2025-01-22 03:30:00,630,60.7,Clear,Highway,Night,617.2,Medium
+2025-01-22 03:45:00,487,49.2,Cloudy,Arterial,Night,468.8,Medium
+2025-01-22 04:00:00,485,54.1,Clear,Arterial,Night,489.8,Medium
+2025-01-22 04:15:00,477,59.7,Clear,Highway,Night,520.8,Low
+2025-01-22 04:30:00,534,58.0,Clear,Arterial,Night,541.6,Medium
+2025-01-22 04:45:00,724,39.7,Rain,Highway,Night,673.4,Medium
+2025-01-22 05:00:00,441,39.5,Fog,Arterial,Night,406.9,Medium
+2025-01-22 05:15:00,248,61.9,Clear,Collector,Night,297.5,Low
+2025-01-22 05:30:00,577,65.2,Cloudy,Highway,Night,580.8,Low
+2025-01-22 05:45:00,612,41.6,Rain,Highway,Night,559.6,Medium
+2025-01-22 06:00:00,678,54.3,Clear,Highway,Morning Peak,688.0,Medium
+2025-01-22 06:15:00,769,41.3,Rain,Highway,Morning Peak,714.4,Medium
+2025-01-22 06:30:00,478,48.3,Cloudy,Arterial,Morning Peak,553.2,Medium
+2025-01-22 06:45:00,880,41.1,Rain,Highway,Morning Peak,814.9,Medium
+2025-01-22 07:00:00,829,27.3,Fog,Highway,Morning Peak,790.4,Medium
+2025-01-22 07:15:00,451,27.0,Clear,Residential,Morning Peak,461.1,High
+2025-01-22 07:30:00,680,31.7,Clear,Residential,Morning Peak,583.2,High
+2025-01-22 07:45:00,804,43.8,Cloudy,Highway,Morning Peak,783.1,Medium
+2025-01-22 08:00:00,869,38.0,Clear,Highway,Morning Peak,789.0,Medium
+2025-01-22 08:15:00,595,45.4,Clear,Arterial,Morning Peak,618.7,Medium
+2025-01-22 08:30:00,548,30.3,Fog,Collector,Morning Peak,589.3,High
+2025-01-22 08:45:00,551,34.7,Clear,Collector,Morning Peak,560.2,High
+2025-01-22 09:00:00,748,63.5,Clear,Highway,Morning Peak,787.1,Medium
+2025-01-22 09:15:00,812,33.0,Rain,Highway,Morning Peak,771.0,Medium
+2025-01-22 09:30:00,657,44.1,Clear,Arterial,Morning Peak,663.0,Medium
+2025-01-22 09:45:00,618,24.2,Clear,Residential,Morning Peak,583.2,High
+2025-01-22 10:00:00,591,14.6,Fog,Residential,Morning Peak,558.3,High
+2025-01-22 10:15:00,770,50.2,Clear,Highway,Morning Peak,774.3,Medium
+2025-01-22 10:30:00,928,24.9,Clear,Arterial,Morning Peak,796.2,High
+2025-01-22 10:45:00,721,67.1,Clear,Highway,Morning Peak,757.5,Medium
+2025-01-22 11:00:00,356,34.7,Fog,Collector,Midday,342.7,Medium
+2025-01-22 11:15:00,799,25.2,Clear,Residential,Midday,583.2,High
+2025-01-22 11:30:00,468,58.3,Cloudy,Arterial,Midday,512.7,Medium
+2025-01-22 11:45:00,431,79.1,Clear,Highway,Midday,476.8,Low
+2025-01-22 12:00:00,517,60.1,Clear,Arterial,Midday,490.0,Medium
+2025-01-22 12:15:00,315,44.9,Rain,Arterial,Midday,354.6,Low
+2025-01-22 12:30:00,525,45.2,Cloudy,Collector,Midday,465.8,High
+2025-01-22 12:45:00,396,33.1,Fog,Arterial,Midday,328.8,High
+2025-01-22 13:00:00,369,50.1,Clear,Residential,Midday,409.8,High
+2025-01-22 13:15:00,775,44.5,Cloudy,Highway,Midday,697.3,Medium
+2025-01-22 13:30:00,655,44.7,Rain,Highway,Midday,611.6,Medium
+2025-01-22 13:45:00,702,58.7,Clear,Highway,Midday,654.3,Medium
+2025-01-22 14:00:00,640,63.6,Clear,Highway,Midday,593.2,Medium
+2025-01-22 14:15:00,539,52.2,Rain,Highway,Midday,496.4,Low
+2025-01-22 14:30:00,490,63.2,Clear,Arterial,Midday,502.1,Medium
+2025-01-22 14:45:00,729,58.2,Cloudy,Highway,Midday,654.5,Medium
+2025-01-22 15:00:00,605,49.0,Fog,Highway,Midday,577.3,Medium
+2025-01-22 15:15:00,797,48.6,Clear,Highway,Midday,707.8,Medium
+2025-01-22 15:30:00,688,67.8,Clear,Highway,Midday,676.7,Medium
+2025-01-22 15:45:00,444,38.5,Clear,Residential,Midday,427.0,High
+2025-01-22 16:00:00,669,36.8,Clear,Residential,Evening Peak,583.2,Medium
+2025-01-22 16:15:00,826,58.7,Clear,Highway,Evening Peak,828.7,Medium
+2025-01-22 16:30:00,496,42.9,Cloudy,Collector,Evening Peak,519.4,Medium
+2025-01-22 16:45:00,630,42.9,Clear,Collector,Evening Peak,636.6,High
+2025-01-22 17:00:00,665,9.9,Cloudy,Residential,Evening Peak,583.2,High
+2025-01-22 17:15:00,592,45.4,Clear,Arterial,Evening Peak,549.3,Medium
+2025-01-22 17:30:00,849,53.1,Clear,Highway,Evening Peak,838.9,Medium
+2025-01-22 17:45:00,642,48.9,Clear,Arterial,Evening Peak,657.2,Medium
+2025-01-22 18:00:00,729,24.5,Cloudy,Collector,Evening Peak,686.2,High
+2025-01-22 18:15:00,716,32.7,Clear,Collector,Evening Peak,648.0,High
+2025-01-22 18:30:00,659,30.9,Clear,Arterial,Evening Peak,623.2,Medium
+2025-01-22 18:45:00,653,45.9,Rain,Highway,Evening Peak,629.9,Medium
+2025-01-22 19:00:00,846,16.3,Cloudy,Collector,Evening Peak,765.4,High
+2025-01-22 19:15:00,624,43.7,Clear,Collector,Evening Peak,595.4,Medium
+2025-01-22 19:30:00,631,38.6,Rain,Arterial,Evening Peak,602.1,Medium
+2025-01-22 19:45:00,601,43.6,Clear,Arterial,Evening Peak,623.8,Medium
+2025-01-22 20:00:00,584,49.3,Clear,Arterial,Evening Peak,594.0,Medium
+2025-01-22 20:15:00,818,32.8,Cloudy,Arterial,Evening Peak,736.4,High
+2025-01-22 20:30:00,799,38.9,Clear,Arterial,Evening Peak,777.8,High
+2025-01-22 20:45:00,691,29.5,Clear,Collector,Evening Peak,675.7,High
+2025-01-22 21:00:00,408,44.1,Cloudy,Residential,Night,423.8,High
+2025-01-22 21:15:00,491,47.3,Clear,Arterial,Night,497.9,Medium
+2025-01-22 21:30:00,428,37.0,Rain,Arterial,Night,402.3,Medium
+2025-01-22 21:45:00,398,46.8,Rain,Arterial,Night,399.1,Low
+2025-01-22 22:00:00,629,57.7,Cloudy,Highway,Night,590.5,Medium
+2025-01-22 22:15:00,539,63.9,Cloudy,Highway,Night,552.2,Low
+2025-01-22 22:30:00,619,56.0,Cloudy,Highway,Night,582.2,Medium
+2025-01-22 22:45:00,443,50.0,Fog,Arterial,Night,435.1,Medium
+2025-01-22 23:00:00,659,61.3,Clear,Highway,Night,651.0,Medium
+2025-01-22 23:15:00,349,62.6,Clear,Arterial,Night,425.8,Low
+2025-01-22 23:30:00,502,46.1,Cloudy,Collector,Night,493.3,Medium
+2025-01-22 23:45:00,486,69.8,Cloudy,Highway,Night,561.7,Low
+2025-01-23 00:00:00,354,64.1,Clear,Arterial,Night,387.4,Low
+2025-01-23 00:15:00,359,45.3,Cloudy,Residential,Night,326.5,High
+2025-01-23 00:30:00,297,67.3,Clear,Arterial,Night,383.4,Low
+2025-01-23 00:45:00,707,37.4,Rain,Highway,Night,607.7,Medium
+2025-01-23 01:00:00,309,54.2,Clear,Arterial,Night,342.9,Low
+2025-01-23 01:15:00,340,61.5,Clear,Arterial,Night,345.7,Low
+2025-01-23 01:30:00,564,51.5,Clear,Arterial,Night,521.3,Medium
+2025-01-23 01:45:00,524,69.1,Clear,Highway,Night,510.9,Low
+2025-01-23 02:00:00,398,59.5,Clear,Arterial,Night,419.0,Low
+2025-01-23 02:15:00,304,66.2,Clear,Arterial,Night,360.1,Low
+2025-01-23 02:30:00,686,53.2,Clear,Highway,Night,643.6,Medium
+2025-01-23 02:45:00,517,54.4,Clear,Arterial,Night,541.8,Medium
+2025-01-23 03:00:00,675,53.2,Clear,Highway,Night,649.1,Medium
+2025-01-23 03:15:00,482,57.9,Clear,Arterial,Night,452.8,Medium
+2025-01-23 03:30:00,428,41.8,Clear,Collector,Night,432.0,Medium
+2025-01-23 03:45:00,530,67.7,Clear,Highway,Night,551.5,Low
+2025-01-23 04:00:00,326,55.1,Clear,Arterial,Night,362.1,High
+2025-01-23 04:15:00,568,50.4,Clear,Arterial,Night,543.3,Medium
+2025-01-23 04:30:00,678,64.2,Clear,Highway,Night,662.1,Medium
+2025-01-23 04:45:00,340,36.0,Rain,Residential,Night,320.6,High
+2025-01-23 05:00:00,425,33.1,Fog,Arterial,Night,393.3,Medium
+2025-01-23 05:15:00,555,49.5,Rain,Highway,Night,560.3,Low
+2025-01-23 05:30:00,290,38.4,Cloudy,Residential,Night,286.1,Medium
+2025-01-23 05:45:00,440,39.2,Cloudy,Collector,Night,396.9,Medium
+2025-01-23 06:00:00,592,39.9,Clear,Collector,Morning Peak,595.1,High
+2025-01-23 06:15:00,700,44.6,Rain,Highway,Morning Peak,663.1,Medium
+2025-01-23 06:30:00,640,46.5,Rain,Highway,Morning Peak,605.9,Medium
+2025-01-23 06:45:00,460,42.8,Rain,Arterial,Morning Peak,491.1,Medium
+2025-01-23 07:00:00,767,39.0,Rain,Highway,Morning Peak,766.0,Medium
+2025-01-23 07:15:00,800,48.3,Clear,Highway,Morning Peak,774.7,High
+2025-01-23 07:30:00,539,24.2,Rain,Collector,Morning Peak,528.1,High
+2025-01-23 07:45:00,885,31.9,Rain,Highway,Morning Peak,758.0,Medium
+2025-01-23 08:00:00,802,43.0,Clear,Highway,Morning Peak,777.1,Medium
+2025-01-23 08:15:00,876,30.3,Rain,Highway,Morning Peak,801.1,Medium
+2025-01-23 08:30:00,619,45.7,Clear,Arterial,Morning Peak,613.3,Medium
+2025-01-23 08:45:00,549,30.5,Fog,Arterial,Morning Peak,548.5,Medium
+2025-01-23 09:00:00,653,40.1,Rain,Collector,Morning Peak,648.6,High
+2025-01-23 09:15:00,665,48.6,Clear,Highway,Morning Peak,645.5,Medium
+2025-01-23 09:30:00,872,43.0,Cloudy,Highway,Morning Peak,829.1,Medium
+2025-01-23 09:45:00,532,41.7,Clear,Arterial,Morning Peak,582.1,Medium
+2025-01-23 10:00:00,746,26.0,Rain,Arterial,Morning Peak,683.4,High
+2025-01-23 10:15:00,601,32.2,Rain,Arterial,Morning Peak,567.4,Low
+2025-01-23 10:30:00,762,25.5,Cloudy,Residential,Morning Peak,583.2,High
+2025-01-23 10:45:00,511,35.5,Rain,Arterial,Morning Peak,545.1,Medium
+2025-01-23 11:00:00,342,60.8,Clear,Arterial,Midday,358.9,Low
+2025-01-23 11:15:00,464,39.5,Clear,Residential,Midday,454.8,High
+2025-01-23 11:30:00,725,50.8,Clear,Highway,Midday,650.8,Medium
+2025-01-23 11:45:00,612,32.2,Clear,Residential,Midday,547.6,High
+2025-01-23 12:00:00,425,56.4,Clear,Arterial,Midday,430.8,Low
+2025-01-23 12:15:00,631,50.1,Clear,Arterial,Midday,578.8,Medium
+2025-01-23 12:30:00,387,47.7,Clear,Residential,Midday,433.8,High
+2025-01-23 12:45:00,546,52.1,Clear,Arterial,Midday,496.3,Medium
+2025-01-23 13:00:00,312,49.7,Rain,Arterial,Midday,354.4,Low
+2025-01-23 13:15:00,638,52.8,Clear,Highway,Midday,644.8,Medium
+2025-01-23 13:30:00,151,60.4,Rain,Arterial,Midday,255.0,Low
+2025-01-23 13:45:00,291,60.4,Clear,Arterial,Midday,315.8,Low
+2025-01-23 14:00:00,644,64.9,Clear,Highway,Midday,601.4,Medium
+2025-01-23 14:15:00,269,61.4,Cloudy,Collector,Midday,314.6,Low
+2025-01-23 14:30:00,469,55.5,Clear,Arterial,Midday,480.6,Medium
+2025-01-23 14:45:00,524,49.1,Clear,Arterial,Midday,512.3,Medium
+2025-01-23 15:00:00,532,62.7,Cloudy,Highway,Midday,509.8,Low
+2025-01-23 15:15:00,309,64.9,Clear,Arterial,Midday,349.9,Low
+2025-01-23 15:30:00,535,64.1,Clear,Highway,Midday,526.0,Low
+2025-01-23 15:45:00,479,62.2,Cloudy,Highway,Midday,493.7,Low
+2025-01-23 16:00:00,628,47.7,Clear,Arterial,Evening Peak,687.9,Medium
+2025-01-23 16:15:00,822,39.2,Rain,Highway,Evening Peak,752.2,Medium
+2025-01-23 16:30:00,775,49.0,Clear,Highway,Evening Peak,734.1,Medium
+2025-01-23 16:45:00,833,11.0,Fog,Arterial,Evening Peak,699.5,High
+2025-01-23 17:00:00,727,43.0,Rain,Highway,Evening Peak,723.3,Medium
+2025-01-23 17:15:00,800,5.0,Fog,Residential,Evening Peak,583.2,High
+2025-01-23 17:30:00,520,23.4,Rain,Residential,Evening Peak,485.9,High
+2025-01-23 17:45:00,648,44.8,Clear,Arterial,Evening Peak,641.3,Medium
+2025-01-23 18:00:00,776,11.2,Cloudy,Residential,Evening Peak,583.2,High
+2025-01-23 18:15:00,770,32.3,Clear,Collector,Evening Peak,727.3,High
+2025-01-23 18:30:00,762,41.8,Rain,Highway,Evening Peak,797.4,Medium
+2025-01-23 18:45:00,704,34.9,Cloudy,Collector,Evening Peak,687.1,High
+2025-01-23 19:00:00,858,47.8,Clear,Highway,Evening Peak,817.6,Medium
+2025-01-23 19:15:00,578,18.0,Rain,Collector,Evening Peak,525.9,High
+2025-01-23 19:30:00,711,47.8,Clear,Arterial,Evening Peak,672.9,High
+2025-01-23 19:45:00,1024,39.4,Cloudy,Highway,Evening Peak,950.1,High
+2025-01-23 20:00:00,864,38.0,Cloudy,Highway,Evening Peak,821.2,Medium
+2025-01-23 20:15:00,705,22.7,Clear,Residential,Evening Peak,583.2,High
+2025-01-23 20:30:00,887,44.2,Cloudy,Highway,Evening Peak,864.4,Medium
+2025-01-23 20:45:00,642,47.6,Rain,Highway,Evening Peak,651.5,Medium
+2025-01-23 21:00:00,643,58.8,Clear,Highway,Night,637.7,Medium
+2025-01-23 21:15:00,303,64.5,Cloudy,Arterial,Night,372.4,Low
+2025-01-23 21:30:00,352,45.4,Clear,Collector,Night,361.1,Medium
+2025-01-23 21:45:00,669,32.9,Cloudy,Collector,Night,564.7,High
+2025-01-23 22:00:00,391,49.4,Clear,Arterial,Night,400.3,Low
+2025-01-23 22:15:00,505,50.5,Rain,Highway,Night,515.1,Low
+2025-01-23 22:30:00,723,53.4,Rain,Highway,Night,658.5,Medium
+2025-01-23 22:45:00,311,73.3,Clear,Arterial,Night,399.7,Low
+2025-01-23 23:00:00,369,54.8,Clear,Collector,Night,371.4,Medium
+2025-01-23 23:15:00,564,39.3,Cloudy,Collector,Night,537.2,High
+2025-01-23 23:30:00,425,54.2,Cloudy,Arterial,Night,447.4,Low
+2025-01-23 23:45:00,240,68.4,Clear,Arterial,Night,295.1,Low
+2025-01-24 00:00:00,483,48.1,Clear,Arterial,Night,467.6,Medium
+2025-01-24 00:15:00,374,57.6,Clear,Arterial,Night,429.3,Low
+2025-01-24 00:30:00,597,41.3,Fog,Arterial,Night,518.0,Medium
+2025-01-24 00:45:00,350,49.2,Clear,Collector,Night,345.7,Medium
+2025-01-24 01:00:00,541,37.7,Rain,Arterial,Night,495.7,Medium
+2025-01-24 01:15:00,624,32.1,Cloudy,Residential,Night,583.2,High
+2025-01-24 01:30:00,322,52.0,Rain,Arterial,Night,339.0,Low
+2025-01-24 01:45:00,568,61.2,Clear,Highway,Night,577.3,Low
+2025-01-24 02:00:00,635,61.9,Clear,Highway,Night,625.3,Medium
+2025-01-24 02:15:00,321,53.7,Rain,Arterial,Night,343.6,Low
+2025-01-24 02:30:00,451,50.0,Fog,Arterial,Night,455.6,Medium
+2025-01-24 02:45:00,394,59.0,Clear,Arterial,Night,414.6,Low
+2025-01-24 03:00:00,392,52.5,Clear,Collector,Night,402.2,Medium
+2025-01-24 03:15:00,596,70.8,Clear,Highway,Night,566.6,Medium
+2025-01-24 03:30:00,428,55.4,Clear,Arterial,Night,444.1,Low
+2025-01-24 03:45:00,439,44.1,Clear,Collector,Night,452.2,Medium
+2025-01-24 04:00:00,351,50.6,Rain,Arterial,Night,376.4,Low
+2025-01-24 04:15:00,356,66.5,Clear,Arterial,Night,436.9,Low
+2025-01-24 04:30:00,576,62.8,Cloudy,Highway,Night,588.8,Low
+2025-01-24 04:45:00,415,58.2,Clear,Arterial,Night,438.7,Low
+2025-01-24 05:00:00,370,46.3,Clear,Collector,Night,366.1,Medium
+2025-01-24 05:15:00,457,38.7,Cloudy,Residential,Night,422.2,High
+2025-01-24 05:30:00,211,73.4,Clear,Arterial,Night,276.1,Low
+2025-01-24 05:45:00,506,57.7,Cloudy,Highway,Night,503.7,Low
+2025-01-24 06:00:00,608,37.4,Clear,Collector,Morning Peak,607.5,High
+2025-01-24 06:15:00,542,22.5,Fog,Collector,Morning Peak,563.9,High
+2025-01-24 06:30:00,827,30.1,Cloudy,Arterial,Morning Peak,772.9,High
+2025-01-24 06:45:00,642,26.5,Rain,Collector,Morning Peak,588.0,High
+2025-01-24 07:00:00,830,50.6,Clear,Highway,Morning Peak,769.1,Medium
+2025-01-24 07:15:00,754,53.7,Clear,Highway,Morning Peak,745.6,Medium
+2025-01-24 07:30:00,808,44.4,Clear,Highway,Morning Peak,793.5,Medium
+2025-01-24 07:45:00,670,43.9,Cloudy,Highway,Morning Peak,660.1,Medium
+2025-01-24 08:00:00,620,31.5,Clear,Residential,Morning Peak,583.2,High
+2025-01-24 08:15:00,532,46.3,Clear,Arterial,Morning Peak,558.2,Medium
+2025-01-24 08:30:00,778,59.8,Clear,Highway,Morning Peak,798.6,Medium
+2025-01-24 08:45:00,346,66.0,Clear,Arterial,Morning Peak,418.5,Low
+2025-01-24 09:00:00,510,59.7,Clear,Arterial,Morning Peak,610.7,Medium
+2025-01-24 09:15:00,978,37.5,Clear,Highway,Morning Peak,866.1,High
+2025-01-24 09:30:00,905,48.1,Clear,Highway,Morning Peak,876.1,Medium
+2025-01-24 09:45:00,792,39.4,Cloudy,Arterial,Morning Peak,745.0,High
+2025-01-24 10:00:00,970,46.4,Clear,Highway,Morning Peak,901.6,High
+2025-01-24 10:15:00,717,32.4,Clear,Collector,Morning Peak,673.3,High
+2025-01-24 10:30:00,758,54.8,Cloudy,Highway,Morning Peak,762.0,Medium
+2025-01-24 10:45:00,521,30.3,Rain,Collector,Morning Peak,533.0,High
+2025-01-24 11:00:00,552,46.6,Clear,Collector,Midday,549.2,High
+2025-01-24 11:15:00,597,52.4,Cloudy,Highway,Midday,604.3,Medium
+2025-01-24 11:30:00,877,37.7,Fog,Highway,Midday,767.4,Medium
+2025-01-24 11:45:00,378,40.9,Cloudy,Residential,Midday,417.8,High
+2025-01-24 12:00:00,647,39.4,Rain,Arterial,Midday,585.7,Medium
+2025-01-24 12:15:00,402,48.4,Rain,Arterial,Midday,436.2,Low
+2025-01-24 12:30:00,744,57.9,Clear,Highway,Midday,706.4,Medium
+2025-01-24 12:45:00,785,55.1,Clear,Highway,Midday,709.3,Medium
+2025-01-24 13:00:00,302,64.3,Cloudy,Arterial,Midday,368.5,Low
+2025-01-24 13:15:00,364,27.8,Fog,Residential,Midday,351.6,High
+2025-01-24 13:30:00,471,61.1,Clear,Highway,Midday,488.8,Low
+2025-01-24 13:45:00,279,60.2,Clear,Collector,Midday,347.9,Low
+2025-01-24 14:00:00,497,48.2,Cloudy,Arterial,Midday,504.8,Medium
+2025-01-24 14:15:00,567,57.8,Clear,Highway,Midday,557.3,Low
+2025-01-24 14:30:00,596,46.1,Rain,Highway,Midday,486.4,Medium
+2025-01-24 14:45:00,654,59.2,Cloudy,Highway,Midday,668.8,Medium
+2025-01-24 15:00:00,206,63.9,Cloudy,Arterial,Midday,281.3,Low
+2025-01-24 15:15:00,568,29.7,Rain,Arterial,Midday,482.7,Medium
+2025-01-24 15:30:00,380,55.2,Cloudy,Arterial,Midday,379.8,Low
+2025-01-24 15:45:00,651,63.7,Cloudy,Highway,Midday,627.1,Medium
+2025-01-24 16:00:00,711,20.1,Rain,Collector,Evening Peak,636.3,High
+2025-01-24 16:15:00,798,24.9,Rain,Arterial,Evening Peak,709.6,High
+2025-01-24 16:30:00,628,38.0,Rain,Arterial,Evening Peak,604.5,Medium
+2025-01-24 16:45:00,396,58.5,Clear,Arterial,Evening Peak,493.6,Low
+2025-01-24 17:00:00,817,51.1,Cloudy,Highway,Evening Peak,843.2,Medium
+2025-01-24 17:15:00,663,22.5,Clear,Collector,Evening Peak,636.8,High
+2025-01-24 17:30:00,521,46.0,Rain,Arterial,Evening Peak,580.3,Medium
+2025-01-24 17:45:00,657,43.8,Cloudy,Arterial,Evening Peak,646.0,Medium
+2025-01-24 18:00:00,768,63.3,Clear,Highway,Evening Peak,783.2,Medium
+2025-01-24 18:15:00,486,46.8,Clear,Arterial,Evening Peak,537.9,Medium
+2025-01-24 18:30:00,717,32.3,Clear,Arterial,Evening Peak,663.0,High
+2025-01-24 18:45:00,575,44.1,Cloudy,Arterial,Evening Peak,581.5,Medium
+2025-01-24 19:00:00,593,37.9,Clear,Collector,Evening Peak,613.8,High
+2025-01-24 19:15:00,587,42.8,Clear,Collector,Evening Peak,624.6,High
+2025-01-24 19:30:00,952,36.7,Rain,Highway,Evening Peak,872.6,High
+2025-01-24 19:45:00,635,25.1,Rain,Collector,Evening Peak,571.8,High
+2025-01-24 20:00:00,649,42.8,Clear,Arterial,Evening Peak,639.7,Medium
+2025-01-24 20:15:00,589,34.1,Clear,Residential,Evening Peak,548.0,High
+2025-01-24 20:30:00,863,28.8,Fog,Highway,Evening Peak,787.5,Medium
+2025-01-24 20:45:00,965,38.1,Cloudy,Highway,Evening Peak,890.0,High
+2025-01-24 21:00:00,495,57.6,Cloudy,Arterial,Night,494.8,Medium
+2025-01-24 21:15:00,669,66.4,Clear,Highway,Night,660.4,Medium
+2025-01-24 21:30:00,490,54.0,Clear,Collector,Night,500.2,Medium
+2025-01-24 21:45:00,261,64.3,Clear,Arterial,Night,338.3,Low
+2025-01-24 22:00:00,489,53.9,Cloudy,Highway,Night,460.4,Low
+2025-01-24 22:15:00,396,58.8,Clear,Arterial,Night,420.4,Low
+2025-01-24 22:30:00,337,43.2,Clear,Residential,Night,359.1,High
+2025-01-24 22:45:00,298,52.9,Cloudy,Collector,Night,376.1,Low
+2025-01-24 23:00:00,205,47.1,Fog,Arterial,Night,247.6,Low
+2025-01-24 23:15:00,435,57.8,Rain,Highway,Night,468.1,Low
+2025-01-24 23:30:00,560,59.5,Clear,Highway,Night,576.9,Low
+2025-01-24 23:45:00,412,34.4,Cloudy,Residential,Night,385.4,High
+2025-01-25 00:00:00,329,61.4,Clear,Collector,Night,407.0,Medium
+2025-01-25 00:15:00,429,53.3,Clear,Arterial,Night,470.1,Low
+2025-01-25 00:30:00,370,42.6,Cloudy,Residential,Night,406.9,High
+2025-01-25 00:45:00,715,63.0,Clear,Highway,Night,694.7,Medium
+2025-01-25 01:00:00,401,53.9,Cloudy,Collector,Night,477.2,Medium
+2025-01-25 01:15:00,670,52.1,Rain,Highway,Night,612.0,Medium
+2025-01-25 01:30:00,613,47.0,Fog,Highway,Night,623.1,Medium
+2025-01-25 01:45:00,259,68.8,Clear,Arterial,Night,358.1,Low
+2025-01-25 02:00:00,410,65.8,Clear,Arterial,Night,483.6,Low
+2025-01-25 02:15:00,278,51.5,Clear,Residential,Night,312.2,Medium
+2025-01-25 02:30:00,408,49.8,Clear,Arterial,Night,438.1,Low
+2025-01-25 02:45:00,334,52.4,Clear,Collector,Night,399.6,Medium
+2025-01-25 03:00:00,464,53.1,Clear,Collector,Night,442.0,Medium
+2025-01-25 03:15:00,266,49.8,Rain,Arterial,Night,303.2,Low
+2025-01-25 03:30:00,422,48.5,Cloudy,Residential,Night,374.8,High
+2025-01-25 03:45:00,486,43.4,Rain,Arterial,Night,461.6,Medium
+2025-01-25 04:00:00,524,54.6,Clear,Arterial,Night,498.3,Medium
+2025-01-25 04:15:00,502,72.7,Clear,Highway,Night,531.7,Low
+2025-01-25 04:30:00,592,62.4,Clear,Highway,Night,656.7,Medium
+2025-01-25 04:45:00,441,43.5,Clear,Residential,Night,472.2,High
+2025-01-25 05:00:00,598,55.6,Clear,Arterial,Night,543.1,Medium
+2025-01-25 05:15:00,250,41.2,Fog,Arterial,Night,290.7,Medium
+2025-01-25 05:30:00,485,66.4,Clear,Highway,Night,530.3,Low
+2025-01-25 05:45:00,743,49.2,Clear,Arterial,Night,669.8,High
+2025-01-25 06:00:00,609,36.0,Cloudy,Collector,Morning Peak,606.3,High
+2025-01-25 06:15:00,593,62.6,Cloudy,Highway,Morning Peak,649.4,Medium
+2025-01-25 06:30:00,573,29.2,Cloudy,Collector,Morning Peak,528.0,High
+2025-01-25 06:45:00,322,49.1,Clear,Arterial,Morning Peak,379.6,Low
+2025-01-25 07:00:00,668,28.0,Rain,Collector,Morning Peak,636.2,High
+2025-01-25 07:15:00,903,49.7,Clear,Highway,Morning Peak,861.1,Medium
+2025-01-25 07:30:00,535,47.7,Clear,Arterial,Morning Peak,550.7,Medium
+2025-01-25 07:45:00,756,50.5,Cloudy,Highway,Morning Peak,726.6,Medium
+2025-01-25 08:00:00,746,31.6,Rain,Arterial,Morning Peak,697.9,High
+2025-01-25 08:15:00,439,41.6,Clear,Collector,Morning Peak,501.9,Medium
+2025-01-25 08:30:00,488,44.1,Cloudy,Arterial,Morning Peak,522.0,Medium
+2025-01-25 08:45:00,784,51.3,Clear,Highway,Morning Peak,808.1,Low
+2025-01-25 09:00:00,553,45.5,Clear,Collector,Morning Peak,560.6,High
+2025-01-25 09:15:00,776,44.8,Clear,Highway,Morning Peak,754.5,Medium
+2025-01-25 09:30:00,495,46.4,Cloudy,Arterial,Morning Peak,525.4,Medium
+2025-01-25 09:45:00,665,27.1,Clear,Residential,Morning Peak,583.2,High
+2025-01-25 10:00:00,623,44.1,Cloudy,Arterial,Morning Peak,610.4,Medium
+2025-01-25 10:15:00,703,34.7,Clear,Collector,Morning Peak,719.0,High
+2025-01-25 10:30:00,663,28.6,Rain,Arterial,Morning Peak,588.8,Medium
+2025-01-25 10:45:00,664,30.6,Rain,Collector,Morning Peak,675.3,High
+2025-01-25 11:00:00,254,62.7,Clear,Arterial,Midday,325.7,Low
+2025-01-25 11:15:00,477,47.7,Clear,Collector,Midday,480.7,Medium
+2025-01-25 11:30:00,552,57.0,Clear,Highway,Midday,576.6,Low
+2025-01-25 11:45:00,401,36.7,Rain,Collector,Midday,406.8,Medium
+2025-01-25 12:00:00,711,61.0,Clear,Highway,Midday,659.1,Medium
+2025-01-25 12:15:00,337,45.6,Cloudy,Residential,Midday,368.5,High
+2025-01-25 12:30:00,745,60.0,Clear,Highway,Midday,745.9,Medium
+2025-01-25 12:45:00,756,47.3,Rain,Highway,Midday,663.0,Medium
+2025-01-25 13:00:00,507,55.3,Cloudy,Collector,Midday,556.9,High
+2025-01-25 13:15:00,477,61.4,Cloudy,Highway,Midday,504.1,Low
+2025-01-25 13:30:00,169,43.9,Fog,Arterial,Midday,209.2,Low
+2025-01-25 13:45:00,544,41.1,Clear,Collector,Midday,485.1,High
+2025-01-25 14:00:00,603,47.4,Rain,Highway,Midday,559.8,Medium
+2025-01-25 14:15:00,504,62.1,Clear,Highway,Midday,470.4,Low
+2025-01-25 14:30:00,555,53.3,Clear,Arterial,Midday,529.5,Medium
+2025-01-25 14:45:00,491,61.8,Rain,Highway,Midday,500.3,Low
+2025-01-25 15:00:00,541,70.2,Cloudy,Highway,Midday,536.6,Low
+2025-01-25 15:15:00,650,60.4,Cloudy,Highway,Midday,645.7,Medium
+2025-01-25 15:30:00,292,74.5,Clear,Arterial,Midday,371.5,Low
+2025-01-25 15:45:00,577,62.2,Clear,Highway,Midday,559.2,Low
+2025-01-25 16:00:00,935,35.9,Clear,Highway,Evening Peak,848.3,Medium
+2025-01-25 16:15:00,664,45.6,Cloudy,Arterial,Evening Peak,672.6,Medium
+2025-01-25 16:30:00,783,29.2,Clear,Arterial,Evening Peak,725.9,High
+2025-01-25 16:45:00,940,40.1,Clear,Highway,Evening Peak,851.6,Medium
+2025-01-25 17:00:00,811,51.8,Clear,Highway,Evening Peak,794.2,Medium
+2025-01-25 17:15:00,371,40.0,Clear,Residential,Evening Peak,423.2,High
+2025-01-25 17:30:00,513,48.7,Clear,Arterial,Evening Peak,525.2,Medium
+2025-01-25 17:45:00,728,34.8,Clear,Arterial,Evening Peak,685.5,High
+2025-01-25 18:00:00,462,39.7,Rain,Arterial,Evening Peak,508.7,Medium
+2025-01-25 18:15:00,772,52.9,Cloudy,Highway,Evening Peak,776.7,Medium
+2025-01-25 18:30:00,679,35.8,Clear,Collector,Evening Peak,650.7,High
+2025-01-25 18:45:00,809,15.1,Cloudy,Residential,Evening Peak,583.2,High
+2025-01-25 19:00:00,574,13.8,Rain,Residential,Evening Peak,506.8,High
+2025-01-25 19:15:00,736,48.3,Clear,Highway,Evening Peak,702.9,Medium
+2025-01-25 19:30:00,804,51.5,Clear,Highway,Evening Peak,779.1,Medium
+2025-01-25 19:45:00,850,49.3,Clear,Highway,Evening Peak,852.5,Medium
+2025-01-25 20:00:00,792,46.0,Clear,Highway,Evening Peak,768.7,Medium
+2025-01-25 20:15:00,761,16.2,Rain,Arterial,Evening Peak,674.4,High
+2025-01-25 20:30:00,548,33.3,Fog,Arterial,Evening Peak,586.1,Medium
+2025-01-25 20:45:00,824,44.2,Clear,Highway,Evening Peak,779.2,Medium
+2025-01-25 21:00:00,471,41.8,Cloudy,Residential,Night,504.6,High
+2025-01-25 21:15:00,544,61.6,Clear,Highway,Night,535.2,Low
+2025-01-25 21:30:00,687,51.4,Cloudy,Highway,Night,614.4,Medium
+2025-01-25 21:45:00,437,39.6,Rain,Collector,Night,416.1,Medium
+2025-01-25 22:00:00,511,59.5,Clear,Collector,Night,511.6,High
+2025-01-25 22:15:00,442,61.3,Clear,Arterial,Night,448.0,Medium
+2025-01-25 22:30:00,463,54.4,Cloudy,Arterial,Night,532.4,Medium
+2025-01-25 22:45:00,517,51.3,Fog,Highway,Night,513.5,Low
+2025-01-25 23:00:00,517,57.7,Clear,Highway,Night,529.8,Low
+2025-01-25 23:15:00,561,47.0,Clear,Arterial,Night,520.5,Medium
+2025-01-25 23:30:00,493,42.9,Clear,Arterial,Night,456.5,Medium
+2025-01-25 23:45:00,302,69.1,Cloudy,Arterial,Night,398.4,Low
+2025-01-26 00:00:00,611,67.2,Cloudy,Highway,Night,570.8,Medium
+2025-01-26 00:15:00,147,59.8,Rain,Arterial,Night,206.8,Low
+2025-01-26 00:30:00,354,42.9,Rain,Collector,Night,356.0,Medium
+2025-01-26 00:45:00,701,39.0,Rain,Highway,Night,657.2,Medium
+2025-01-26 01:00:00,576,50.9,Rain,Highway,Night,542.1,Low
+2025-01-26 01:15:00,434,66.9,Clear,Arterial,Night,482.3,Medium
+2025-01-26 01:30:00,73,63.6,Cloudy,Collector,Night,184.8,Low
+2025-01-26 01:45:00,375,57.6,Clear,Arterial,Night,438.8,Low
+2025-01-26 02:00:00,459,41.1,Clear,Collector,Night,402.2,Medium
+2025-01-26 02:15:00,474,51.2,Rain,Arterial,Night,489.8,Medium
+2025-01-26 02:30:00,701,55.4,Cloudy,Highway,Night,652.8,Medium
+2025-01-26 02:45:00,396,33.7,Fog,Arterial,Night,398.5,Medium
+2025-01-26 03:00:00,571,59.6,Clear,Highway,Night,544.9,Low
+2025-01-26 03:15:00,267,48.5,Cloudy,Collector,Night,305.8,Low
+2025-01-26 03:30:00,566,60.8,Cloudy,Highway,Night,560.6,Low
+2025-01-26 03:45:00,445,70.5,Clear,Highway,Night,464.0,Low
+2025-01-26 04:00:00,207,64.9,Clear,Arterial,Night,260.5,Low
+2025-01-26 04:15:00,295,64.6,Cloudy,Arterial,Night,345.4,Low
+2025-01-26 04:30:00,593,51.7,Clear,Arterial,Night,569.1,Medium
+2025-01-26 04:45:00,389,53.1,Rain,Arterial,Night,391.5,Low
+2025-01-26 05:00:00,445,40.7,Clear,Residential,Night,420.6,High
+2025-01-26 05:15:00,361,69.2,Clear,Collector,Night,374.7,Medium
+2025-01-26 05:30:00,214,37.3,Rain,Residential,Night,232.6,Medium
+2025-01-26 05:45:00,528,49.5,Clear,Arterial,Night,535.4,Medium
+2025-01-26 06:00:00,390,37.6,Rain,Arterial,Morning Peak,451.3,Medium
+2025-01-26 06:15:00,576,42.9,Cloudy,Arterial,Morning Peak,588.0,Medium
+2025-01-26 06:30:00,634,36.0,Clear,Arterial,Morning Peak,627.4,Medium
+2025-01-26 06:45:00,667,41.7,Cloudy,Arterial,Morning Peak,638.8,Medium
+2025-01-26 07:00:00,556,35.3,Cloudy,Arterial,Morning Peak,598.3,Medium
+2025-01-26 07:15:00,599,46.9,Rain,Highway,Morning Peak,665.6,Medium
+2025-01-26 07:30:00,718,34.3,Rain,Highway,Morning Peak,687.6,Medium
+2025-01-26 07:45:00,554,36.0,Cloudy,Collector,Morning Peak,621.3,High
+2025-01-26 08:00:00,721,53.0,Cloudy,Highway,Morning Peak,707.1,Medium
+2025-01-26 08:15:00,752,51.2,Clear,Arterial,Morning Peak,713.9,High
+2025-01-26 08:30:00,500,41.8,Cloudy,Arterial,Morning Peak,511.6,Medium
+2025-01-26 08:45:00,845,30.0,Fog,Highway,Morning Peak,768.8,Medium
+2025-01-26 09:00:00,658,22.0,Cloudy,Residential,Morning Peak,583.2,High
+2025-01-26 09:15:00,920,37.3,Cloudy,Highway,Morning Peak,840.5,Medium
+2025-01-26 09:30:00,625,26.4,Clear,Residential,Morning Peak,574.7,Medium
+2025-01-26 09:45:00,731,25.7,Rain,Collector,Morning Peak,655.0,High
+2025-01-26 10:00:00,790,30.6,Fog,Highway,Morning Peak,759.8,Medium
+2025-01-26 10:15:00,860,58.4,Clear,Highway,Morning Peak,866.5,Medium
+2025-01-26 10:30:00,637,58.5,Clear,Highway,Morning Peak,657.2,Medium
+2025-01-26 10:45:00,337,48.9,Cloudy,Arterial,Morning Peak,370.6,Low
+2025-01-26 11:00:00,633,56.8,Cloudy,Highway,Midday,580.3,Medium
+2025-01-26 11:15:00,470,34.4,Cloudy,Residential,Midday,476.7,High
+2025-01-26 11:30:00,645,65.1,Clear,Highway,Midday,649.8,Medium
+2025-01-26 11:45:00,360,45.8,Clear,Collector,Midday,374.0,Medium
+2025-01-26 12:00:00,761,46.6,Cloudy,Highway,Midday,731.6,Medium
+2025-01-26 12:15:00,367,39.8,Cloudy,Residential,Midday,412.9,High
+2025-01-26 12:30:00,638,61.8,Cloudy,Highway,Midday,620.4,Medium
+2025-01-26 12:45:00,488,58.8,Cloudy,Arterial,Midday,497.8,Medium
+2025-01-26 13:00:00,618,54.2,Cloudy,Arterial,Midday,576.5,Medium
+2025-01-26 13:15:00,554,55.6,Rain,Highway,Midday,536.5,Low
+2025-01-26 13:30:00,345,51.2,Cloudy,Collector,Midday,335.8,Medium
+2025-01-26 13:45:00,418,71.6,Cloudy,Highway,Midday,433.5,Low
+2025-01-26 14:00:00,599,42.3,Cloudy,Arterial,Midday,510.5,Medium
+2025-01-26 14:15:00,468,47.3,Clear,Arterial,Midday,485.7,Medium
+2025-01-26 14:30:00,472,58.5,Clear,Arterial,Midday,447.7,Medium
+2025-01-26 14:45:00,948,40.5,Cloudy,Highway,Midday,867.2,High
+2025-01-26 15:00:00,627,49.5,Rain,Highway,Midday,570.5,Medium
+2025-01-26 15:15:00,440,67.3,Cloudy,Highway,Midday,519.5,Low
+2025-01-26 15:30:00,567,65.6,Clear,Highway,Midday,564.7,Low
+2025-01-26 15:45:00,478,69.8,Cloudy,Highway,Midday,474.9,Low
+2025-01-26 16:00:00,594,35.4,Clear,Residential,Evening Peak,583.2,High
+2025-01-26 16:15:00,594,44.2,Cloudy,Arterial,Evening Peak,640.4,Medium
+2025-01-26 16:30:00,572,33.0,Rain,Arterial,Evening Peak,545.4,Medium
+2025-01-26 16:45:00,480,48.5,Cloudy,Arterial,Evening Peak,518.4,Medium
+2025-01-26 17:00:00,993,35.6,Cloudy,Highway,Evening Peak,879.0,High
+2025-01-26 17:15:00,674,41.9,Clear,Arterial,Evening Peak,661.6,Medium
+2025-01-26 17:30:00,784,63.4,Clear,Highway,Evening Peak,795.9,Medium
+2025-01-26 17:45:00,727,29.6,Rain,Arterial,Evening Peak,672.8,High
+2025-01-26 18:00:00,694,41.3,Cloudy,Arterial,Evening Peak,635.3,Medium
+2025-01-26 18:15:00,672,36.5,Cloudy,Arterial,Evening Peak,638.2,Medium
+2025-01-26 18:30:00,719,31.1,Clear,Residential,Evening Peak,583.2,High
+2025-01-26 18:45:00,825,52.4,Clear,Highway,Evening Peak,798.3,Medium
+2025-01-26 19:00:00,717,45.0,Clear,Arterial,Evening Peak,696.4,High
+2025-01-26 19:15:00,897,46.7,Clear,Highway,Evening Peak,825.7,Medium
+2025-01-26 19:30:00,659,48.7,Clear,Arterial,Evening Peak,651.8,Medium
+2025-01-26 19:45:00,615,27.7,Fog,Collector,Evening Peak,623.9,High
+2025-01-26 20:00:00,986,40.3,Cloudy,Highway,Evening Peak,877.3,High
+2025-01-26 20:15:00,585,46.1,Clear,Arterial,Evening Peak,620.8,Medium
+2025-01-26 20:30:00,685,46.9,Clear,Arterial,Evening Peak,684.2,Medium
+2025-01-26 20:45:00,858,42.7,Clear,Highway,Evening Peak,815.5,Medium
+2025-01-26 21:00:00,350,30.8,Rain,Residential,Night,317.0,High
+2025-01-26 21:15:00,327,62.1,Clear,Arterial,Night,370.8,Low
+2025-01-26 21:30:00,379,32.5,Rain,Collector,Night,360.5,Medium
+2025-01-26 21:45:00,363,53.0,Rain,Arterial,Night,376.6,Low
+2025-01-26 22:00:00,252,45.7,Clear,Residential,Night,295.9,Medium
+2025-01-26 22:15:00,515,61.2,Cloudy,Highway,Night,535.1,Low
+2025-01-26 22:30:00,451,39.1,Fog,Arterial,Night,482.1,Medium
+2025-01-26 22:45:00,566,45.6,Clear,Collector,Night,539.4,High
+2025-01-26 23:00:00,484,54.1,Clear,Arterial,Night,439.8,Medium
+2025-01-26 23:15:00,121,58.6,Rain,Arterial,Night,239.5,Low
+2025-01-26 23:30:00,494,28.1,Rain,Residential,Night,436.6,High
+2025-01-26 23:45:00,356,55.9,Cloudy,Arterial,Night,437.8,Low
+2025-01-27 00:00:00,472,42.5,Cloudy,Collector,Night,488.5,Medium
+2025-01-27 00:15:00,418,64.0,Clear,Arterial,Night,441.9,High
+2025-01-27 00:30:00,398,29.9,Rain,Collector,Night,387.6,Medium
+2025-01-27 00:45:00,408,48.0,Cloudy,Collector,Night,400.0,Medium
+2025-01-27 01:00:00,417,56.3,Clear,Arterial,Night,437.9,Low
+2025-01-27 01:15:00,745,56.1,Cloudy,Highway,Night,709.5,Medium
+2025-01-27 01:30:00,588,39.2,Fog,Highway,Night,563.8,Medium
+2025-01-27 01:45:00,545,38.8,Rain,Arterial,Night,524.2,Medium
+2025-01-27 02:00:00,528,46.5,Clear,Collector,Night,506.6,High
+2025-01-27 02:15:00,497,60.6,Clear,Arterial,Night,568.5,Medium
+2025-01-27 02:30:00,385,56.6,Fog,Highway,Night,404.7,Low
+2025-01-27 02:45:00,718,40.2,Rain,Highway,Night,601.9,Medium
+2025-01-27 03:00:00,367,55.3,Cloudy,Arterial,Night,362.9,Low
+2025-01-27 03:15:00,502,49.5,Cloudy,Collector,Night,525.9,Medium
+2025-01-27 03:30:00,478,62.1,Clear,Highway,Night,495.2,Low
+2025-01-27 03:45:00,284,63.8,Clear,Arterial,Night,352.9,Low
+2025-01-27 04:00:00,647,42.0,Clear,Collector,Night,575.6,High
+2025-01-27 04:15:00,310,46.2,Clear,Residential,Night,323.3,Medium
+2025-01-27 04:30:00,722,71.4,Clear,Highway,Night,687.1,Medium
+2025-01-27 04:45:00,434,28.9,Rain,Residential,Night,407.6,High
+2025-01-27 05:00:00,372,62.7,Clear,Arterial,Night,413.2,Low
+2025-01-27 05:15:00,415,47.9,Clear,Collector,Night,429.9,Medium
+2025-01-27 05:30:00,440,69.3,Cloudy,Highway,Night,489.9,Low
+2025-01-27 05:45:00,418,62.9,Clear,Arterial,Night,441.6,Low
+2025-01-27 06:00:00,515,46.6,Clear,Arterial,Morning Peak,514.9,Medium
+2025-01-27 06:15:00,765,47.9,Cloudy,Highway,Morning Peak,710.4,Medium
+2025-01-27 06:30:00,746,35.4,Clear,Arterial,Morning Peak,780.3,High
+2025-01-27 06:45:00,669,34.4,Cloudy,Arterial,Morning Peak,681.1,Medium
+2025-01-27 07:00:00,470,44.6,Rain,Arterial,Morning Peak,543.0,Medium
+2025-01-27 07:15:00,908,42.4,Clear,Highway,Morning Peak,831.8,Medium
+2025-01-27 07:30:00,639,20.3,Rain,Arterial,Morning Peak,594.2,High
+2025-01-27 07:45:00,748,48.7,Rain,Highway,Morning Peak,716.3,Medium
+2025-01-27 08:00:00,726,9.7,Rain,Residential,Morning Peak,583.2,High
+2025-01-27 08:15:00,621,25.9,Cloudy,Residential,Morning Peak,577.0,High
+2025-01-27 08:30:00,676,60.0,Cloudy,Highway,Morning Peak,734.1,Medium
+2025-01-27 08:45:00,1022,36.7,Cloudy,Highway,Morning Peak,945.7,High
+2025-01-27 09:00:00,808,45.5,Cloudy,Highway,Morning Peak,753.0,Medium
+2025-01-27 09:15:00,631,38.6,Clear,Arterial,Morning Peak,616.8,Medium
+2025-01-27 09:30:00,593,6.1,Fog,Residential,Morning Peak,547.7,High
+2025-01-27 09:45:00,776,34.8,Cloudy,Arterial,Morning Peak,716.2,High
+2025-01-27 10:00:00,750,41.6,Rain,Highway,Morning Peak,725.1,Medium
+2025-01-27 10:15:00,632,58.2,Clear,Highway,Morning Peak,674.0,Medium
+2025-01-27 10:30:00,732,50.1,Clear,Highway,Morning Peak,735.5,Medium
+2025-01-27 10:45:00,793,28.1,Cloudy,Collector,Morning Peak,735.8,Low
+2025-01-27 11:00:00,516,42.3,Cloudy,Arterial,Midday,471.4,Medium
+2025-01-27 11:15:00,391,62.0,Clear,Arterial,Midday,415.8,Low
+2025-01-27 11:30:00,748,57.6,Clear,Highway,Midday,671.4,Medium
+2025-01-27 11:45:00,506,49.8,Clear,Residential,Midday,456.8,High
+2025-01-27 12:00:00,389,56.8,Cloudy,Arterial,Midday,414.3,Low
+2025-01-27 12:15:00,401,47.6,Clear,Collector,Midday,427.6,Medium
+2025-01-27 12:30:00,458,24.7,Fog,Residential,Midday,373.5,High
+2025-01-27 12:45:00,324,60.9,Clear,Arterial,Midday,381.1,Low
+2025-01-27 13:00:00,421,45.6,Clear,Residential,Midday,438.4,High
+2025-01-27 13:15:00,625,62.1,Clear,Highway,Midday,567.6,Medium
+2025-01-27 13:30:00,226,57.3,Cloudy,Arterial,Midday,284.4,Low
+2025-01-27 13:45:00,568,53.2,Cloudy,Highway,Midday,588.9,Low
+2025-01-27 14:00:00,385,58.3,Cloudy,Arterial,Midday,430.1,Low
+2025-01-27 14:15:00,708,48.4,Fog,Highway,Midday,604.1,Medium
+2025-01-27 14:30:00,378,72.6,Clear,Highway,Midday,455.8,Low
+2025-01-27 14:45:00,546,66.3,Cloudy,Highway,Midday,540.5,Low
+2025-01-27 15:00:00,365,65.9,Clear,Arterial,Midday,433.1,Low
+2025-01-27 15:15:00,530,55.3,Clear,Arterial,Midday,507.4,Medium
+2025-01-27 15:30:00,415,54.6,Clear,Arterial,Midday,431.6,Low
+2025-01-27 15:45:00,797,55.8,Clear,Highway,Midday,720.4,Medium
+2025-01-27 16:00:00,716,29.2,Cloudy,Residential,Evening Peak,583.2,High
+2025-01-27 16:15:00,593,30.9,Cloudy,Residential,Evening Peak,565.7,High
+2025-01-27 16:30:00,838,48.8,Cloudy,Highway,Evening Peak,800.9,Medium
+2025-01-27 16:45:00,599,40.7,Cloudy,Arterial,Evening Peak,575.4,Medium
+2025-01-27 17:00:00,739,36.2,Cloudy,Arterial,Evening Peak,715.6,High
+2025-01-27 17:15:00,487,43.1,Clear,Collector,Evening Peak,525.3,Medium
+2025-01-27 17:30:00,545,48.0,Clear,Arterial,Evening Peak,537.3,Medium
+2025-01-27 17:45:00,692,41.0,Clear,Collector,Evening Peak,700.6,High
+2025-01-27 18:00:00,951,28.6,Cloudy,Highway,Evening Peak,849.7,High
+2025-01-27 18:15:00,387,38.0,Fog,Arterial,Evening Peak,436.7,Medium
+2025-01-27 18:30:00,798,30.4,Clear,Collector,Evening Peak,756.6,High
+2025-01-27 18:45:00,624,35.1,Cloudy,Arterial,Evening Peak,619.8,Medium
+2025-01-27 19:00:00,423,37.7,Rain,Collector,Evening Peak,488.3,Medium
+2025-01-27 19:15:00,465,48.0,Rain,Highway,Evening Peak,506.7,Low
+2025-01-27 19:30:00,634,51.8,Cloudy,Highway,Evening Peak,677.9,Medium
+2025-01-27 19:45:00,808,55.6,Cloudy,Highway,Evening Peak,799.4,Medium
+2025-01-27 20:00:00,802,51.6,Cloudy,Highway,Evening Peak,795.9,Medium
+2025-01-27 20:15:00,883,37.1,Rain,Highway,Evening Peak,827.6,Medium
+2025-01-27 20:30:00,577,48.9,Clear,Arterial,Evening Peak,632.6,Medium
+2025-01-27 20:45:00,513,36.8,Rain,Arterial,Evening Peak,546.1,Medium
+2025-01-27 21:00:00,372,70.5,Clear,Arterial,Night,420.5,Low
+2025-01-27 21:15:00,424,50.3,Rain,Arterial,Night,415.9,Low
+2025-01-27 21:30:00,617,58.5,Clear,Highway,Night,597.1,Medium
+2025-01-27 21:45:00,329,48.3,Clear,Collector,Night,335.0,Medium
+2025-01-27 22:00:00,694,61.9,Clear,Highway,Night,639.9,Medium
+2025-01-27 22:15:00,349,54.2,Clear,Collector,Night,329.5,Medium
+2025-01-27 22:30:00,490,60.4,Clear,Highway,Night,465.8,Low
+2025-01-27 22:45:00,358,63.2,Clear,Arterial,Night,453.3,Low
+2025-01-27 23:00:00,544,37.0,Clear,Residential,Night,482.6,High
+2025-01-27 23:15:00,405,61.8,Clear,Arterial,Night,485.2,Low
+2025-01-27 23:30:00,340,52.0,Rain,Arterial,Night,378.9,Low
+2025-01-27 23:45:00,527,32.0,Rain,Collector,Night,473.9,High
+2025-01-28 00:00:00,836,53.3,Cloudy,Highway,Night,722.7,Medium
+2025-01-28 00:15:00,444,48.0,Clear,Collector,Night,442.4,Medium
+2025-01-28 00:30:00,562,35.4,Clear,Residential,Night,554.6,Low
+2025-01-28 00:45:00,539,23.9,Rain,Residential,Night,505.6,High
+2025-01-28 01:00:00,350,67.1,Clear,Arterial,Night,413.8,Low
+2025-01-28 01:15:00,423,57.0,Clear,Arterial,Night,416.4,Low
+2025-01-28 01:30:00,273,47.5,Fog,Collector,Night,285.0,Low
+2025-01-28 01:45:00,396,51.4,Fog,Arterial,Night,391.2,Low

@@ -1,0 +1,11 @@
+const data=JSON.parse(document.getElementById('chart-data').textContent);
+const layout={paper_bgcolor:'rgba(0,0,0,0)',plot_bgcolor:'rgba(0,0,0,0)',font:{family:'Manrope',color:'#aeb9c8',size:11},margin:{l:42,r:18,t:10,b:42},xaxis:{gridcolor:'#243141',zerolinecolor:'#243141'},yaxis:{gridcolor:'#243141',zerolinecolor:'#243141'},showlegend:false};
+const config={responsive:true,displayModeBar:false};
+const make=(id,trace,extra={})=>Plotly.newPlot(id,[trace],{...layout,...extra},config);
+const h=data.hourly||[];
+if(h.length&&h[0].hour!==undefined) make('hourChart',{x:h.map(x=>x.hour),y:h.map(x=>x.flow),type:'scatter',mode:'lines+markers',line:{color:'#c8f169',width:3},marker:{size:6},fill:'tozeroy',fillcolor:'rgba(200,241,105,.08)'},{xaxis:{...layout.xaxis,title:'Hour of day'},yaxis:{...layout.yaxis,title:'Vehicles / hour'}});
+else make('hourChart',{x:h.map(x=>x.time_of_day),y:h.map(x=>x.flow),type:'bar',marker:{color:'#c8f169'}});
+const colors=['#c8f169','#52c6b1','#ff9e64'];
+make('congestionChart',{labels:Object.keys(data.congestion),values:Object.values(data.congestion),type:'pie',hole:.68,marker:{colors},textinfo:'label+percent',textfont:{color:'#f4f6f8'},hoverinfo:'label+value'});
+make('weatherChart',{x:Object.keys(data.weather),y:Object.values(data.weather),type:'bar',marker:{color:'#52c6b1'}},{yaxis:{...layout.yaxis,title:'Vehicles / hour'}});
+make('roadChart',{x:Object.keys(data.road),y:Object.values(data.road),type:'bar',marker:{color:'#c8f169'}},{yaxis:{...layout.yaxis,title:'km / hour'}});

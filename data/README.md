@@ -1,0 +1,1 @@
+The application creates `traffic_history.csv` on first run using a fixed random seed. The generated data is synthetic and intended only for software demonstration and pipeline testing. Replace it with a real, licensed and documented dataset for research conclusions.
